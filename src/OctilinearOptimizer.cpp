@@ -216,6 +216,7 @@ void OctilinearOptimizer::solve(const Config& cfg) {
 
     const int dirNum = 8;
     const double eps = 0.01 * d;  // small tolerance for equality
+    const double M = 10.0 * d;    // Big-M for direction constraints
 
     std::vector<GRBVar> xVar(nodes.size());
     std::vector<GRBVar> yVar(nodes.size());
@@ -254,50 +255,52 @@ void OctilinearOptimizer::solve(const Config& cfg) {
         GRBLinExpr dx = xVar[tIdx] - xVar[sIdx];
         GRBLinExpr dy = yVar[tIdx] - yVar[sIdx];
 
-        // Direction constraints using indicator constraints (more reliable than Big-M)
+        // Direction constraints using Big-M formulation
+        // When dirVar[si][k] = 1, constraints are enforced; when 0, they are relaxed by M
+        
         // Sector 0: East (0°): dx > 0, dy = 0
-        model.addGenConstrIndicator(dirVar[si][0], 1, dx, GRB_GREATER_EQUAL, eps, "dir0_dx_" + std::to_string(si));
-        model.addGenConstrIndicator(dirVar[si][0], 1, dy, GRB_LESS_EQUAL, eps, "dir0_dyU_" + std::to_string(si));
-        model.addGenConstrIndicator(dirVar[si][0], 1, dy, GRB_GREATER_EQUAL, -eps, "dir0_dyL_" + std::to_string(si));
+        model.addConstr(dx >= eps - M * (1 - dirVar[si][0]), "dir0_dx_" + std::to_string(si));
+        model.addConstr(dy <= eps + M * (1 - dirVar[si][0]), "dir0_dyU_" + std::to_string(si));
+        model.addConstr(dy >= -eps - M * (1 - dirVar[si][0]), "dir0_dyL_" + std::to_string(si));
 
         // Sector 1: NE (45°): dx > 0, dy > 0, dx = dy
-        model.addGenConstrIndicator(dirVar[si][1], 1, dx, GRB_GREATER_EQUAL, eps, "dir1_dx_" + std::to_string(si));
-        model.addGenConstrIndicator(dirVar[si][1], 1, dy, GRB_GREATER_EQUAL, eps, "dir1_dy_" + std::to_string(si));
-        model.addGenConstrIndicator(dirVar[si][1], 1, dx - dy, GRB_LESS_EQUAL, eps, "dir1_eqU_" + std::to_string(si));
-        model.addGenConstrIndicator(dirVar[si][1], 1, dx - dy, GRB_GREATER_EQUAL, -eps, "dir1_eqL_" + std::to_string(si));
+        model.addConstr(dx >= eps - M * (1 - dirVar[si][1]), "dir1_dx_" + std::to_string(si));
+        model.addConstr(dy >= eps - M * (1 - dirVar[si][1]), "dir1_dy_" + std::to_string(si));
+        model.addConstr(dx - dy <= eps + M * (1 - dirVar[si][1]), "dir1_eqU_" + std::to_string(si));
+        model.addConstr(dx - dy >= -eps - M * (1 - dirVar[si][1]), "dir1_eqL_" + std::to_string(si));
 
         // Sector 2: South (270°): dx = 0, dy < 0
-        model.addGenConstrIndicator(dirVar[si][2], 1, dy, GRB_LESS_EQUAL, -eps, "dir2_dy_" + std::to_string(si));
-        model.addGenConstrIndicator(dirVar[si][2], 1, dx, GRB_LESS_EQUAL, eps, "dir2_dxU_" + std::to_string(si));
-        model.addGenConstrIndicator(dirVar[si][2], 1, dx, GRB_GREATER_EQUAL, -eps, "dir2_dxL_" + std::to_string(si));
+        model.addConstr(dy <= -eps + M * (1 - dirVar[si][2]), "dir2_dy_" + std::to_string(si));
+        model.addConstr(dx <= eps + M * (1 - dirVar[si][2]), "dir2_dxU_" + std::to_string(si));
+        model.addConstr(dx >= -eps - M * (1 - dirVar[si][2]), "dir2_dxL_" + std::to_string(si));
 
         // Sector 3: North (90°): dx = 0, dy > 0
-        model.addGenConstrIndicator(dirVar[si][3], 1, dy, GRB_GREATER_EQUAL, eps, "dir3_dy_" + std::to_string(si));
-        model.addGenConstrIndicator(dirVar[si][3], 1, dx, GRB_LESS_EQUAL, eps, "dir3_dxU_" + std::to_string(si));
-        model.addGenConstrIndicator(dirVar[si][3], 1, dx, GRB_GREATER_EQUAL, -eps, "dir3_dxL_" + std::to_string(si));
+        model.addConstr(dy >= eps - M * (1 - dirVar[si][3]), "dir3_dy_" + std::to_string(si));
+        model.addConstr(dx <= eps + M * (1 - dirVar[si][3]), "dir3_dxU_" + std::to_string(si));
+        model.addConstr(dx >= -eps - M * (1 - dirVar[si][3]), "dir3_dxL_" + std::to_string(si));
 
         // Sector 4: West (180°): dx < 0, dy = 0
-        model.addGenConstrIndicator(dirVar[si][4], 1, dx, GRB_LESS_EQUAL, -eps, "dir4_dx_" + std::to_string(si));
-        model.addGenConstrIndicator(dirVar[si][4], 1, dy, GRB_LESS_EQUAL, eps, "dir4_dyU_" + std::to_string(si));
-        model.addGenConstrIndicator(dirVar[si][4], 1, dy, GRB_GREATER_EQUAL, -eps, "dir4_dyL_" + std::to_string(si));
+        model.addConstr(dx <= -eps + M * (1 - dirVar[si][4]), "dir4_dx_" + std::to_string(si));
+        model.addConstr(dy <= eps + M * (1 - dirVar[si][4]), "dir4_dyU_" + std::to_string(si));
+        model.addConstr(dy >= -eps - M * (1 - dirVar[si][4]), "dir4_dyL_" + std::to_string(si));
 
         // Sector 5: NW (135°): dx < 0, dy > 0, -dx = dy
-        model.addGenConstrIndicator(dirVar[si][5], 1, dx, GRB_LESS_EQUAL, -eps, "dir5_dx_" + std::to_string(si));
-        model.addGenConstrIndicator(dirVar[si][5], 1, dy, GRB_GREATER_EQUAL, eps, "dir5_dy_" + std::to_string(si));
-        model.addGenConstrIndicator(dirVar[si][5], 1, dx + dy, GRB_LESS_EQUAL, eps, "dir5_eqU_" + std::to_string(si));
-        model.addGenConstrIndicator(dirVar[si][5], 1, dx + dy, GRB_GREATER_EQUAL, -eps, "dir5_eqL_" + std::to_string(si));
+        model.addConstr(dx <= -eps + M * (1 - dirVar[si][5]), "dir5_dx_" + std::to_string(si));
+        model.addConstr(dy >= eps - M * (1 - dirVar[si][5]), "dir5_dy_" + std::to_string(si));
+        model.addConstr(dx + dy <= eps + M * (1 - dirVar[si][5]), "dir5_eqU_" + std::to_string(si));
+        model.addConstr(dx + dy >= -eps - M * (1 - dirVar[si][5]), "dir5_eqL_" + std::to_string(si));
 
         // Sector 6: SW (225°): dx < 0, dy < 0, dx = dy
-        model.addGenConstrIndicator(dirVar[si][6], 1, dx, GRB_LESS_EQUAL, -eps, "dir6_dx_" + std::to_string(si));
-        model.addGenConstrIndicator(dirVar[si][6], 1, dy, GRB_LESS_EQUAL, -eps, "dir6_dy_" + std::to_string(si));
-        model.addGenConstrIndicator(dirVar[si][6], 1, dx - dy, GRB_LESS_EQUAL, eps, "dir6_eqU_" + std::to_string(si));
-        model.addGenConstrIndicator(dirVar[si][6], 1, dx - dy, GRB_GREATER_EQUAL, -eps, "dir6_eqL_" + std::to_string(si));
+        model.addConstr(dx <= -eps + M * (1 - dirVar[si][6]), "dir6_dx_" + std::to_string(si));
+        model.addConstr(dy <= -eps + M * (1 - dirVar[si][6]), "dir6_dy_" + std::to_string(si));
+        model.addConstr(dx - dy <= eps + M * (1 - dirVar[si][6]), "dir6_eqU_" + std::to_string(si));
+        model.addConstr(dx - dy >= -eps - M * (1 - dirVar[si][6]), "dir6_eqL_" + std::to_string(si));
 
         // Sector 7: SE (315°): dx > 0, dy < 0, dx = -dy
-        model.addGenConstrIndicator(dirVar[si][7], 1, dx, GRB_GREATER_EQUAL, eps, "dir7_dx_" + std::to_string(si));
-        model.addGenConstrIndicator(dirVar[si][7], 1, dy, GRB_LESS_EQUAL, -eps, "dir7_dy_" + std::to_string(si));
-        model.addGenConstrIndicator(dirVar[si][7], 1, dx + dy, GRB_LESS_EQUAL, eps, "dir7_eqU_" + std::to_string(si));
-        model.addGenConstrIndicator(dirVar[si][7], 1, dx + dy, GRB_GREATER_EQUAL, -eps, "dir7_eqL_" + std::to_string(si));
+        model.addConstr(dx >= eps - M * (1 - dirVar[si][7]), "dir7_dx_" + std::to_string(si));
+        model.addConstr(dy <= -eps + M * (1 - dirVar[si][7]), "dir7_dy_" + std::to_string(si));
+        model.addConstr(dx + dy <= eps + M * (1 - dirVar[si][7]), "dir7_eqU_" + std::to_string(si));
+        model.addConstr(dx + dy >= -eps - M * (1 - dirVar[si][7]), "dir7_eqL_" + std::to_string(si));
     }
 
     if (cfg.enableSpacing) {

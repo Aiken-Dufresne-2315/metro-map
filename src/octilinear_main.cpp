@@ -11,7 +11,7 @@ int main(int argc, char** argv) {
     try {
         OctilinearOptimizer optimizer(input);
         OctilinearOptimizer::Config cfg;
-        cfg.timeLimitSec = 60.0;          // 求解时间上限
+        cfg.timeLimitSec = 240.0;         // 求解时间上限
         cfg.mipGap = 0.15;                // MIP gap
         cfg.neighborRadiusFactor = 1.2;   // 减少邻接范围以减少约束数量
         cfg.enableSeparation = false;     // 禁用角度差约束 (避免约束爆炸)
