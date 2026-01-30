@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\CodeSpace\Relayout\MetroMap\build\CMakeFiles\9f3c105a59268c85843e06548f10d889\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{1D8AA092-59DF-3DAE-A131-908C678EF945}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

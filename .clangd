@@ -1,0 +1,22 @@
+CompileFlags:
+  Add:
+    - "-std=c++17"
+    - "-IC:/CodeSpace/Relayout/MetroMap"
+    - "-IC:/CodeSpace/Relayout/MetroMap/include"
+    - "-IC:/gurobi1203/win64/include"
+    - "-IC:/Users/vcc/vcpkg/packages/nlohmann-json_x64-windows/include"
+    - "-IC:/Users/vcc/vcpkg/installed/x64-windows/include"
+    - "-DUSE_JSON=1"
+  Remove:
+    - "-W*"
+
+Diagnostics:
+  UnusedIncludes: None
+  ClangTidy:
+    Remove:
+      - modernize-use-trailing-return-type
+      - cppcoreguidelines-avoid-magic-numbers
+      - readability-magic-numbers
+
+Index:
+  Background: Build

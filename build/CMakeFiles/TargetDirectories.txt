@@ -1,0 +1,8 @@
+C:/CodeSpace/Relayout/MetroMap/build/CMakeFiles/metromap_lib.dir
+C:/CodeSpace/Relayout/MetroMap/build/CMakeFiles/json_reader_example.dir
+C:/CodeSpace/Relayout/MetroMap/build/CMakeFiles/metro_optimize.dir
+C:/CodeSpace/Relayout/MetroMap/build/CMakeFiles/metro_octilinear.dir
+C:/CodeSpace/Relayout/MetroMap/build/CMakeFiles/metro_preprocess.dir
+C:/CodeSpace/Relayout/MetroMap/build/CMakeFiles/INSTALL.dir
+C:/CodeSpace/Relayout/MetroMap/build/CMakeFiles/ALL_BUILD.dir
+C:/CodeSpace/Relayout/MetroMap/build/CMakeFiles/ZERO_CHECK.dir

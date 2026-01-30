@@ -1,0 +1,10 @@
+^C:\CODESPACE\RELAYOUT\METROMAP\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/CodeSpace/Relayout/MetroMap -BC:/CodeSpace/Relayout/MetroMap/build --check-stamp-file C:/CodeSpace/Relayout/MetroMap/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
