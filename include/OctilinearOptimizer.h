@@ -12,26 +12,38 @@ namespace Metro {
 class OctilinearOptimizer {
 public:
     struct Config {
-        double neighborRadiusFactor;
-        double minSpacingFactor;
+        double neighborRadiusFactor;   // Radius for non-adjacent spacing (multiple of d)
+        double minSpacingFactor;        // Min distance for non-adjacent nodes (multiple of d)
+        double minEdgeLengthFactor;     // Min edge length for connected nodes (multiple of d)
+        double edgeLengthPenaltyWeight; // Soft constraint: penalty weight for short edges (0 = disabled)
         double angleToleranceDeg;
         double minTurnDeg;
         double timeLimitSec;
         double mipGap;
         bool logToFile;
-        bool enableSpacing;
+        bool enableSpacing;             // Enable non-adjacent node spacing
+        bool enableMinEdgeLength;       // Enable minimum edge length for sections
+        bool enablePointToEdgeDistance; // Enable point-to-edge distance constraint
+        double pointToEdgeRadiusFactor; // Radius for point-edge pair filtering (multiple of d)
+        double minPointToEdgeDistFactor; // Min distance from point to non-incident edge (multiple of d)
         bool enableSeparation;
         bool enableCircularOrder;
         
         Config()
-            : neighborRadiusFactor(2.0)
-            , minSpacingFactor(1.0)
+            : neighborRadiusFactor(3.0)     // Search within 3x average section length
+            , minSpacingFactor(1.0)         // Non-adjacent nodes must be >= xxx * d apart
+            , minEdgeLengthFactor(1.0)      // Connected nodes must be >= xxx * d apart
+            , edgeLengthPenaltyWeight(100.0) // Soft penalty for edges shorter than minEdgeLen
             , angleToleranceDeg(22.5)
             , minTurnDeg(45.0)
             , timeLimitSec(240.0)
             , mipGap(0.05)
             , logToFile(true)
             , enableSpacing(true)
+            , enableMinEdgeLength(true)     // Enable by default
+            , enablePointToEdgeDistance(true) // Enable by default
+            , pointToEdgeRadiusFactor(2.0)  // Check point-edge pairs within 2*d
+            , minPointToEdgeDistFactor(0.3) // Min distance: 0.3*d
             , enableSeparation(false)
             , enableCircularOrder(false)
         {}
@@ -71,8 +83,10 @@ private:
 
     // Input
     std::string inputPath;
-    std::vector<Node> nodes;
-    std::unordered_map<std::string, size_t> idToIndex;
+    std::vector<Node> nodes;          // Only section endpoints (for optimization)
+    std::vector<Node> allNodes;       // All nodes (for output)
+    std::unordered_map<std::string, size_t> idToIndex;      // endpoint id -> index in nodes
+    std::unordered_map<std::string, size_t> allIdToIndex;   // all node id -> index in allNodes
     std::vector<Edge> edges;
     std::vector<Section> sections;
     std::unordered_map<std::string, std::string> lineColors;
@@ -83,6 +97,9 @@ private:
 
     // Neighbor map: node index -> nearby node indices within radius
     std::vector<std::vector<int>> neighborMap;
+    
+    // Node to lines mapping: nodeId -> set of lineIds passing through this node
+    std::unordered_map<std::string, std::unordered_set<std::string>> nodeLinesMap;
 
     struct Incident {
         int sectionIdx = -1;
@@ -103,6 +120,16 @@ private:
     void buildBounds();
     void buildNeighborMap(double radius);
     void buildIncidents();
+    void buildNodeLinesMap(); // Build map: nodeId -> set of lineIds
+    
+    // Point-to-edge filtering
+    struct NodeSectionPair {
+        int nodeIdx;
+        int sectionIdx;
+        double initDist; // Initial distance for reference
+    };
+    std::vector<NodeSectionPair> buildPointEdgePairs(double radius);
+    bool shareLines(const std::string& nodeId, const Section& section) const;
 
     // Math helpers
     static double chebyshev(double x1, double y1, double x2, double y2);

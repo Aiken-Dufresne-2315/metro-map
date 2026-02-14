@@ -55,7 +55,6 @@ if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT
     "C:/CodeSpace/Relayout/MetroMap/include/Coord2.h"
     "C:/CodeSpace/Relayout/MetroMap/include/Commons.h"
     "C:/CodeSpace/Relayout/MetroMap/include/MapFileReader.h"
-    "C:/CodeSpace/Relayout/MetroMap/include/LayoutOptimizer.h"
     "C:/CodeSpace/Relayout/MetroMap/include/Degree2Preprocessor.h"
     "C:/CodeSpace/Relayout/MetroMap/include/OctilinearOptimizer.h"
     )

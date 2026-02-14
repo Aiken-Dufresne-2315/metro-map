@@ -65,6 +65,13 @@ public:
     void writeJson(const std::string& outPath, const Result& result) const;
 
     /**
+     * @brief Write result to JSON file with only section endpoints (no interpolated internal vertices)
+     * @param outPath Output file path
+     * @param result Preprocessing result
+     */
+    void writeJsonEndpointsOnly(const std::string& outPath, const Result& result) const;
+
+    /**
      * @brief Get identified degree-2 paths (for debugging)
      */
     const std::vector<Degree2Path>& getDegree2Paths() const { return degree2Paths; }

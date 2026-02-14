@@ -3,6 +3,7 @@ from pathlib import Path
 import matplotlib.pyplot as plt
 import numpy as np
 import sys
+from collections import defaultdict
 
 # Paths
 ROOT = Path(__file__).resolve().parent
@@ -19,8 +20,8 @@ else:
 SMALL_RADIUS = 4      # points for deg 1-2 (solid)
 BIG_RADIUS_BASE = 6   # base size for hollow nodes deg>=3
 BIG_RADIUS_STEP = 1   # size growth per extra degree
-EDGE_WIDTH = 1
-OFFSET_DISTANCE = 0.008  # Distance between parallel lines for shared segments
+EDGE_WIDTH = 1.5
+OFFSET_DISTANCE = 0.006  # Distance between parallel lines for shared segments
 
 # Load data
 with INPUT_JSON.open("r", encoding="utf-8") as f:
@@ -29,6 +30,7 @@ with INPUT_JSON.open("r", encoding="utf-8") as f:
 nodes = data.get("nodes", [])
 edges = data.get("edges", [])
 lines = data.get("lines", [])
+sections = data.get("sections", [])
 
 # Build line color map
 line_color = {line.get("id", ""): line.get("color", "#888888") for line in lines}
@@ -60,9 +62,9 @@ for e in edges:
     
     edge_draw_list.append((s, t, lines_meta))
 
-fig, ax = plt.subplots(figsize=(9, 7))
+fig, ax = plt.subplots(figsize=(12, 10))
 
-# Draw edges with offset for shared segments
+# Draw edges with offset for shared segments (multiple lines on same edge)
 for s, t, edge_lines in edge_draw_list:
     x1, y1 = coords[s]
     x2, y2 = coords[t]
@@ -95,6 +97,11 @@ for s, t, edge_lines in edge_draw_list:
             
             color = line_color.get(str(line_id), "#888888")
             ax.plot([x_start, x_end], [y_start, y_end], color=color, linewidth=EDGE_WIDTH, solid_capstyle="round")
+    else:
+        # Zero-length edge, just draw a point
+        for line_id in edge_lines:
+            color = line_color.get(str(line_id), "#888888")
+            ax.scatter([x1], [y1], s=EDGE_WIDTH**2, color=color)
 
 # Draw nodes
 for nid, (x, y) in coords.items():

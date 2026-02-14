@@ -28,9 +28,6 @@
     <ClCompile Include="C:\CodeSpace\Relayout\MetroMap\src\MapFileReader.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="C:\CodeSpace\Relayout\MetroMap\src\LayoutOptimizer.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
     <ClCompile Include="C:\CodeSpace\Relayout\MetroMap\src\Degree2Preprocessor.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
@@ -64,9 +61,6 @@
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="C:\CodeSpace\Relayout\MetroMap\include\MapFileReader.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="C:\CodeSpace\Relayout\MetroMap\include\LayoutOptimizer.h">
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="C:\CodeSpace\Relayout\MetroMap\include\Degree2Preprocessor.h">

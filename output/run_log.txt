@@ -1,0 +1,91 @@
+[OctilinearOptimizer] Loaded averageEdgeLength from metadata: 0.0290222
+[OctilinearOptimizer] Using precomputed average edge length d = 0.0290222
+[OctilinearOptimizer] solve() starting...
+[OctilinearOptimizer] d = 0.0290222, nodes = 51, sections = 71
+[OctilinearOptimizer] Neighbor pairs for spacing: 16 (radius = 0.0290222, d = 0.0290222)
+[OctilinearOptimizer] Creating Gurobi environment...
+Set parameter Username
+Set parameter LicenseID to value 2695595
+Academic license - for non-commercial use only - expires 2026-08-14
+[OctilinearOptimizer] Creating model...
+Set parameter TimeLimit to value 600
+Set parameter MIPGap to value 0.15
+Set parameter LogFile to value "output/octilinear.log"
+[OctilinearOptimizer] Starting optimization...
+[OctilinearOptimizer] Model: 0 constraints, 670 variables
+Gurobi Optimizer version 12.0.3 build v12.0.3rc0 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) i9-14900K, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 32 logical processors, using up to 32 threads
+
+Non-default parameters:
+TimeLimit  600
+MIPGap  0.15
+
+Optimize a model with 2139 rows, 686 columns and 7876 nonzeros
+Model fingerprint: 0x2312555c
+Model has 102 quadratic objective terms
+Variable types: 118 continuous, 568 integer (568 binary)
+Coefficient statistics:
+  Matrix range     [7e-01, 1e+00]
+  Objective range  [1e+03, 1e+03]
+  QObjective range [2e+00, 2e+00]
+  Bounds range     [1e+00, 7e+02]
+  RHS range        [2e-02, 1e+00]
+Presolve removed 341 rows and 88 columns
+Presolve time: 0.01s
+Presolved: 1798 rows, 598 columns, 6696 nonzeros
+Presolved model has 102 quadratic objective terms
+Variable types: 102 continuous, 496 integer (496 binary)
+
+Root relaxation: objective 0.000000e+00, 247 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0    0.00000    0  121          -    0.00000      -     -    0s
+H    0     0                       1.6941834    0.00000   100%     -    0s
+     0     0    0.00000    0  129    1.69418    0.00000   100%     -    0s
+H    0     0                       0.7850045    0.00000   100%     -    0s
+     0     0    0.00000    0  136    0.78500    0.00000   100%     -    0s
+     0     0    0.00000    0  137    0.78500    0.00000   100%     -    0s
+     0     0    0.01068    0  140    0.78500    0.01068  98.6%     -    0s
+     0     0    0.01212    0  140    0.78500    0.01212  98.5%     -    0s
+     0     0    0.01377    0  144    0.78500    0.01377  98.2%     -    0s
+H    0     0                       0.7082128    0.01377  98.1%     -    0s
+H    0     0                       0.6633806    0.01377  97.9%     -    0s
+H    0     0                       0.6530095    0.01377  97.9%     -    0s
+H    0     0                       0.6521185    0.01377  97.9%     -    0s
+H    0     0                       0.6498034    0.01377  97.9%     -    0s
+H    0     0                       0.6493742    0.01377  97.9%     -    0s
+H    0     0                       0.6398865    0.01377  97.8%     -    0s
+H    0     0                       0.6325185    0.01377  97.8%     -    0s
+H    0     0                       0.6275246    0.01377  97.8%     -    0s
+     0     2    0.01377    0  144    0.62752    0.01377  97.8%     -    0s
+H   31    56                       0.5244674    0.01377  97.4%   9.1    0s
+H   32    56                       0.4522948    0.01377  97.0%   9.0    0s
+H   34    56                       0.4404713    0.01377  96.9%   8.7    0s
+H   41    56                       0.3548018    0.01377  96.1%   7.9    0s
+H  300   280                       0.3458213    0.01377  96.0%   5.3    0s
+H 1471  1358                       0.3414731    0.01377  96.0%   4.8    0s
+H 1474  1323                       0.3359877    0.01377  95.9%   4.8    0s
+H 1478  1323                       0.3359875    0.01377  95.9%   4.8    0s
+H 1480  1319                       0.3118026    0.01377  95.6%   4.8    0s
+H 1489  1319                       0.2883640    0.01377  95.2%   4.8    0s
+H 1491  1319                       0.2562240    0.01377  94.6%   4.8    0s
+H 6081  4041                       0.1887855    0.01377  92.7%   5.1    0s
+H 6084  4041                       0.1887682    0.01377  92.7%   5.1    0s
+H 6323  2225                       0.1270665    0.01377  89.2%   5.1    0s
+H 6323  2221                       0.1267400    0.01377  89.1%   5.1    0s
+H 6323  2187                       0.1254054    0.01377  89.0%   5.1    0s
+H 6323  2135                       0.1238971    0.01377  88.9%   5.1    0s
+H 6323  1895                       0.1161997    0.01377  88.1%   5.1    0s
+H 6323  1602                       0.1064332    0.01377  87.1%   5.1    0s
+H 6330  1423                       0.0917386    0.01377  85.0%   5.1    0s
+H 6330  1351                       0.0917349    0.01377  85.0%   5.1    0s
+H 6330  1284                       0.0913343    0.01377  84.9%   5.1    0s
+H 6330  1219                       0.0911257    0.01377  84.9%   5.1    0s
+H 6330  1158                       0.0909061    0.01377  84.8%   5.1    0s
+H 6571  1163                       0.0899883    0.01377  84.7%   5.2    0s
+H 6573  1107                       0.0830312    0.01377  83.4%   5.2    0s
+H 6574  1054                       0.0775008    0.01377  82.2%   5.2    0s

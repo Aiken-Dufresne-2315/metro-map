@@ -182,10 +182,6 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
       <Project>{54CE70B1-6D3A-39E6-905B-7847F09FB652}</Project>
       <Name>metro_octilinear</Name>
     </ProjectReference>
-    <ProjectReference Include="C:\CodeSpace\Relayout\MetroMap\build\metro_optimize.vcxproj">
-      <Project>{56D6006D-0FBB-3288-B8D2-DE47531E9E6D}</Project>
-      <Name>metro_optimize</Name>
-    </ProjectReference>
     <ProjectReference Include="C:\CodeSpace\Relayout\MetroMap\build\metro_preprocess.vcxproj">
       <Project>{0E9DE55D-D834-3B2F-BF32-64C34256AA63}</Project>
       <Name>metro_preprocess</Name>

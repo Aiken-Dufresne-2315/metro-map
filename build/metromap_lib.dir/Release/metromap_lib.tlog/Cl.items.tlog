@@ -7,6 +7,5 @@ C:\CodeSpace\Relayout\MetroMap\src\BaseSectionProperty.cpp;C:\CodeSpace\Relayout
 C:\CodeSpace\Relayout\MetroMap\src\Coord2.cpp;C:\CodeSpace\Relayout\MetroMap\build\metromap_lib.dir\Release\Coord2.obj
 C:\CodeSpace\Relayout\MetroMap\src\Commons.cpp;C:\CodeSpace\Relayout\MetroMap\build\metromap_lib.dir\Release\Commons.obj
 C:\CodeSpace\Relayout\MetroMap\src\MapFileReader.cpp;C:\CodeSpace\Relayout\MetroMap\build\metromap_lib.dir\Release\MapFileReader.obj
-C:\CodeSpace\Relayout\MetroMap\src\LayoutOptimizer.cpp;C:\CodeSpace\Relayout\MetroMap\build\metromap_lib.dir\Release\LayoutOptimizer.obj
 C:\CodeSpace\Relayout\MetroMap\src\Degree2Preprocessor.cpp;C:\CodeSpace\Relayout\MetroMap\build\metromap_lib.dir\Release\Degree2Preprocessor.obj
 C:\CodeSpace\Relayout\MetroMap\src\OctilinearOptimizer.cpp;C:\CodeSpace\Relayout\MetroMap\build\metromap_lib.dir\Release\OctilinearOptimizer.obj

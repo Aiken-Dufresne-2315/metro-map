@@ -77,7 +77,6 @@ set(SOURCES
     src/Coord2.cpp
     src/Commons.cpp
     src/MapFileReader.cpp
-    src/LayoutOptimizer.cpp
     src/Degree2Preprocessor.cpp
     src/OctilinearOptimizer.cpp
 )
@@ -93,7 +92,6 @@ set(HEADERS
     include/Coord2.h
     include/Commons.h
     include/MapFileReader.h
-    include/LayoutOptimizer.h
     include/Degree2Preprocessor.h
     include/OctilinearOptimizer.h
 )
@@ -174,10 +172,6 @@ endif()
 
 # Optimization executable (Gurobi libs inherited from metromap_lib)
 if(GUROBI_FOUND)
-    add_executable(metro_optimize src/metro_optimize_main.cpp)
-    target_link_libraries(metro_optimize PRIVATE metromap_lib)
-    message(STATUS "metro_optimize will be built with Gurobi")
-
     add_executable(metro_octilinear src/octilinear_main.cpp)
     target_link_libraries(metro_octilinear PRIVATE metromap_lib)
     message(STATUS "metro_octilinear will be built with Gurobi")

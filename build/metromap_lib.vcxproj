@@ -301,7 +301,6 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
     <ClCompile Include="C:\CodeSpace\Relayout\MetroMap\src\Coord2.cpp" />
     <ClCompile Include="C:\CodeSpace\Relayout\MetroMap\src\Commons.cpp" />
     <ClCompile Include="C:\CodeSpace\Relayout\MetroMap\src\MapFileReader.cpp" />
-    <ClCompile Include="C:\CodeSpace\Relayout\MetroMap\src\LayoutOptimizer.cpp" />
     <ClCompile Include="C:\CodeSpace\Relayout\MetroMap\src\Degree2Preprocessor.cpp" />
     <ClCompile Include="C:\CodeSpace\Relayout\MetroMap\src\OctilinearOptimizer.cpp" />
     <ClInclude Include="C:\CodeSpace\Relayout\MetroMap\include\BaseVertexProperty.h" />
@@ -313,7 +312,6 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
     <ClInclude Include="C:\CodeSpace\Relayout\MetroMap\include\Coord2.h" />
     <ClInclude Include="C:\CodeSpace\Relayout\MetroMap\include\Commons.h" />
     <ClInclude Include="C:\CodeSpace\Relayout\MetroMap\include\MapFileReader.h" />
-    <ClInclude Include="C:\CodeSpace\Relayout\MetroMap\include\LayoutOptimizer.h" />
     <ClInclude Include="C:\CodeSpace\Relayout\MetroMap\include\Degree2Preprocessor.h" />
     <ClInclude Include="C:\CodeSpace\Relayout\MetroMap\include\OctilinearOptimizer.h" />
   </ItemGroup>
