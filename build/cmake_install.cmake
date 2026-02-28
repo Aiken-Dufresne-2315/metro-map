@@ -46,42 +46,11 @@ endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/include/metromap" TYPE FILE FILES
-    "C:/CodeSpace/Relayout/MetroMap/include/BaseVertexProperty.h"
-    "C:/CodeSpace/Relayout/MetroMap/include/BaseEdgeProperty.h"
-    "C:/CodeSpace/Relayout/MetroMap/include/BaseUGraphProperty.h"
-    "C:/CodeSpace/Relayout/MetroMap/include/BaseGraphProperty.h"
-    "C:/CodeSpace/Relayout/MetroMap/include/BaseLineProperty.h"
     "C:/CodeSpace/Relayout/MetroMap/include/BaseSectionProperty.h"
-    "C:/CodeSpace/Relayout/MetroMap/include/Coord2.h"
-    "C:/CodeSpace/Relayout/MetroMap/include/Commons.h"
-    "C:/CodeSpace/Relayout/MetroMap/include/MapFileReader.h"
     "C:/CodeSpace/Relayout/MetroMap/include/Degree2Preprocessor.h"
     "C:/CodeSpace/Relayout/MetroMap/include/OctilinearOptimizer.h"
+    "C:/CodeSpace/Relayout/MetroMap/include/UniformOptimizer.h"
     )
-endif()
-
-if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
-  if(CMAKE_INSTALL_CONFIG_NAME MATCHES "^([Dd][Ee][Bb][Uu][Gg])$")
-    file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/bin" TYPE EXECUTABLE FILES "C:/CodeSpace/Relayout/MetroMap/build/bin/Debug/json_reader_example.exe")
-  elseif(CMAKE_INSTALL_CONFIG_NAME MATCHES "^([Rr][Ee][Ll][Ee][Aa][Ss][Ee])$")
-    file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/bin" TYPE EXECUTABLE FILES "C:/CodeSpace/Relayout/MetroMap/build/bin/Release/json_reader_example.exe")
-  elseif(CMAKE_INSTALL_CONFIG_NAME MATCHES "^([Mm][Ii][Nn][Ss][Ii][Zz][Ee][Rr][Ee][Ll])$")
-    file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/bin" TYPE EXECUTABLE FILES "C:/CodeSpace/Relayout/MetroMap/build/bin/MinSizeRel/json_reader_example.exe")
-  elseif(CMAKE_INSTALL_CONFIG_NAME MATCHES "^([Rr][Ee][Ll][Ww][Ii][Tt][Hh][Dd][Ee][Bb][Ii][Nn][Ff][Oo])$")
-    file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/bin" TYPE EXECUTABLE FILES "C:/CodeSpace/Relayout/MetroMap/build/bin/RelWithDebInfo/json_reader_example.exe")
-  endif()
-endif()
-
-if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
-  if(CMAKE_INSTALL_CONFIG_NAME MATCHES "^([Dd][Ee][Bb][Uu][Gg])$")
-    include("C:/CodeSpace/Relayout/MetroMap/build/CMakeFiles/json_reader_example.dir/install-cxx-module-bmi-Debug.cmake" OPTIONAL)
-  elseif(CMAKE_INSTALL_CONFIG_NAME MATCHES "^([Rr][Ee][Ll][Ee][Aa][Ss][Ee])$")
-    include("C:/CodeSpace/Relayout/MetroMap/build/CMakeFiles/json_reader_example.dir/install-cxx-module-bmi-Release.cmake" OPTIONAL)
-  elseif(CMAKE_INSTALL_CONFIG_NAME MATCHES "^([Mm][Ii][Nn][Ss][Ii][Zz][Ee][Rr][Ee][Ll])$")
-    include("C:/CodeSpace/Relayout/MetroMap/build/CMakeFiles/json_reader_example.dir/install-cxx-module-bmi-MinSizeRel.cmake" OPTIONAL)
-  elseif(CMAKE_INSTALL_CONFIG_NAME MATCHES "^([Rr][Ee][Ll][Ww][Ii][Tt][Hh][Dd][Ee][Bb][Ii][Nn][Ff][Oo])$")
-    include("C:/CodeSpace/Relayout/MetroMap/build/CMakeFiles/json_reader_example.dir/install-cxx-module-bmi-RelWithDebInfo.cmake" OPTIONAL)
-  endif()
 endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT

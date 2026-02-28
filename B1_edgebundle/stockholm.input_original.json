@@ -1,0 +1,1784 @@
+{
+  "nodes": [
+    {
+      "id": "4225502317",
+      "label": "Duvbo",
+      "metadata": {
+        "x": 429.9523,
+        "y": 266.4936
+      }
+    },
+    {
+      "id": "4225502331",
+      "label": "Hjulsta",
+      "metadata": {
+        "x": 212.5571,
+        "y": 108.6204
+      }
+    },
+    {
+      "id": "4225502334",
+      "label": "Huvudsta",
+      "metadata": {
+        "x": 492.4987,
+        "y": 366.0357
+      }
+    },
+    {
+      "id": "4225502342",
+      "label": "Kungsträdgården",
+      "metadata": {
+        "x": 733.3569,
+        "y": 468.7318
+      }
+    },
+    {
+      "id": "4225502358",
+      "label": "Rinkeby",
+      "metadata": {
+        "x": 326.8128,
+        "y": 151.7098
+      }
+    },
+    {
+      "id": "4225502359",
+      "label": "Rissne",
+      "metadata": {
+        "x": 360.2609,
+        "y": 221.9792
+      }
+    },
+    {
+      "id": "4225502362",
+      "label": "Rådhuset",
+      "metadata": {
+        "x": 647.1681,
+        "y": 473.6994
+      }
+    },
+    {
+      "id": "4225502374",
+      "label": "Solna strand",
+      "metadata": {
+        "x": 453.4352,
+        "y": 339.1397
+      }
+    },
+    {
+      "id": "4225502376",
+      "label": "Stadshagen",
+      "metadata": {
+        "x": 577.5564,
+        "y": 436.5144
+      }
+    },
+    {
+      "id": "4225502379",
+      "label": "Sundbybergs centrum",
+      "metadata": {
+        "x": 451.4721,
+        "y": 304.8745
+      }
+    },
+    {
+      "id": "4225502384",
+      "label": "Tensta",
+      "metadata": {
+        "x": 250.0859,
+        "y": 117.873
+      }
+    },
+    {
+      "id": "4225502889",
+      "label": "Västra skogen",
+      "metadata": {
+        "x": 540.3066,
+        "y": 378.1733
+      }
+    },
+    {
+      "id": "5190430369",
+      "label": "Fridhemsplan",
+      "metadata": {
+        "x": 608.4983,
+        "y": 458.4178
+      }
+    },
+    {
+      "id": "5190465484",
+      "label": "T-Centralen",
+      "metadata": {
+        "x": 699.3508,
+        "y": 463.1363
+      }
+    },
+    {
+      "id": "4225502305",
+      "label": "Akalla",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 283.9675,
+        "y": 0.0
+      }
+    },
+    {
+      "id": "4225502328",
+      "label": "Hallonbergen",
+      "metadata": {
+        "x": 445.0496,
+        "y": 224.884
+      }
+    },
+    {
+      "id": "4225502333",
+      "label": "Husby",
+      "metadata": {
+        "x": 327.62,
+        "y": 41.0715
+      }
+    },
+    {
+      "id": "4225502343",
+      "label": "Kista",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 367.4308,
+        "y": 70.3043
+      }
+    },
+    {
+      "id": "4225502354",
+      "label": "Näckrosen",
+      "metadata": {
+        "x": 479.3846,
+        "y": 269.3735
+      }
+    },
+    {
+      "id": "4225502373",
+      "label": "Solna centrum",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 525.3639,
+        "y": 313.4644
+      }
+    },
+    {
+      "id": "254879655",
+      "label": "Sätra",
+      "metadata": {
+        "x": 306.8974,
+        "y": 721.8272
+      }
+    },
+    {
+      "id": "1128662607",
+      "label": "Bredäng",
+      "metadata": {
+        "x": 341.1028,
+        "y": 669.7094
+      }
+    },
+    {
+      "id": "2392009092",
+      "label": "Skärholmen",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 265.6914,
+        "y": 768.5439
+      }
+    },
+    {
+      "id": "2392108057",
+      "label": "Vårby gård",
+      "metadata": {
+        "x": 200.4494,
+        "y": 834.0251
+      }
+    },
+    {
+      "id": "2392735103",
+      "label": "Fittja",
+      "metadata": {
+        "x": 135.5562,
+        "y": 931.9827
+      }
+    },
+    {
+      "id": "4225502306",
+      "label": "Alby",
+      "metadata": {
+        "x": 92.6462,
+        "y": 973.2734
+      }
+    },
+    {
+      "id": "4225502308",
+      "label": "Aspudden",
+      "metadata": {
+        "x": 533.0819,
+        "y": 605.0454
+      }
+    },
+    {
+      "id": "4225502309",
+      "label": "Axelsberg",
+      "metadata": {
+        "x": 456.8981,
+        "y": 616.8989
+      }
+    },
+    {
+      "id": "4225502323",
+      "label": "Gamla stan",
+      "metadata": {
+        "x": 719.037,
+        "y": 512.5237
+      }
+    },
+    {
+      "id": "4225502329",
+      "label": "Hallunda",
+      "metadata": {
+        "x": 35.0425,
+        "y": 954.3495
+      }
+    },
+    {
+      "id": "4225502332",
+      "label": "Hornstull",
+      "metadata": {
+        "x": 627.5916,
+        "y": 553.2215
+      }
+    },
+    {
+      "id": "4225502341",
+      "label": "Karlaplan",
+      "metadata": {
+        "x": 790.0189,
+        "y": 420.6797
+      }
+    },
+    {
+      "id": "4225502346",
+      "label": "Liljeholmen",
+      "metadata": {
+        "x": 593.7199,
+        "y": 582.0906
+      }
+    },
+    {
+      "id": "4225502347",
+      "label": "Mariatorget",
+      "metadata": {
+        "x": 701.9317,
+        "y": 547.9001
+      }
+    },
+    {
+      "id": "4225502348",
+      "label": "Masmo",
+      "metadata": {
+        "x": 194.3258,
+        "y": 918.6194
+      }
+    },
+    {
+      "id": "4225502351",
+      "label": "Mälarhöjden",
+      "metadata": {
+        "x": 404.2422,
+        "y": 635.5039
+      }
+    },
+    {
+      "id": "4225502353",
+      "label": "Norsborg",
+      "metadata": {
+        "x": 0.0,
+        "y": 951.081
+      }
+    },
+    {
+      "id": "4225502360",
+      "label": "Ropsten",
+      "metadata": {
+        "x": 818.5641,
+        "y": 323.1008
+      }
+    },
+    {
+      "id": "4225502371",
+      "label": "Slussen",
+      "metadata": {
+        "x": 733.1626,
+        "y": 533.1068
+      }
+    },
+    {
+      "id": "4225502890",
+      "label": "Vårberg",
+      "metadata": {
+        "x": 218.2223,
+        "y": 774.259
+      }
+    },
+    {
+      "id": "4225502891",
+      "label": "Zinkensdamm",
+      "metadata": {
+        "x": 669.7791,
+        "y": 543.1168
+      }
+    },
+    {
+      "id": "4225503126",
+      "label": "Örnsberg",
+      "metadata": {
+        "x": 494.4469,
+        "y": 611.2985
+      }
+    },
+    {
+      "id": "4225503127",
+      "label": "Östermalmstorg",
+      "metadata": {
+        "x": 747.1537,
+        "y": 445.4282
+      }
+    },
+    {
+      "id": "4937352125",
+      "label": "Gärdet",
+      "metadata": {
+        "x": 809.147,
+        "y": 387.2366
+      }
+    },
+    {
+      "id": "60746176",
+      "label": "Tekniska högskolan",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 729.4506,
+        "y": 387.1967
+      }
+    },
+    {
+      "id": "1332810633",
+      "label": "Hägerstensåsen",
+      "metadata": {
+        "x": 466.8035,
+        "y": 668.5235
+      }
+    },
+    {
+      "id": "4225502312",
+      "label": "Bergshamra",
+      "metadata": {
+        "x": 633.7351,
+        "y": 190.0508
+      }
+    },
+    {
+      "id": "4225502316",
+      "label": "Danderyds sjukhus",
+      "metadata": {
+        "x": 647.786,
+        "y": 136.7471
+      }
+    },
+    {
+      "id": "4225502322",
+      "label": "Fruängen",
+      "metadata": {
+        "x": 429.9473,
+        "y": 715.7285
+      }
+    },
+    {
+      "id": "4225502350",
+      "label": "Midsommarkransen",
+      "metadata": {
+        "x": 561.6421,
+        "y": 629.4351
+      }
+    },
+    {
+      "id": "4225502352",
+      "label": "Mörby centrum",
+      "metadata": {
+        "x": 632.051,
+        "y": 94.3702
+      }
+    },
+    {
+      "id": "4225502375",
+      "label": "Stadion",
+      "metadata": {
+        "x": 756.5359,
+        "y": 406.6438
+      }
+    },
+    {
+      "id": "4225502383",
+      "label": "Telefonplan",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 524.1381,
+        "y": 649.8687
+      }
+    },
+    {
+      "id": "4225502386",
+      "label": "Universitetet",
+      "metadata": {
+        "x": 682.6442,
+        "y": 280.7139
+      }
+    },
+    {
+      "id": "4225502388",
+      "label": "Västertorp",
+      "metadata": {
+        "x": 435.0744,
+        "y": 688.9023
+      }
+    },
+    {
+      "id": "146868479",
+      "label": "Björkhagen",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 855.5499,
+        "y": 689.5201
+      }
+    },
+    {
+      "id": "4225502304",
+      "label": "Abrahamsberg",
+      "metadata": {
+        "x": 398.5421,
+        "y": 438.8761
+      }
+    },
+    {
+      "id": "4225502307",
+      "label": "Alvik",
+      "metadata": {
+        "x": 479.1255,
+        "y": 455.8717
+      }
+    },
+    {
+      "id": "4225502310",
+      "label": "Bagarmossen",
+      "metadata": {
+        "x": 900.3533,
+        "y": 772.6047
+      }
+    },
+    {
+      "id": "4225502315",
+      "label": "Brommaplan",
+      "metadata": {
+        "x": 358.7811,
+        "y": 428.8213
+      }
+    },
+    {
+      "id": "4225502326",
+      "label": "Gullmarsplan",
+      "metadata": {
+        "x": 757.079,
+        "y": 643.4462
+      }
+    },
+    {
+      "id": "4225502330",
+      "label": "Hammarbyhöjden",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 824.02,
+        "y": 669.5898
+      }
+    },
+    {
+      "id": "4225502338",
+      "label": "Hötorget",
+      "metadata": {
+        "x": 707.9806,
+        "y": 442.4088
+      }
+    },
+    {
+      "id": "4225502344",
+      "label": "Kristineberg",
+      "metadata": {
+        "x": 540.8149,
+        "y": 460.5255
+      }
+    },
+    {
+      "id": "4225502345",
+      "label": "Kärrtorp",
+      "metadata": {
+        "x": 853.1383,
+        "y": 728.5138
+      }
+    },
+    {
+      "id": "4225502349",
+      "label": "Medborgarplatsen",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 736.0774,
+        "y": 556.8289
+      }
+    },
+    {
+      "id": "4225502357",
+      "label": "Odenplan",
+      "metadata": {
+        "x": 670.5365,
+        "y": 402.2242
+      }
+    },
+    {
+      "id": "4225502363",
+      "label": "Rådmansgatan",
+      "metadata": {
+        "x": 696.1221,
+        "y": 417.7898
+      }
+    },
+    {
+      "id": "4225502366",
+      "label": "Sankt Eriksplan",
+      "metadata": {
+        "x": 634.3878,
+        "y": 416.315
+      }
+    },
+    {
+      "id": "4225502367",
+      "label": "Skanstull",
+      "metadata": {
+        "x": 743.8502,
+        "y": 592.6836
+      }
+    },
+    {
+      "id": "4225502368",
+      "label": "Skarpnäck",
+      "metadata": {
+        "x": 905.2511,
+        "y": 826.5213
+      }
+    },
+    {
+      "id": "4225502370",
+      "label": "Skärmarbrink",
+      "metadata": {
+        "x": 783.1927,
+        "y": 664.4826
+      }
+    },
+    {
+      "id": "4225502377",
+      "label": "Stora mossen",
+      "metadata": {
+        "x": 433.3056,
+        "y": 449.4741
+      }
+    },
+    {
+      "id": "4225502385",
+      "label": "Thorildsplan",
+      "metadata": {
+        "x": 571.8464,
+        "y": 466.4697
+      }
+    },
+    {
+      "id": "4225503125",
+      "label": "Åkeshov",
+      "metadata": {
+        "x": 315.0539,
+        "y": 407.451
+      }
+    },
+    {
+      "id": "4225502319",
+      "label": "Farsta strand",
+      "metadata": {
+        "x": 817.6324,
+        "y": 1000.0
+      }
+    },
+    {
+      "id": "4225502320",
+      "label": "Farsta",
+      "metadata": {
+        "wheelchair": "limited",
+        "x": 794.6328,
+        "y": 954.1253
+      }
+    },
+    {
+      "id": "4225502325",
+      "label": "Gubbängen",
+      "metadata": {
+        "x": 761.1448,
+        "y": 842.0969
+      }
+    },
+    {
+      "id": "4225502337",
+      "label": "Hökarängen",
+      "metadata": {
+        "x": 763.3122,
+        "y": 876.9301
+      }
+    },
+    {
+      "id": "4225502365",
+      "label": "Sandsborg",
+      "metadata": {
+        "x": 789.132,
+        "y": 720.0335
+      }
+    },
+    {
+      "id": "4225502369",
+      "label": "Skogskyrkogården",
+      "metadata": {
+        "x": 798.7882,
+        "y": 758.7332
+      }
+    },
+    {
+      "id": "4225502382",
+      "label": "Tallkrogen",
+      "metadata": {
+        "x": 772.3955,
+        "y": 798.3597
+      }
+    },
+    {
+      "id": "60884889",
+      "label": "Hagsätra",
+      "metadata": {
+        "x": 565.2843,
+        "y": 848.0261
+      }
+    },
+    {
+      "id": "2069718820",
+      "label": "Högdalen",
+      "metadata": {
+        "x": 650.8752,
+        "y": 841.2997
+      }
+    },
+    {
+      "id": "4225502311",
+      "label": "Bandhagen",
+      "metadata": {
+        "x": 669.3307,
+        "y": 805.1311
+      }
+    },
+    {
+      "id": "4225502313",
+      "label": "Blackeberg",
+      "metadata": {
+        "x": 197.724,
+        "y": 372.3486
+      }
+    },
+    {
+      "id": "4225502318",
+      "label": "Enskede gård",
+      "metadata": {
+        "x": 727.5921,
+        "y": 700.1281
+      }
+    },
+    {
+      "id": "4225502324",
+      "label": "Globen",
+      "metadata": {
+        "x": 746.1871,
+        "y": 673.7253
+      }
+    },
+    {
+      "id": "4225502335",
+      "label": "Hässelby gård",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 88.1021,
+        "y": 269.807
+      }
+    },
+    {
+      "id": "4225502336",
+      "label": "Hässelby strand",
+      "metadata": {
+        "x": 55.4761,
+        "y": 300.9083
+      }
+    },
+    {
+      "id": "4225502339",
+      "label": "Islandstorget",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 228.9399,
+        "y": 386.3946
+      }
+    },
+    {
+      "id": "4225502340",
+      "label": "Johannelund",
+      "metadata": {
+        "x": 127.5094,
+        "y": 264.366
+      }
+    },
+    {
+      "id": "4225502361",
+      "label": "Råcksta",
+      "metadata": {
+        "x": 195.3174,
+        "y": 336.6434
+      }
+    },
+    {
+      "id": "4225502364",
+      "label": "Rågsved",
+      "metadata": {
+        "x": 609.5845,
+        "y": 880.4179
+      }
+    },
+    {
+      "id": "4225502372",
+      "label": "Sockenplan",
+      "metadata": {
+        "x": 727.8113,
+        "y": 734.9364
+      }
+    },
+    {
+      "id": "4225502378",
+      "label": "Stureby",
+      "metadata": {
+        "x": 686.9292,
+        "y": 781.13
+      }
+    },
+    {
+      "id": "4225502380",
+      "label": "Svedmyra",
+      "metadata": {
+        "x": 718.8975,
+        "y": 765.385
+      }
+    },
+    {
+      "id": "4225502387",
+      "label": "Vällingby",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 164.2161,
+        "y": 286.6282
+      }
+    },
+    {
+      "id": "4225503124",
+      "label": "Ängbyplan",
+      "metadata": {
+        "x": 267.5599,
+        "y": 408.8361
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "4225502342",
+      "target": "5190465484",
+      "metadata": {
+        "lines": [
+          "T10",
+          "T11"
+        ]
+      }
+    },
+    {
+      "source": "5190465484",
+      "target": "4225502362",
+      "metadata": {
+        "lines": [
+          "T10",
+          "T11"
+        ]
+      }
+    },
+    {
+      "source": "4225502362",
+      "target": "5190430369",
+      "metadata": {
+        "lines": [
+          "T10",
+          "T11"
+        ]
+      }
+    },
+    {
+      "source": "5190430369",
+      "target": "4225502376",
+      "metadata": {
+        "lines": [
+          "T10",
+          "T11"
+        ]
+      }
+    },
+    {
+      "source": "4225502376",
+      "target": "4225502889",
+      "metadata": {
+        "lines": [
+          "T10",
+          "T11"
+        ]
+      }
+    },
+    {
+      "source": "4225502889",
+      "target": "4225502334",
+      "metadata": {
+        "lines": [
+          "T10"
+        ]
+      }
+    },
+    {
+      "source": "4225502334",
+      "target": "4225502374",
+      "metadata": {
+        "lines": [
+          "T10"
+        ]
+      }
+    },
+    {
+      "source": "4225502374",
+      "target": "4225502379",
+      "metadata": {
+        "lines": [
+          "T10"
+        ]
+      }
+    },
+    {
+      "source": "4225502379",
+      "target": "4225502317",
+      "metadata": {
+        "lines": [
+          "T10"
+        ]
+      }
+    },
+    {
+      "source": "4225502317",
+      "target": "4225502359",
+      "metadata": {
+        "lines": [
+          "T10"
+        ]
+      }
+    },
+    {
+      "source": "4225502359",
+      "target": "4225502358",
+      "metadata": {
+        "lines": [
+          "T10"
+        ]
+      }
+    },
+    {
+      "source": "4225502358",
+      "target": "4225502384",
+      "metadata": {
+        "lines": [
+          "T10"
+        ]
+      }
+    },
+    {
+      "source": "4225502384",
+      "target": "4225502331",
+      "metadata": {
+        "lines": [
+          "T10"
+        ]
+      }
+    },
+    {
+      "source": "4225502889",
+      "target": "4225502373",
+      "metadata": {
+        "lines": [
+          "T11"
+        ]
+      }
+    },
+    {
+      "source": "4225502373",
+      "target": "4225502354",
+      "metadata": {
+        "lines": [
+          "T11"
+        ]
+      }
+    },
+    {
+      "source": "4225502354",
+      "target": "4225502328",
+      "metadata": {
+        "lines": [
+          "T11"
+        ]
+      }
+    },
+    {
+      "source": "4225502328",
+      "target": "4225502343",
+      "metadata": {
+        "lines": [
+          "T11"
+        ]
+      }
+    },
+    {
+      "source": "4225502343",
+      "target": "4225502333",
+      "metadata": {
+        "lines": [
+          "T11"
+        ]
+      }
+    },
+    {
+      "source": "4225502333",
+      "target": "4225502305",
+      "metadata": {
+        "lines": [
+          "T11"
+        ]
+      }
+    },
+    {
+      "source": "4225502360",
+      "target": "4937352125",
+      "metadata": {
+        "lines": [
+          "T13"
+        ]
+      }
+    },
+    {
+      "source": "4937352125",
+      "target": "4225502341",
+      "metadata": {
+        "lines": [
+          "T13"
+        ]
+      }
+    },
+    {
+      "source": "4225502341",
+      "target": "4225503127",
+      "metadata": {
+        "lines": [
+          "T13"
+        ]
+      }
+    },
+    {
+      "source": "4225503127",
+      "target": "5190465484",
+      "metadata": {
+        "lines": [
+          "T13",
+          "T14"
+        ]
+      }
+    },
+    {
+      "source": "5190465484",
+      "target": "4225502323",
+      "metadata": {
+        "lines": [
+          "T13",
+          "T14",
+          "T17",
+          "T18",
+          "T19"
+        ]
+      }
+    },
+    {
+      "source": "4225502323",
+      "target": "4225502371",
+      "metadata": {
+        "lines": [
+          "T13",
+          "T14",
+          "T17",
+          "T18",
+          "T19"
+        ]
+      }
+    },
+    {
+      "source": "4225502371",
+      "target": "4225502347",
+      "metadata": {
+        "lines": [
+          "T13",
+          "T14"
+        ]
+      }
+    },
+    {
+      "source": "4225502347",
+      "target": "4225502891",
+      "metadata": {
+        "lines": [
+          "T13",
+          "T14"
+        ]
+      }
+    },
+    {
+      "source": "4225502891",
+      "target": "4225502332",
+      "metadata": {
+        "lines": [
+          "T13",
+          "T14"
+        ]
+      }
+    },
+    {
+      "source": "4225502332",
+      "target": "4225502346",
+      "metadata": {
+        "lines": [
+          "T13",
+          "T14"
+        ]
+      }
+    },
+    {
+      "source": "4225502346",
+      "target": "4225502308",
+      "metadata": {
+        "lines": [
+          "T13"
+        ]
+      }
+    },
+    {
+      "source": "4225502308",
+      "target": "4225503126",
+      "metadata": {
+        "lines": [
+          "T13"
+        ]
+      }
+    },
+    {
+      "source": "4225503126",
+      "target": "4225502309",
+      "metadata": {
+        "lines": [
+          "T13"
+        ]
+      }
+    },
+    {
+      "source": "4225502309",
+      "target": "4225502351",
+      "metadata": {
+        "lines": [
+          "T13"
+        ]
+      }
+    },
+    {
+      "source": "4225502351",
+      "target": "1128662607",
+      "metadata": {
+        "lines": [
+          "T13"
+        ]
+      }
+    },
+    {
+      "source": "1128662607",
+      "target": "254879655",
+      "metadata": {
+        "lines": [
+          "T13"
+        ]
+      }
+    },
+    {
+      "source": "254879655",
+      "target": "2392009092",
+      "metadata": {
+        "lines": [
+          "T13"
+        ]
+      }
+    },
+    {
+      "source": "2392009092",
+      "target": "4225502890",
+      "metadata": {
+        "lines": [
+          "T13"
+        ]
+      }
+    },
+    {
+      "source": "4225502890",
+      "target": "2392108057",
+      "metadata": {
+        "lines": [
+          "T13"
+        ]
+      }
+    },
+    {
+      "source": "2392108057",
+      "target": "4225502348",
+      "metadata": {
+        "lines": [
+          "T13"
+        ]
+      }
+    },
+    {
+      "source": "4225502348",
+      "target": "2392735103",
+      "metadata": {
+        "lines": [
+          "T13"
+        ]
+      }
+    },
+    {
+      "source": "2392735103",
+      "target": "4225502306",
+      "metadata": {
+        "lines": [
+          "T13"
+        ]
+      }
+    },
+    {
+      "source": "4225502306",
+      "target": "4225502329",
+      "metadata": {
+        "lines": [
+          "T13"
+        ]
+      }
+    },
+    {
+      "source": "4225502329",
+      "target": "4225502353",
+      "metadata": {
+        "lines": [
+          "T13"
+        ]
+      }
+    },
+    {
+      "source": "4225502352",
+      "target": "4225502316",
+      "metadata": {
+        "lines": [
+          "T14"
+        ]
+      }
+    },
+    {
+      "source": "4225502316",
+      "target": "4225502312",
+      "metadata": {
+        "lines": [
+          "T14"
+        ]
+      }
+    },
+    {
+      "source": "4225502312",
+      "target": "4225502386",
+      "metadata": {
+        "lines": [
+          "T14"
+        ]
+      }
+    },
+    {
+      "source": "4225502386",
+      "target": "60746176",
+      "metadata": {
+        "lines": [
+          "T14"
+        ]
+      }
+    },
+    {
+      "source": "60746176",
+      "target": "4225502375",
+      "metadata": {
+        "lines": [
+          "T14"
+        ]
+      }
+    },
+    {
+      "source": "4225502375",
+      "target": "4225503127",
+      "metadata": {
+        "lines": [
+          "T14"
+        ]
+      }
+    },
+    {
+      "source": "4225502346",
+      "target": "4225502350",
+      "metadata": {
+        "lines": [
+          "T14"
+        ]
+      }
+    },
+    {
+      "source": "4225502350",
+      "target": "4225502383",
+      "metadata": {
+        "lines": [
+          "T14"
+        ]
+      }
+    },
+    {
+      "source": "4225502383",
+      "target": "1332810633",
+      "metadata": {
+        "lines": [
+          "T14"
+        ]
+      }
+    },
+    {
+      "source": "1332810633",
+      "target": "4225502388",
+      "metadata": {
+        "lines": [
+          "T14"
+        ]
+      }
+    },
+    {
+      "source": "4225502388",
+      "target": "4225502322",
+      "metadata": {
+        "lines": [
+          "T14"
+        ]
+      }
+    },
+    {
+      "source": "4225502368",
+      "target": "4225502310",
+      "metadata": {
+        "lines": [
+          "T17"
+        ]
+      }
+    },
+    {
+      "source": "4225502310",
+      "target": "4225502345",
+      "metadata": {
+        "lines": [
+          "T17"
+        ]
+      }
+    },
+    {
+      "source": "4225502345",
+      "target": "146868479",
+      "metadata": {
+        "lines": [
+          "T17"
+        ]
+      }
+    },
+    {
+      "source": "146868479",
+      "target": "4225502330",
+      "metadata": {
+        "lines": [
+          "T17"
+        ]
+      }
+    },
+    {
+      "source": "4225502330",
+      "target": "4225502370",
+      "metadata": {
+        "lines": [
+          "T17"
+        ]
+      }
+    },
+    {
+      "source": "4225502370",
+      "target": "4225502326",
+      "metadata": {
+        "lines": [
+          "T17",
+          "T18"
+        ]
+      }
+    },
+    {
+      "source": "4225502326",
+      "target": "4225502367",
+      "metadata": {
+        "lines": [
+          "T17",
+          "T18",
+          "T19"
+        ]
+      }
+    },
+    {
+      "source": "4225502367",
+      "target": "4225502349",
+      "metadata": {
+        "lines": [
+          "T17",
+          "T18",
+          "T19"
+        ]
+      }
+    },
+    {
+      "source": "4225502349",
+      "target": "4225502371",
+      "metadata": {
+        "lines": [
+          "T17",
+          "T18",
+          "T19"
+        ]
+      }
+    },
+    {
+      "source": "5190465484",
+      "target": "4225502338",
+      "metadata": {
+        "lines": [
+          "T17",
+          "T18",
+          "T19"
+        ]
+      }
+    },
+    {
+      "source": "4225502338",
+      "target": "4225502363",
+      "metadata": {
+        "lines": [
+          "T17",
+          "T18",
+          "T19"
+        ]
+      }
+    },
+    {
+      "source": "4225502363",
+      "target": "4225502357",
+      "metadata": {
+        "lines": [
+          "T17",
+          "T18",
+          "T19"
+        ]
+      }
+    },
+    {
+      "source": "4225502357",
+      "target": "4225502366",
+      "metadata": {
+        "lines": [
+          "T17",
+          "T18",
+          "T19"
+        ]
+      }
+    },
+    {
+      "source": "4225502366",
+      "target": "5190430369",
+      "metadata": {
+        "lines": [
+          "T17",
+          "T18",
+          "T19"
+        ]
+      }
+    },
+    {
+      "source": "5190430369",
+      "target": "4225502385",
+      "metadata": {
+        "lines": [
+          "T17",
+          "T18",
+          "T19"
+        ]
+      }
+    },
+    {
+      "source": "4225502385",
+      "target": "4225502344",
+      "metadata": {
+        "lines": [
+          "T17",
+          "T18",
+          "T19"
+        ]
+      }
+    },
+    {
+      "source": "4225502344",
+      "target": "4225502307",
+      "metadata": {
+        "lines": [
+          "T17",
+          "T18",
+          "T19"
+        ]
+      }
+    },
+    {
+      "source": "4225502307",
+      "target": "4225502377",
+      "metadata": {
+        "lines": [
+          "T17",
+          "T19"
+        ]
+      }
+    },
+    {
+      "source": "4225502377",
+      "target": "4225502304",
+      "metadata": {
+        "lines": [
+          "T17",
+          "T19"
+        ]
+      }
+    },
+    {
+      "source": "4225502304",
+      "target": "4225502315",
+      "metadata": {
+        "lines": [
+          "T17",
+          "T19"
+        ]
+      }
+    },
+    {
+      "source": "4225502315",
+      "target": "4225503125",
+      "metadata": {
+        "lines": [
+          "T17",
+          "T19"
+        ]
+      }
+    },
+    {
+      "source": "4225502319",
+      "target": "4225502320",
+      "metadata": {
+        "lines": [
+          "T18"
+        ]
+      }
+    },
+    {
+      "source": "4225502320",
+      "target": "4225502337",
+      "metadata": {
+        "lines": [
+          "T18"
+        ]
+      }
+    },
+    {
+      "source": "4225502337",
+      "target": "4225502325",
+      "metadata": {
+        "lines": [
+          "T18"
+        ]
+      }
+    },
+    {
+      "source": "4225502325",
+      "target": "4225502382",
+      "metadata": {
+        "lines": [
+          "T18"
+        ]
+      }
+    },
+    {
+      "source": "4225502382",
+      "target": "4225502369",
+      "metadata": {
+        "lines": [
+          "T18"
+        ]
+      }
+    },
+    {
+      "source": "4225502369",
+      "target": "4225502365",
+      "metadata": {
+        "lines": [
+          "T18"
+        ]
+      }
+    },
+    {
+      "source": "4225502365",
+      "target": "4225502370",
+      "metadata": {
+        "lines": [
+          "T18"
+        ]
+      }
+    },
+    {
+      "source": "4225502336",
+      "target": "4225502335",
+      "metadata": {
+        "lines": [
+          "T19"
+        ]
+      }
+    },
+    {
+      "source": "4225502335",
+      "target": "4225502340",
+      "metadata": {
+        "lines": [
+          "T19"
+        ]
+      }
+    },
+    {
+      "source": "4225502340",
+      "target": "4225502387",
+      "metadata": {
+        "lines": [
+          "T19"
+        ]
+      }
+    },
+    {
+      "source": "4225502387",
+      "target": "4225502361",
+      "metadata": {
+        "lines": [
+          "T19"
+        ]
+      }
+    },
+    {
+      "source": "4225502361",
+      "target": "4225502313",
+      "metadata": {
+        "lines": [
+          "T19"
+        ]
+      }
+    },
+    {
+      "source": "4225502313",
+      "target": "4225502339",
+      "metadata": {
+        "lines": [
+          "T19"
+        ]
+      }
+    },
+    {
+      "source": "4225502339",
+      "target": "4225503124",
+      "metadata": {
+        "lines": [
+          "T19"
+        ]
+      }
+    },
+    {
+      "source": "4225503124",
+      "target": "4225503125",
+      "metadata": {
+        "lines": [
+          "T19"
+        ]
+      }
+    },
+    {
+      "source": "4225502326",
+      "target": "4225502324",
+      "metadata": {
+        "lines": [
+          "T19"
+        ]
+      }
+    },
+    {
+      "source": "4225502324",
+      "target": "4225502318",
+      "metadata": {
+        "lines": [
+          "T19"
+        ]
+      }
+    },
+    {
+      "source": "4225502318",
+      "target": "4225502372",
+      "metadata": {
+        "lines": [
+          "T19"
+        ]
+      }
+    },
+    {
+      "source": "4225502372",
+      "target": "4225502380",
+      "metadata": {
+        "lines": [
+          "T19"
+        ]
+      }
+    },
+    {
+      "source": "4225502380",
+      "target": "4225502378",
+      "metadata": {
+        "lines": [
+          "T19"
+        ]
+      }
+    },
+    {
+      "source": "4225502378",
+      "target": "4225502311",
+      "metadata": {
+        "lines": [
+          "T19"
+        ]
+      }
+    },
+    {
+      "source": "4225502311",
+      "target": "2069718820",
+      "metadata": {
+        "lines": [
+          "T19"
+        ]
+      }
+    },
+    {
+      "source": "2069718820",
+      "target": "4225502364",
+      "metadata": {
+        "lines": [
+          "T19"
+        ]
+      }
+    },
+    {
+      "source": "4225502364",
+      "target": "60884889",
+      "metadata": {
+        "lines": [
+          "T19"
+        ]
+      }
+    }
+  ],
+  "lines": [
+    {
+      "id": "T10",
+      "color": "blue",
+      "group": "blue"
+    },
+    {
+      "id": "T11",
+      "color": "blue",
+      "group": "blue"
+    },
+    {
+      "id": "T13",
+      "color": "red",
+      "group": "red"
+    },
+    {
+      "id": "T14",
+      "color": "red",
+      "group": "red"
+    },
+    {
+      "id": "T17",
+      "color": "green",
+      "group": "green"
+    },
+    {
+      "id": "T18",
+      "color": "green",
+      "group": "green"
+    },
+    {
+      "id": "T19",
+      "color": "green",
+      "group": "green"
+    }
+  ]
+}

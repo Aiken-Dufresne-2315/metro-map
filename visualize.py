@@ -17,11 +17,11 @@ else:
     OUTPUT_SVG = ROOT / "map.svg"
 
 # Visual params
-SMALL_RADIUS = 4      # points for deg 1-2 (solid)
-BIG_RADIUS_BASE = 6   # base size for hollow nodes deg>=3
-BIG_RADIUS_STEP = 1   # size growth per extra degree
-EDGE_WIDTH = 1.5
-OFFSET_DISTANCE = 0.006  # Distance between parallel lines for shared segments
+SMALL_RADIUS = 8            # points for deg 1-2 (solid)
+BIG_RADIUS_BASE = 14        # base size for hollow nodes deg>=3
+BIG_RADIUS_STEP = 2         # size growth per extra degree
+EDGE_WIDTH = 5
+OFFSET_DISTANCE = 5  # Distance between parallel lines for shared segments
 
 # Load data
 with INPUT_JSON.open("r", encoding="utf-8") as f:
@@ -60,48 +60,53 @@ for e in edges:
     if not isinstance(lines_meta, list):
         lines_meta = []
     
-    edge_draw_list.append((s, t, lines_meta))
+    # Get polyline points (if available), otherwise fall back to endpoints
+    polyline = e.get("polyline", None)
+    if polyline and len(polyline) >= 2:
+        poly_pts = [(p["x"], p["y"]) for p in polyline]
+    else:
+        poly_pts = [coords[s], coords[t]]
+    
+    edge_draw_list.append((s, t, lines_meta, poly_pts))
 
 fig, ax = plt.subplots(figsize=(12, 10))
 
 # Draw edges with offset for shared segments (multiple lines on same edge)
-for s, t, edge_lines in edge_draw_list:
-    x1, y1 = coords[s]
-    x2, y2 = coords[t]
-    
+for s, t, edge_lines, poly_pts in edge_draw_list:
     num_lines = len(edge_lines)
+    
     if num_lines == 0:
-        # No line info, draw single gray line
-        ax.plot([x1, x2], [y1, y2], color="#888888", linewidth=EDGE_WIDTH, solid_capstyle="round")
+        xs = [p[0] for p in poly_pts]
+        ys = [p[1] for p in poly_pts]
+        ax.plot(xs, ys, color="#888888", linewidth=EDGE_WIDTH, solid_capstyle="round")
         continue
     
-    # Calculate perpendicular direction for offset
-    dx = x2 - x1
-    dy = y2 - y1
-    length = np.sqrt(dx*dx + dy*dy)
-    
-    if length > 0:
-        # Perpendicular unit vector
-        perp_x = -dy / length
-        perp_y = dx / length
+    # For each sub-line, draw polyline segments with per-segment perpendicular offset
+    for i, line_id in enumerate(edge_lines):
+        offset = (i - (num_lines - 1) / 2) * OFFSET_DISTANCE
+        color = line_color.get(str(line_id), "#888888")
         
-        # Draw each line with offset
-        for i, line_id in enumerate(edge_lines):
-            # Calculate offset: center the group of lines
-            offset = (i - (num_lines - 1) / 2) * OFFSET_DISTANCE
-            
-            x_start = x1 + offset * perp_x
-            y_start = y1 + offset * perp_y
-            x_end = x2 + offset * perp_x
-            y_end = y2 + offset * perp_y
-            
-            color = line_color.get(str(line_id), "#888888")
-            ax.plot([x_start, x_end], [y_start, y_end], color=color, linewidth=EDGE_WIDTH, solid_capstyle="round")
-    else:
-        # Zero-length edge, just draw a point
-        for line_id in edge_lines:
-            color = line_color.get(str(line_id), "#888888")
-            ax.scatter([x1], [y1], s=EDGE_WIDTH**2, color=color)
+        ox, oy = [], []
+        for k in range(len(poly_pts)):
+            px, py = poly_pts[k]
+            if k + 1 < len(poly_pts):
+                dx = poly_pts[k + 1][0] - px
+                dy = poly_pts[k + 1][1] - py
+            elif k > 0:
+                dx = px - poly_pts[k - 1][0]
+                dy = py - poly_pts[k - 1][1]
+            else:
+                dx, dy = 1.0, 0.0
+            seg_len = np.sqrt(dx * dx + dy * dy)
+            if seg_len > 1e-12:
+                perp_x = -dy / seg_len
+                perp_y = dx / seg_len
+            else:
+                perp_x, perp_y = 0.0, 0.0
+            ox.append(px + offset * perp_x)
+            oy.append(py + offset * perp_y)
+        
+        ax.plot(ox, oy, color=color, linewidth=EDGE_WIDTH, solid_capstyle="round")
 
 # Draw nodes
 for nid, (x, y) in coords.items():
@@ -122,7 +127,11 @@ for nid, (x, y) in coords.items():
         ax.scatter([x], [y], s=size, facecolors="#f8f8f8", edgecolors="black", linewidths=1.2, zorder=6)
 
 ax.set_aspect("equal")
-ax.axis("off")
+ax.set_xlabel("X", fontsize=10)
+ax.set_ylabel("Y", fontsize=10)
+ax.tick_params(axis="both", labelsize=8)
+ax.spines["top"].set_visible(False)
+ax.spines["right"].set_visible(False)
 plt.tight_layout()
 plt.savefig(OUTPUT_SVG, format="svg", bbox_inches="tight")
 print(f"Saved: {OUTPUT_SVG}")

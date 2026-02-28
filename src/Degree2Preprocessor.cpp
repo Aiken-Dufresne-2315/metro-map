@@ -47,7 +47,9 @@ void Degree2Preprocessor::loadJson() {
         Edge e;
         e.sourceId = edge["source"].get<std::string>();
         e.targetId = edge["target"].get<std::string>();
-        e.weight = edge["metadata"]["time"].get<double>();
+        auto& meta = edge["metadata"];
+        e.weight = (meta.contains("time") && !meta["time"].is_null())
+                   ? meta["time"].get<double>() : 1.0;
         for (const auto& line : edge["metadata"]["lines"]) {
             e.lines.push_back(line.get<std::string>());
         }

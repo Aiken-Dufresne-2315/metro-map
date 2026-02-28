@@ -1,0 +1,54 @@
+
+Gurobi 12.0.3 (win64) logging started Wed Feb 25 23:50:29 2026
+
+Set parameter LogFile to value "C:\CodeSpace\Relayout\MetroMap\output\bvg\uniform.log"
+Gurobi Optimizer version 12.0.3 build v12.0.3rc0 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) i9-14900K, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 32 logical processors, using up to 32 threads
+
+Non-default parameters:
+TimeLimit  60
+MIPGap  0.01
+
+Optimize a model with 173 rows, 138 columns and 276 nonzeros
+Model fingerprint: 0xb5f38f80
+Model has 241 quadratic objective terms
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [4e-02, 1e+01]
+  QObjective range [4e+01, 4e+01]
+  Bounds range     [5e-03, 6e-01]
+  RHS range        [1e-02, 6e-01]
+Presolve removed 70 rows and 13 columns
+Presolve time: 0.00s
+Presolved: 103 rows, 125 columns, 206 nonzeros
+Presolved model has 228 quadratic objective terms
+Ordering time: 0.00s
+
+Barrier statistics:
+ Free vars  : 103
+ AA' NZ     : 5.740e+02
+ Factor NZ  : 1.455e+03
+ Factor Ops : 1.542e+04 (less than 1 second per iteration)
+ Threads    : 1
+
+                  Objective                Residual
+Iter       Primal          Dual         Primal    Dual     Compl     Time
+   0   4.94482601e+06 -5.02885200e+06  2.00e+03 3.29e+02  7.27e+05     0s
+   1   5.78624466e+05 -6.31269191e+05  1.50e+02 2.47e+01  5.74e+04     0s
+   2   3.40836958e+04 -8.54725276e+04  1.27e+01 2.09e+00  5.20e+03     0s
+   3   1.17616303e+01 -4.21663724e+04  1.31e-01 2.16e-02  1.70e+02     0s
+   4   2.76900099e+00 -1.71405282e+04  3.69e-02 6.08e-03  6.11e+01     0s
+   5   5.29770414e-01 -2.35706781e+03  3.69e-08 6.08e-09  6.68e+00     0s
+   6   5.23175291e-01 -9.44630622e+00  1.16e-10 1.91e-11  2.82e-02     0s
+   7   1.34428908e-01 -1.83527307e+00  5.90e-12 9.70e-13  5.58e-03     0s
+   8   5.44970110e-02 -2.84699058e-01  3.92e-13 6.45e-14  9.61e-04     0s
+   9   4.66447014e-02  2.20796700e-02  2.21e-14 3.55e-15  6.96e-05     0s
+  10   4.63165437e-02  4.57352565e-02  6.14e-15 2.74e-16  1.65e-06     0s
+  11   4.63116555e-02  4.63099080e-02  4.98e-15 2.22e-16  4.95e-09     0s
+  12   4.63116546e-02  4.63116529e-02  1.38e-13 4.44e-16  4.96e-12     0s
+
+Barrier solved model in 12 iterations and 0.00 seconds (0.00 work units)
+Optimal objective 4.63116546e-02
+

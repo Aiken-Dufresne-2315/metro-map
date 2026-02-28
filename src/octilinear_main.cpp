@@ -35,11 +35,11 @@ int main(int argc, char** argv) {
         OctilinearOptimizer optimizer(input);
         OctilinearOptimizer::Config cfg;
         cfg.timeLimitSec = 300.0;           // 增加求解时间
-        cfg.mipGap = 0.35;                  // MIP gap
+        cfg.mipGap = 0.25;                  // MIP gap
         cfg.neighborRadiusFactor = 2.5;     // 邻接范围
         cfg.minEdgeLengthFactor = 0.6;      // 相邻节点最小边长
         cfg.minSpacingFactor = 0.8;         // 非相邻节点最小间距
-        cfg.edgeLengthPenaltyWeight = 10.0; // 软约束惩罚权重（增大以惩罚不均匀边长）
+        cfg.edgeLengthPenaltyWeight = 1.0; // 软约束惩罚权重（增大以惩罚不均匀边长）
         cfg.enableMinEdgeLength = true;     // 启用边长硬约束
         cfg.enableSpacing = true;           // 启用间距硬约束（防止站点重合）
         cfg.enablePointToEdgeDistance = true; // 启用点到边约束（防止站点贴边）

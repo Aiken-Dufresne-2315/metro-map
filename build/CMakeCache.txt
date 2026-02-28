@@ -213,7 +213,7 @@ MetroMap_SOURCE_DIR:STATIC=C:/CodeSpace/Relayout/MetroMap
 NLOHMANN_JSON_INCLUDE_DIR:PATH=
 
 //The directory containing a CMake configuration file for nlohmann_json.
-nlohmann_json_DIR:PATH=nlohmann_json_DIR-NOTFOUND
+nlohmann_json_DIR:PATH=C:/Users/vcc/anaconda3/Library/share/cmake/nlohmann_json
 
 
 ########################

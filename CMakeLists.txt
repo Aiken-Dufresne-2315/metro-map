@@ -11,27 +11,6 @@ set(CMAKE_RUNTIME_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/bin)
 set(CMAKE_LIBRARY_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/lib)
 set(CMAKE_ARCHIVE_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/lib)
 
-# 查找/设置 Boost（仅需要头文件）
-set(BOOST_INCLUDE_DIR "" CACHE PATH "Path to Boost include directory (folder containing boost headers)")
-
-# 尝试常见 vcpkg 路径
-if(NOT BOOST_INCLUDE_DIR)
-    set(_VCPKG_USER "$ENV{USERPROFILE}")
-    set(_BOOST_TRY1 "${_VCPKG_USER}/vcpkg/installed/x64-windows/include")
-    set(_BOOST_TRY2 "${_VCPKG_USER}/vcpkg/packages/boost_x64-windows/include")
-    if(EXISTS "${_BOOST_TRY1}/boost/graph/adjacency_list.hpp")
-        set(BOOST_INCLUDE_DIR "${_BOOST_TRY1}")
-    elseif(EXISTS "${_BOOST_TRY2}/boost/graph/adjacency_list.hpp")
-        set(BOOST_INCLUDE_DIR "${_BOOST_TRY2}")
-    endif()
-endif()
-
-if(BOOST_INCLUDE_DIR)
-    message(STATUS "Using Boost headers from: ${BOOST_INCLUDE_DIR}")
-else()
-    message(WARNING "Boost headers not found. Install via vcpkg: vcpkg install boost-graph")
-endif()
-
 # 查找 nlohmann/json (可选)
 find_package(nlohmann_json QUIET)
 set(HAS_JSON FALSE)
@@ -68,32 +47,18 @@ endif()
 
 # 源文件
 set(SOURCES
-    src/BaseVertexProperty.cpp
-    src/BaseEdgeProperty.cpp
-    src/BaseUGraphProperty.cpp
-    src/BaseGraphProperty.cpp
-    src/BaseLineProperty.cpp
     src/BaseSectionProperty.cpp
-    src/Coord2.cpp
-    src/Commons.cpp
-    src/MapFileReader.cpp
     src/Degree2Preprocessor.cpp
     src/OctilinearOptimizer.cpp
+    src/UniformOptimizer.cpp
 )
 
 # 头文件
 set(HEADERS
-    include/BaseVertexProperty.h
-    include/BaseEdgeProperty.h
-    include/BaseUGraphProperty.h
-    include/BaseGraphProperty.h
-    include/BaseLineProperty.h
     include/BaseSectionProperty.h
-    include/Coord2.h
-    include/Commons.h
-    include/MapFileReader.h
     include/Degree2Preprocessor.h
     include/OctilinearOptimizer.h
+    include/UniformOptimizer.h
 )
 
 # 创建库
@@ -102,9 +67,6 @@ target_include_directories(metromap_lib PUBLIC
     ${CMAKE_CURRENT_SOURCE_DIR}
     ${CMAKE_CURRENT_SOURCE_DIR}/include
 )
-if(BOOST_INCLUDE_DIR)
-    target_include_directories(metromap_lib PUBLIC ${BOOST_INCLUDE_DIR})
-endif()
 
 # Gurobi (optional, needed for optimization)
 set(GUROBI_ROOT "$ENV{GUROBI_HOME}" CACHE PATH "Path to Gurobi root")
@@ -156,19 +118,6 @@ if(HAS_JSON)
     target_compile_definitions(metromap_lib PUBLIC USE_JSON)
 endif()
 
-# JSON Reader 示例程序 (仅在有 JSON 支持时编译)
-if(HAS_JSON)
-    add_executable(json_reader_example example_json_reader.cpp)
-    target_link_libraries(json_reader_example PRIVATE metromap_lib)
-    target_include_directories(json_reader_example PRIVATE ${CMAKE_CURRENT_SOURCE_DIR})
-    if(NLOHMANN_JSON_INCLUDE_DIR)
-        target_include_directories(json_reader_example PRIVATE ${NLOHMANN_JSON_INCLUDE_DIR})
-    endif()
-    
-    message(STATUS "JSON reader example will be built")
-else()
-    message(STATUS "Skipping JSON reader example (nlohmann_json not found)")
-endif()
 
 # Optimization executable (Gurobi libs inherited from metromap_lib)
 if(GUROBI_FOUND)
@@ -186,6 +135,13 @@ if(HAS_JSON)
     message(STATUS "metro_preprocess will be built")
 endif()
 
+# Uniform Spacing Optimizer executable (requires Gurobi)
+if(GUROBI_FOUND AND HAS_JSON)
+    add_executable(metro_uniform src/uniform_main.cpp)
+    target_link_libraries(metro_uniform PRIVATE metromap_lib)
+    message(STATUS "metro_uniform will be built with Gurobi")
+endif()
+
 # 安装规则
 install(TARGETS metromap_lib
     ARCHIVE DESTINATION lib
@@ -195,9 +151,6 @@ install(TARGETS metromap_lib
 
 install(FILES ${HEADERS} DESTINATION include/metromap)
 
-if(HAS_JSON)
-    install(TARGETS json_reader_example DESTINATION bin)
-endif()
 
 # 打印配置摘要
 message(STATUS "")
@@ -205,6 +158,5 @@ message(STATUS "MetroMap Configuration Summary")
 message(STATUS "==============================")
 message(STATUS "C++ Standard: ${CMAKE_CXX_STANDARD}")
 message(STATUS "Build Type: ${CMAKE_BUILD_TYPE}")
-message(STATUS "Boost Version: ${Boost_VERSION}")
 message(STATUS "JSON Support: ${HAS_JSON}")
 message(STATUS "")

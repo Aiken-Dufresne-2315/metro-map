@@ -1,31 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
-    <ClCompile Include="C:\CodeSpace\Relayout\MetroMap\src\BaseVertexProperty.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="C:\CodeSpace\Relayout\MetroMap\src\BaseEdgeProperty.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="C:\CodeSpace\Relayout\MetroMap\src\BaseUGraphProperty.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="C:\CodeSpace\Relayout\MetroMap\src\BaseGraphProperty.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="C:\CodeSpace\Relayout\MetroMap\src\BaseLineProperty.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
     <ClCompile Include="C:\CodeSpace\Relayout\MetroMap\src\BaseSectionProperty.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="C:\CodeSpace\Relayout\MetroMap\src\Coord2.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="C:\CodeSpace\Relayout\MetroMap\src\Commons.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="C:\CodeSpace\Relayout\MetroMap\src\MapFileReader.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="C:\CodeSpace\Relayout\MetroMap\src\Degree2Preprocessor.cpp">
@@ -34,33 +10,12 @@
     <ClCompile Include="C:\CodeSpace\Relayout\MetroMap\src\OctilinearOptimizer.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="C:\CodeSpace\Relayout\MetroMap\src\UniformOptimizer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="C:\CodeSpace\Relayout\MetroMap\include\BaseVertexProperty.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="C:\CodeSpace\Relayout\MetroMap\include\BaseEdgeProperty.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="C:\CodeSpace\Relayout\MetroMap\include\BaseUGraphProperty.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="C:\CodeSpace\Relayout\MetroMap\include\BaseGraphProperty.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="C:\CodeSpace\Relayout\MetroMap\include\BaseLineProperty.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
     <ClInclude Include="C:\CodeSpace\Relayout\MetroMap\include\BaseSectionProperty.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="C:\CodeSpace\Relayout\MetroMap\include\Coord2.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="C:\CodeSpace\Relayout\MetroMap\include\Commons.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="C:\CodeSpace\Relayout\MetroMap\include\MapFileReader.h">
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="C:\CodeSpace\Relayout\MetroMap\include\Degree2Preprocessor.h">
@@ -69,9 +24,15 @@
     <ClInclude Include="C:\CodeSpace\Relayout\MetroMap\include\OctilinearOptimizer.h">
       <Filter>Header Files</Filter>
     </ClInclude>
+    <ClInclude Include="C:\CodeSpace\Relayout\MetroMap\include\UniformOptimizer.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <CustomBuild Include="C:\CodeSpace\Relayout\MetroMap\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Natvis Include="C:\Users\vcc\anaconda3\Library\nlohmann_json.natvis" />
   </ItemGroup>
   <ItemGroup>
     <Filter Include="Header Files">

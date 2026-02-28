@@ -1,0 +1,1473 @@
+{
+  "nodes": [
+    {
+      "id": "296396199",
+      "label": "Bouffay",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 693.6469447139868,
+        "y": 571.2415130941336
+      }
+    },
+    {
+      "id": "302674011",
+      "label": "Moutonnerie",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 843.6954413191021,
+        "y": 513.7730358874716
+      }
+    },
+    {
+      "id": "302674015",
+      "label": "Manufacture",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 810.6692531522481,
+        "y": 523.1328806983014
+      }
+    },
+    {
+      "id": "302674023",
+      "label": "Gare SNCF Nord",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 771.3385063046285,
+        "y": 533.4141610088341
+      }
+    },
+    {
+      "id": "302674029",
+      "label": "Duchesse Anne - Château",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 733.0261881668539,
+        "y": 551.9398642095036
+      }
+    },
+    {
+      "id": "302677573",
+      "label": "Hôpital Bellier",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 911.1057225993875,
+        "y": 495.24733268680205
+      }
+    },
+    {
+      "id": "302677676",
+      "label": "Boulevard de Doulon",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 946.3142580020269,
+        "y": 457.66246362756374
+      }
+    },
+    {
+      "id": "302678221",
+      "label": "Pin Sec",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 961.4451988360761,
+        "y": 237.7303588748926
+      }
+    },
+    {
+      "id": "302678467",
+      "label": "Halvêque",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 942.7255092144164,
+        "y": 80.06789524732886
+      }
+    },
+    {
+      "id": "302678647",
+      "label": "Beaujoire",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 899.4665373424538,
+        "y": 62.124151309453055
+      }
+    },
+    {
+      "id": "302679787",
+      "label": "Souillarderie",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 977.206595538343,
+        "y": 298.3026188166898
+      }
+    },
+    {
+      "id": "302680657",
+      "label": "Landreau",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 976.6246362755492,
+        "y": 367.11930164897683
+      }
+    },
+    {
+      "id": "302680659",
+      "label": "Mairie de Doulon",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 956.8380213386206,
+        "y": 429.9224054316304
+      }
+    },
+    {
+      "id": "1573642014",
+      "label": "Commerce",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 664.8399612027847,
+        "y": 582.7837051407487
+      }
+    },
+    {
+      "id": "1573642018",
+      "label": "Médiathèque",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 627.1096023278038,
+        "y": 610.8147429679907
+      }
+    },
+    {
+      "id": "1573645606",
+      "label": "Chantiers Navals",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 574.8787584869915,
+        "y": 636.8089233753662
+      }
+    },
+    {
+      "id": "1573800311",
+      "label": "Gare Maritime",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 531.4258001940387,
+        "y": 657.5654704170687
+      }
+    },
+    {
+      "id": "1573830585",
+      "label": "Croix Bonneau",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 357.08050436468176,
+        "y": 627.9825412220827
+      }
+    },
+    {
+      "id": "1573830586",
+      "label": "Du Chaffault",
+      "metadata": {
+        "x": 463.43355965078314,
+        "y": 651.8913676043444
+      }
+    },
+    {
+      "id": "1573830595",
+      "label": "Égalité",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 410.2327837051969,
+        "y": 631.2803103783845
+      }
+    },
+    {
+      "id": "1573909399",
+      "label": "Lauriers",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 282.39573229868034,
+        "y": 684.0931134821669
+      }
+    },
+    {
+      "id": "1573913309",
+      "label": "Jean Moulin",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 319.5926285159385,
+        "y": 658.7778855480801
+      }
+    },
+    {
+      "id": "1573913312",
+      "label": "Romain Rolland",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 245.15033947617468,
+        "y": 662.124151309453
+      }
+    },
+    {
+      "id": "1574613517",
+      "label": "François Mitterrand",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 22.79340446165702,
+        "y": 484.8205625607033
+      }
+    },
+    {
+      "id": "1574613532",
+      "label": "Schoelcher",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 102.52182347234151,
+        "y": 502.7158098933316
+      }
+    },
+    {
+      "id": "1574613537",
+      "label": "Tourmaline",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 66.4403491755998,
+        "y": 492.24054316198533
+      }
+    },
+    {
+      "id": "1574627200",
+      "label": "Frachon",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 160.7177497575397,
+        "y": 519.3986420951248
+      }
+    },
+    {
+      "id": "1574627206",
+      "label": "Mendès France - Bellevue",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 231.4742967991981,
+        "y": 638.2153249273678
+      }
+    },
+    {
+      "id": "1574627229",
+      "label": "Neruda",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 214.25800193985856,
+        "y": 536.1299709019893
+      }
+    },
+    {
+      "id": "1574627233",
+      "label": "Romanet",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 250.67895247333288,
+        "y": 604.21920465574
+      }
+    },
+    {
+      "id": "1574627238",
+      "label": "Tertre",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 257.7594568380588,
+        "y": 571.1445198836385
+      }
+    },
+    {
+      "id": "1937874559",
+      "label": "Haluchère-Batignolles",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 927.7400581959333,
+        "y": 176.96411251210537
+      }
+    },
+    {
+      "id": "1702974087",
+      "label": "Aimé Delrue",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 710.0872938895426,
+        "y": 633.5596508244885
+      }
+    },
+    {
+      "id": "1702974859",
+      "label": "Boissière",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 588.1183317167404,
+        "y": 104.99515033943555
+      }
+    },
+    {
+      "id": "1702975159",
+      "label": "Bourgeonnière",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 635.4510184287886,
+        "y": 126.23666343361316
+      }
+    },
+    {
+      "id": "1702975310",
+      "label": "Chêne des Anglais",
+      "metadata": {
+        "x": 530.1648884577799,
+        "y": 32.056256062168245
+      }
+    },
+    {
+      "id": "1702975371",
+      "label": "50 Otages",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 667.070805043641,
+        "y": 508.72938894278855
+      }
+    },
+    {
+      "id": "1702975490",
+      "label": "Facultés",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 671.3385063045403,
+        "y": 212.6576139670434
+      }
+    },
+    {
+      "id": "1702975501",
+      "label": "Gare de Pont-Rousseau",
+      "metadata": {
+        "x": 719.1076624636398,
+        "y": 819.3986420950366
+      }
+    },
+    {
+      "id": "1702975508",
+      "label": "Hôtel Dieu",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 686.3239573230235,
+        "y": 602.1823472356971
+      }
+    },
+    {
+      "id": "1702975509",
+      "label": "Le Cardo",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 444.1804073715772,
+        "y": 27.497575169783943
+      }
+    },
+    {
+      "id": "1702975511",
+      "label": "Mangin",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 750.5334626576786,
+        "y": 718.5741998060935
+      }
+    },
+    {
+      "id": "1702975517",
+      "label": "Michelet Sciences",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 660.6207565471329,
+        "y": 334.19010669261786
+      }
+    },
+    {
+      "id": "1702975537",
+      "label": "Morrhonnière Petit Port",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 661.6876818622254,
+        "y": 261.44519883616425
+      }
+    },
+    {
+      "id": "1702975614",
+      "label": "Motte Rouge",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 679.9224054315863,
+        "y": 418.7681862269954
+      }
+    },
+    {
+      "id": "1702975800",
+      "label": "Orvault Grand Val",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 382.5897187197586,
+        "y": 27.255092143546335
+      }
+    },
+    {
+      "id": "1702975854",
+      "label": "Pirmil",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 768.5741998060494,
+        "y": 782.7352085355012
+      }
+    },
+    {
+      "id": "1702976007",
+      "label": "Place du Cirque",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 656.7410281280374,
+        "y": 543.7439379244378
+      }
+    },
+    {
+      "id": "1702976165",
+      "label": "Recteur Schmitt",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 689.6702230843963,
+        "y": 139.96120271583726
+      }
+    },
+    {
+      "id": "1702976271",
+      "label": "René Cassin",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 507.3229873909635,
+        "y": 8.822098607197404e-11
+      }
+    },
+    {
+      "id": "1702976363",
+      "label": "Saint-Félix",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 661.2512124151742,
+        "y": 377.7400581958892
+      }
+    },
+    {
+      "id": "1702976438",
+      "label": "Saint-Mihiel",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 685.5480116392396,
+        "y": 470.5625606207565
+      }
+    },
+    {
+      "id": "1702976492",
+      "label": "Santos Dumont",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 570.4170708051022,
+        "y": 54.55868089242841
+      }
+    },
+    {
+      "id": "1702976632",
+      "label": "Vincent Gâche",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 725.2667313288393,
+        "y": 663.7730358875158
+      }
+    },
+    {
+      "id": "1702976741",
+      "label": "Wattignies",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 739.5247332687861,
+        "y": 693.0649854510167
+      }
+    },
+    {
+      "id": "1703027793",
+      "label": "École Centrale Audencia",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 702.4248302618465,
+        "y": 179.34044616870437
+      }
+    },
+    {
+      "id": "289439988",
+      "label": "Longchamp",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 459.2628516003789,
+        "y": 335.8389912706806
+      }
+    },
+    {
+      "id": "289439989",
+      "label": "Alexandre Vincent Sainte-Thérèse",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 496.4112512123896,
+        "y": 360.9117361785298
+      }
+    },
+    {
+      "id": "289439990",
+      "label": "Rond-Point de Vannes",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 534.335596508184,
+        "y": 394.61687681867255
+      }
+    },
+    {
+      "id": "289439993",
+      "label": "Félix Faure",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 559.5053346265282,
+        "y": 426.6731328807526
+      }
+    },
+    {
+      "id": "299132281",
+      "label": "Beauséjour",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 421.5324927255745,
+        "y": 299.2725509214637
+      }
+    },
+    {
+      "id": "299132282",
+      "label": "Plaisance",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 389.7672162948031,
+        "y": 276.62463627546094
+      }
+    },
+    {
+      "id": "299132283",
+      "label": "Ferrière",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 387.48787584869916,
+        "y": 241.70708050430676
+      }
+    },
+    {
+      "id": "299132295",
+      "label": "Jean Rostand",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 369.35014548983327,
+        "y": 209.31134820567053
+      }
+    },
+    {
+      "id": "299132334",
+      "label": "Bignon",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 338.1183317167845,
+        "y": 172.405431619721
+      }
+    },
+    {
+      "id": "313373980",
+      "label": "Sillon de Bretagne",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 253.92822502421075,
+        "y": 214.20950533461104
+      }
+    },
+    {
+      "id": "313373994",
+      "label": "Orvault Morlière",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 295.3928225023682,
+        "y": 198.2541222115305
+      }
+    },
+    {
+      "id": "327089202",
+      "label": "Marcel Paul",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 194.2774005819399,
+        "y": 210.37827352093944
+      }
+    },
+    {
+      "id": "1702974649",
+      "label": "Balinière",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 681.3773035888354,
+        "y": 898.3026188166898
+      }
+    },
+    {
+      "id": "1702975260",
+      "label": "Château de Rezé Place François Mitterrand",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 637.5363724539026,
+        "y": 914.2095053346993
+      }
+    },
+    {
+      "id": "1702975475",
+      "label": "Espace Diderot",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 615.9553831231688,
+        "y": 917.1677982540921
+      }
+    },
+    {
+      "id": "1702975510",
+      "label": "Les Couëts",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 427.30358874879386,
+        "y": 960.1357904947461
+      }
+    },
+    {
+      "id": "1702975735",
+      "label": "Neustrie",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 377.98254122212677,
+        "y": 1000.0000000000882
+      }
+    },
+    {
+      "id": "1702976122",
+      "label": "Pont-Rousseau Martyrs",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 724.6847720660455,
+        "y": 832.5897187197145
+      }
+    },
+    {
+      "id": "1702976549",
+      "label": "Trocardière",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 555.7225994181042,
+        "y": 931.959262851585
+      }
+    },
+    {
+      "id": "1703027794",
+      "label": "8 Mai",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 700.2909796314851,
+        "y": 860.8632395733705
+      }
+    },
+    {
+      "id": "1813689197",
+      "label": "Viarme-Talensac",
+      "metadata": {
+        "x": 612.997090203776,
+        "y": 493.1619786615117
+      }
+    },
+    {
+      "id": "1813689200",
+      "label": "Jean Jaurès",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 631.134820562642,
+        "y": 524.7817652765406
+      }
+    },
+    {
+      "id": "2887317993",
+      "label": "Grande Ouche",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 481.76527643063906,
+        "y": 953.3462657615053
+      }
+    },
+    {
+      "id": "2901345074",
+      "label": "Bretagne",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 646.5567410281762,
+        "y": 540.3491755578174
+      }
+    },
+    {
+      "id": "2914948341",
+      "label": "Poitou",
+      "metadata": {
+        "x": 591.8040737148459,
+        "y": 459.650824442359
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "1574613517",
+      "target": "1574613537",
+      "metadata": {
+        "lines": [
+          "1"
+        ]
+      }
+    },
+    {
+      "source": "1574613537",
+      "target": "1574613532",
+      "metadata": {
+        "lines": [
+          "1"
+        ]
+      }
+    },
+    {
+      "source": "1574613532",
+      "target": "1574627200",
+      "metadata": {
+        "lines": [
+          "1"
+        ]
+      }
+    },
+    {
+      "source": "1574627200",
+      "target": "1574627229",
+      "metadata": {
+        "lines": [
+          "1"
+        ]
+      }
+    },
+    {
+      "source": "1574627229",
+      "target": "1574627238",
+      "metadata": {
+        "lines": [
+          "1"
+        ]
+      }
+    },
+    {
+      "source": "1574627238",
+      "target": "1574627233",
+      "metadata": {
+        "lines": [
+          "1"
+        ]
+      }
+    },
+    {
+      "source": "1574627233",
+      "target": "1574627206",
+      "metadata": {
+        "lines": [
+          "1"
+        ]
+      }
+    },
+    {
+      "source": "1574627206",
+      "target": "1573913312",
+      "metadata": {
+        "lines": [
+          "1"
+        ]
+      }
+    },
+    {
+      "source": "1573913312",
+      "target": "1573909399",
+      "metadata": {
+        "lines": [
+          "1"
+        ]
+      }
+    },
+    {
+      "source": "1573909399",
+      "target": "1573913309",
+      "metadata": {
+        "lines": [
+          "1"
+        ]
+      }
+    },
+    {
+      "source": "1573913309",
+      "target": "1573830585",
+      "metadata": {
+        "lines": [
+          "1"
+        ]
+      }
+    },
+    {
+      "source": "1573830585",
+      "target": "1573830595",
+      "metadata": {
+        "lines": [
+          "1"
+        ]
+      }
+    },
+    {
+      "source": "1573830595",
+      "target": "1573830586",
+      "metadata": {
+        "lines": [
+          "1"
+        ]
+      }
+    },
+    {
+      "source": "1573830586",
+      "target": "1573800311",
+      "metadata": {
+        "lines": [
+          "1"
+        ]
+      }
+    },
+    {
+      "source": "1573800311",
+      "target": "1573645606",
+      "metadata": {
+        "lines": [
+          "1"
+        ]
+      }
+    },
+    {
+      "source": "1573645606",
+      "target": "1573642018",
+      "metadata": {
+        "lines": [
+          "1"
+        ]
+      }
+    },
+    {
+      "source": "1573642018",
+      "target": "1573642014",
+      "metadata": {
+        "lines": [
+          "1"
+        ]
+      }
+    },
+    {
+      "source": "1573642014",
+      "target": "296396199",
+      "metadata": {
+        "lines": [
+          "1"
+        ]
+      }
+    },
+    {
+      "source": "296396199",
+      "target": "302674029",
+      "metadata": {
+        "lines": [
+          "1"
+        ]
+      }
+    },
+    {
+      "source": "302674029",
+      "target": "302674023",
+      "metadata": {
+        "lines": [
+          "1"
+        ]
+      }
+    },
+    {
+      "source": "302674023",
+      "target": "302674015",
+      "metadata": {
+        "lines": [
+          "1"
+        ]
+      }
+    },
+    {
+      "source": "302674015",
+      "target": "302674011",
+      "metadata": {
+        "lines": [
+          "1"
+        ]
+      }
+    },
+    {
+      "source": "302674011",
+      "target": "302677573",
+      "metadata": {
+        "lines": [
+          "1"
+        ]
+      }
+    },
+    {
+      "source": "302677573",
+      "target": "302677676",
+      "metadata": {
+        "lines": [
+          "1"
+        ]
+      }
+    },
+    {
+      "source": "302677676",
+      "target": "302680659",
+      "metadata": {
+        "lines": [
+          "1"
+        ]
+      }
+    },
+    {
+      "source": "302680659",
+      "target": "302680657",
+      "metadata": {
+        "lines": [
+          "1"
+        ]
+      }
+    },
+    {
+      "source": "302680657",
+      "target": "302679787",
+      "metadata": {
+        "lines": [
+          "1"
+        ]
+      }
+    },
+    {
+      "source": "302679787",
+      "target": "302678221",
+      "metadata": {
+        "lines": [
+          "1"
+        ]
+      }
+    },
+    {
+      "source": "302678221",
+      "target": "1937874559",
+      "metadata": {
+        "lines": [
+          "1"
+        ]
+      }
+    },
+    {
+      "source": "1937874559",
+      "target": "302678467",
+      "metadata": {
+        "lines": [
+          "1"
+        ]
+      }
+    },
+    {
+      "source": "302678467",
+      "target": "302678647",
+      "metadata": {
+        "lines": [
+          "1"
+        ]
+      }
+    },
+    {
+      "source": "1702975501",
+      "target": "1702975854",
+      "metadata": {
+        "lines": [
+          "2"
+        ]
+      }
+    },
+    {
+      "source": "1702975854",
+      "target": "1702975511",
+      "metadata": {
+        "lines": [
+          "2",
+          "3"
+        ]
+      }
+    },
+    {
+      "source": "1702975511",
+      "target": "1702976741",
+      "metadata": {
+        "lines": [
+          "2",
+          "3"
+        ]
+      }
+    },
+    {
+      "source": "1702976741",
+      "target": "1702976632",
+      "metadata": {
+        "lines": [
+          "2",
+          "3"
+        ]
+      }
+    },
+    {
+      "source": "1702976632",
+      "target": "1702974087",
+      "metadata": {
+        "lines": [
+          "2",
+          "3"
+        ]
+      }
+    },
+    {
+      "source": "1702974087",
+      "target": "1702975508",
+      "metadata": {
+        "lines": [
+          "2",
+          "3"
+        ]
+      }
+    },
+    {
+      "source": "1702975508",
+      "target": "1573642014",
+      "metadata": {
+        "lines": [
+          "2",
+          "3"
+        ]
+      }
+    },
+    {
+      "source": "1573642014",
+      "target": "1702976007",
+      "metadata": {
+        "lines": [
+          "2"
+        ]
+      }
+    },
+    {
+      "source": "1702976007",
+      "target": "1702975371",
+      "metadata": {
+        "lines": [
+          "2"
+        ]
+      }
+    },
+    {
+      "source": "1702975371",
+      "target": "1702976438",
+      "metadata": {
+        "lines": [
+          "2"
+        ]
+      }
+    },
+    {
+      "source": "1702976438",
+      "target": "1702975614",
+      "metadata": {
+        "lines": [
+          "2"
+        ]
+      }
+    },
+    {
+      "source": "1702975614",
+      "target": "1702976363",
+      "metadata": {
+        "lines": [
+          "2"
+        ]
+      }
+    },
+    {
+      "source": "1702976363",
+      "target": "1702975517",
+      "metadata": {
+        "lines": [
+          "2"
+        ]
+      }
+    },
+    {
+      "source": "1702975517",
+      "target": "1702975537",
+      "metadata": {
+        "lines": [
+          "2"
+        ]
+      }
+    },
+    {
+      "source": "1702975537",
+      "target": "1702975490",
+      "metadata": {
+        "lines": [
+          "2"
+        ]
+      }
+    },
+    {
+      "source": "1702975490",
+      "target": "1703027793",
+      "metadata": {
+        "lines": [
+          "2"
+        ]
+      }
+    },
+    {
+      "source": "1703027793",
+      "target": "1702976165",
+      "metadata": {
+        "lines": [
+          "2"
+        ]
+      }
+    },
+    {
+      "source": "1702976165",
+      "target": "1702975159",
+      "metadata": {
+        "lines": [
+          "2"
+        ]
+      }
+    },
+    {
+      "source": "1702975159",
+      "target": "1702974859",
+      "metadata": {
+        "lines": [
+          "2"
+        ]
+      }
+    },
+    {
+      "source": "1702974859",
+      "target": "1702976492",
+      "metadata": {
+        "lines": [
+          "2"
+        ]
+      }
+    },
+    {
+      "source": "1702976492",
+      "target": "1702975310",
+      "metadata": {
+        "lines": [
+          "2"
+        ]
+      }
+    },
+    {
+      "source": "1702975310",
+      "target": "1702976271",
+      "metadata": {
+        "lines": [
+          "2"
+        ]
+      }
+    },
+    {
+      "source": "1702976271",
+      "target": "1702975509",
+      "metadata": {
+        "lines": [
+          "2"
+        ]
+      }
+    },
+    {
+      "source": "1702975509",
+      "target": "1702975800",
+      "metadata": {
+        "lines": [
+          "2"
+        ]
+      }
+    },
+    {
+      "source": "1702975735",
+      "target": "1702975510",
+      "metadata": {
+        "lines": [
+          "3"
+        ]
+      }
+    },
+    {
+      "source": "1702975510",
+      "target": "2887317993",
+      "metadata": {
+        "lines": [
+          "3"
+        ]
+      }
+    },
+    {
+      "source": "2887317993",
+      "target": "1702976549",
+      "metadata": {
+        "lines": [
+          "3"
+        ]
+      }
+    },
+    {
+      "source": "1702976549",
+      "target": "1702975475",
+      "metadata": {
+        "lines": [
+          "3"
+        ]
+      }
+    },
+    {
+      "source": "1702975475",
+      "target": "1702975260",
+      "metadata": {
+        "lines": [
+          "3"
+        ]
+      }
+    },
+    {
+      "source": "1702975260",
+      "target": "1702974649",
+      "metadata": {
+        "lines": [
+          "3"
+        ]
+      }
+    },
+    {
+      "source": "1702974649",
+      "target": "1703027794",
+      "metadata": {
+        "lines": [
+          "3"
+        ]
+      }
+    },
+    {
+      "source": "1703027794",
+      "target": "1702976122",
+      "metadata": {
+        "lines": [
+          "3"
+        ]
+      }
+    },
+    {
+      "source": "1702976122",
+      "target": "1702975854",
+      "metadata": {
+        "lines": [
+          "3"
+        ]
+      }
+    },
+    {
+      "source": "1573642014",
+      "target": "2901345074",
+      "metadata": {
+        "lines": [
+          "3"
+        ]
+      }
+    },
+    {
+      "source": "2901345074",
+      "target": "1813689200",
+      "metadata": {
+        "lines": [
+          "3"
+        ]
+      }
+    },
+    {
+      "source": "1813689200",
+      "target": "1813689197",
+      "metadata": {
+        "lines": [
+          "3"
+        ]
+      }
+    },
+    {
+      "source": "1813689197",
+      "target": "2914948341",
+      "metadata": {
+        "lines": [
+          "3"
+        ]
+      }
+    },
+    {
+      "source": "2914948341",
+      "target": "289439993",
+      "metadata": {
+        "lines": [
+          "3"
+        ]
+      }
+    },
+    {
+      "source": "289439993",
+      "target": "289439990",
+      "metadata": {
+        "lines": [
+          "3"
+        ]
+      }
+    },
+    {
+      "source": "289439990",
+      "target": "289439989",
+      "metadata": {
+        "lines": [
+          "3"
+        ]
+      }
+    },
+    {
+      "source": "289439989",
+      "target": "289439988",
+      "metadata": {
+        "lines": [
+          "3"
+        ]
+      }
+    },
+    {
+      "source": "289439988",
+      "target": "299132281",
+      "metadata": {
+        "lines": [
+          "3"
+        ]
+      }
+    },
+    {
+      "source": "299132281",
+      "target": "299132282",
+      "metadata": {
+        "lines": [
+          "3"
+        ]
+      }
+    },
+    {
+      "source": "299132282",
+      "target": "299132283",
+      "metadata": {
+        "lines": [
+          "3"
+        ]
+      }
+    },
+    {
+      "source": "299132283",
+      "target": "299132295",
+      "metadata": {
+        "lines": [
+          "3"
+        ]
+      }
+    },
+    {
+      "source": "299132295",
+      "target": "299132334",
+      "metadata": {
+        "lines": [
+          "3"
+        ]
+      }
+    },
+    {
+      "source": "299132334",
+      "target": "313373994",
+      "metadata": {
+        "lines": [
+          "3"
+        ]
+      }
+    },
+    {
+      "source": "313373994",
+      "target": "313373980",
+      "metadata": {
+        "lines": [
+          "3"
+        ]
+      }
+    },
+    {
+      "source": "313373980",
+      "target": "327089202",
+      "metadata": {
+        "lines": [
+          "3"
+        ]
+      }
+    }
+  ],
+  "lines": [
+    {
+      "id": "1",
+      "color": "#00A651",
+      "group": "1"
+    },
+    {
+      "id": "2",
+      "color": "#EE1C25",
+      "group": "2"
+    },
+    {
+      "id": "3",
+      "color": "#006DB1",
+      "group": "3"
+    }
+  ]
+}

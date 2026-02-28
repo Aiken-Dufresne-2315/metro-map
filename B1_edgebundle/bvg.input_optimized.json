@@ -1,0 +1,3398 @@
+{
+  "nodes": [
+    {
+      "id": "900000096101",
+      "label": "S+U Wittenau",
+      "metadata": {
+        "x": 289.4737,
+        "y": 631.5789
+      }
+    },
+    {
+      "id": "900000007102",
+      "label": "S+U Gesundbrunnen",
+      "metadata": {
+        "x": 434.2105,
+        "y": 486.8421
+      }
+    },
+    {
+      "id": "900000100001",
+      "label": "S+U Friedrichstr.",
+      "metadata": {
+        "x": 447.3684,
+        "y": 394.7368
+      }
+    },
+    {
+      "id": "900000100020",
+      "label": "S+U Potsdamer Platz",
+      "metadata": {
+        "x": 407.8947,
+        "y": 342.1053
+      }
+    },
+    {
+      "id": "900000057103",
+      "label": "S+U Yorckstr.",
+      "metadata": {
+        "x": 407.8947,
+        "y": 289.4737
+      }
+    },
+    {
+      "id": "900000062202",
+      "label": "S+U Rathaus Steglitz",
+      "metadata": {
+        "x": 276.3158,
+        "y": 144.7368
+      }
+    },
+    {
+      "id": "900000130002",
+      "label": "S+U Pankow",
+      "metadata": {
+        "x": 486.8421,
+        "y": 539.4737
+      }
+    },
+    {
+      "id": "900000089303",
+      "label": "S Tegel",
+      "metadata": {
+        "x": 210.5263,
+        "y": 644.7368
+      }
+    },
+    {
+      "id": "900000096458",
+      "label": "S+U Karl-Bonhoeffer-Nervenklinik",
+      "metadata": {
+        "x": 315.7895,
+        "y": 605.2632
+      }
+    },
+    {
+      "id": "900000029101",
+      "label": "S Spandau",
+      "metadata": {
+        "x": 0.0,
+        "y": 447.3684
+      }
+    },
+    {
+      "id": "900000024101",
+      "label": "S Charlottenburg",
+      "metadata": {
+        "x": 250.0,
+        "y": 315.7895
+      }
+    },
+    {
+      "id": "900000023201",
+      "label": "S+U Zoologischer Garten",
+      "metadata": {
+        "x": 328.9474,
+        "y": 342.1053
+      }
+    },
+    {
+      "id": "900000100003",
+      "label": "S+U Alexanderplatz",
+      "metadata": {
+        "x": 500.0,
+        "y": 394.7368
+      }
+    },
+    {
+      "id": "900000100004",
+      "label": "S+U Jannowitzbrücke",
+      "metadata": {
+        "x": 500.0,
+        "y": 368.4211
+      }
+    },
+    {
+      "id": "900000120004",
+      "label": "S+U Warschauer Str.",
+      "metadata": {
+        "x": 592.1053,
+        "y": 315.7895
+      }
+    },
+    {
+      "id": "900000054105",
+      "label": "S+U Innsbrucker Platz",
+      "metadata": {
+        "x": 328.9474,
+        "y": 210.5263
+      }
+    },
+    {
+      "id": "900000044202",
+      "label": "S+U Bundesplatz",
+      "metadata": {
+        "x": 302.6316,
+        "y": 223.6842
+      }
+    },
+    {
+      "id": "900000045102",
+      "label": "S+U Heidelberger Platz",
+      "metadata": {
+        "x": 263.1579,
+        "y": 223.6842
+      }
+    },
+    {
+      "id": "900000024106",
+      "label": "S Messe Nord/ICC",
+      "metadata": {
+        "x": 197.3684,
+        "y": 342.1053
+      }
+    },
+    {
+      "id": "900000020201",
+      "label": "S+U Jungfernheide",
+      "metadata": {
+        "x": 250.0,
+        "y": 421.0526
+      }
+    },
+    {
+      "id": "900000001201",
+      "label": "S+U Westhafen",
+      "metadata": {
+        "x": 328.9474,
+        "y": 434.2105
+      }
+    },
+    {
+      "id": "900000009104",
+      "label": "S+U Wedding",
+      "metadata": {
+        "x": 394.7368,
+        "y": 473.6842
+      }
+    },
+    {
+      "id": "900000110001",
+      "label": "S+U Schönhauser Allee",
+      "metadata": {
+        "x": 486.8421,
+        "y": 486.8421
+      }
+    },
+    {
+      "id": "900000120001",
+      "label": "S+U Frankfurter Allee",
+      "metadata": {
+        "x": 644.7368,
+        "y": 368.4211
+      }
+    },
+    {
+      "id": "900000078201",
+      "label": "S+U Neukölln",
+      "metadata": {
+        "x": 565.7895,
+        "y": 197.3684
+      }
+    },
+    {
+      "id": "900000079221",
+      "label": "S+U Hermannstr.",
+      "metadata": {
+        "x": 526.3158,
+        "y": 171.0526
+      }
+    },
+    {
+      "id": "900000068201",
+      "label": "S+U Tempelhof",
+      "metadata": {
+        "x": 434.2105,
+        "y": 197.3684
+      }
+    },
+    {
+      "id": "900000160004",
+      "label": "S+U Lichtenberg",
+      "metadata": {
+        "x": 697.3684,
+        "y": 342.1053
+      }
+    },
+    {
+      "id": "900000175001",
+      "label": "S+U Wuhletal",
+      "metadata": {
+        "x": 855.2632,
+        "y": 355.2632
+      }
+    },
+    {
+      "id": "900000042101",
+      "label": "U Spichernstr.",
+      "metadata": {
+        "x": 289.4737,
+        "y": 302.6316
+      }
+    },
+    {
+      "id": "900000023202",
+      "label": "U Augsburger Str.",
+      "metadata": {
+        "x": 315.7895,
+        "y": 302.6316
+      }
+    },
+    {
+      "id": "900000056101",
+      "label": "U Wittenbergplatz",
+      "metadata": {
+        "x": 328.9474,
+        "y": 315.7895
+      }
+    },
+    {
+      "id": "900000056102",
+      "label": "U Nollendorfplatz",
+      "metadata": {
+        "x": 355.2632,
+        "y": 315.7895
+      }
+    },
+    {
+      "id": "900000005201",
+      "label": "U Kurfürstenstr.",
+      "metadata": {
+        "x": 368.4211,
+        "y": 302.6316
+      }
+    },
+    {
+      "id": "900000017103",
+      "label": "U Gleisdreieck",
+      "metadata": {
+        "x": 407.8947,
+        "y": 302.6316
+      }
+    },
+    {
+      "id": "900000017104",
+      "label": "U Möckernbrücke",
+      "metadata": {
+        "x": 434.2105,
+        "y": 315.7895
+      }
+    },
+    {
+      "id": "900000012103",
+      "label": "U Hallesches Tor",
+      "metadata": {
+        "x": 447.3684,
+        "y": 302.6316
+      }
+    },
+    {
+      "id": "900000013103",
+      "label": "U Prinzenstr.",
+      "metadata": {
+        "x": 460.5263,
+        "y": 302.6316
+      }
+    },
+    {
+      "id": "900000013102",
+      "label": "U Kottbusser Tor",
+      "metadata": {
+        "x": 486.8421,
+        "y": 302.6316
+      }
+    },
+    {
+      "id": "900000014101",
+      "label": "U Görlitzer Bahnhof",
+      "metadata": {
+        "x": 539.4737,
+        "y": 315.7895
+      }
+    },
+    {
+      "id": "900000014102",
+      "label": "U Schlesisches Tor",
+      "metadata": {
+        "x": 565.7895,
+        "y": 315.7895
+      }
+    },
+    {
+      "id": "900000025202",
+      "label": "U Ruhleben",
+      "metadata": {
+        "x": 131.5789,
+        "y": 381.5789
+      }
+    },
+    {
+      "id": "900000025203",
+      "label": "U Olympia-Stadion",
+      "metadata": {
+        "x": 144.7368,
+        "y": 368.4211
+      }
+    },
+    {
+      "id": "900000026101",
+      "label": "U Neu-Westend",
+      "metadata": {
+        "x": 157.8947,
+        "y": 355.2632
+      }
+    },
+    {
+      "id": "900000026201",
+      "label": "Berlin, U Theodor-Heuss-Platz",
+      "metadata": {
+        "x": 171.0526,
+        "y": 342.1053
+      }
+    },
+    {
+      "id": "900000022101",
+      "label": "U Sophie-Charlotte-Platz",
+      "metadata": {
+        "x": 223.6842,
+        "y": 342.1053
+      }
+    },
+    {
+      "id": "900000024201",
+      "label": "U Bismarckstr.",
+      "metadata": {
+        "x": 250.0,
+        "y": 342.1053
+      }
+    },
+    {
+      "id": "900000022201",
+      "label": "U Deutsche Oper",
+      "metadata": {
+        "x": 263.1579,
+        "y": 342.1053
+      }
+    },
+    {
+      "id": "900000023101",
+      "label": "U Ernst-Reuter-Platz",
+      "metadata": {
+        "x": 289.4737,
+        "y": 342.1053
+      }
+    },
+    {
+      "id": "900000056104",
+      "label": "U Bülowstr.",
+      "metadata": {
+        "x": 394.7368,
+        "y": 315.7895
+      }
+    },
+    {
+      "id": "900000005252",
+      "label": "U Mendelssohn-Bartholdy-Park",
+      "metadata": {
+        "x": 407.8947,
+        "y": 328.9474
+      }
+    },
+    {
+      "id": "900000100010",
+      "label": "U Mohrenstr.",
+      "metadata": {
+        "x": 421.0526,
+        "y": 342.1053
+      }
+    },
+    {
+      "id": "900000100012",
+      "label": "U Hausvogteiplatz",
+      "metadata": {
+        "x": 473.6842,
+        "y": 342.1053
+      }
+    },
+    {
+      "id": "900000100013",
+      "label": "U Spittelmarkt",
+      "metadata": {
+        "x": 486.8421,
+        "y": 342.1053
+      }
+    },
+    {
+      "id": "900000100014",
+      "label": "U Märkisches Museum",
+      "metadata": {
+        "x": 500.0,
+        "y": 342.1053
+      }
+    },
+    {
+      "id": "900000100015",
+      "label": "U Klosterstr.",
+      "metadata": {
+        "x": 500.0,
+        "y": 368.4211
+      }
+    },
+    {
+      "id": "900000100016",
+      "label": "U Rosa-Luxemburg-Platz",
+      "metadata": {
+        "x": 486.8421,
+        "y": 381.5789
+      }
+    },
+    {
+      "id": "900000110005",
+      "label": "U Senefelderplatz",
+      "metadata": {
+        "x": 486.8421,
+        "y": 407.8947
+      }
+    },
+    {
+      "id": "900000110006",
+      "label": "U Eberswalder Str.",
+      "metadata": {
+        "x": 486.8421,
+        "y": 434.2105
+      }
+    },
+    {
+      "id": "900000130011",
+      "label": "U Vinetastr.",
+      "metadata": {
+        "x": 486.8421,
+        "y": 513.1579
+      }
+    },
+    {
+      "id": "900000054101",
+      "label": "U Rathaus Schöneberg",
+      "metadata": {
+        "x": 328.9474,
+        "y": 236.8421
+      }
+    },
+    {
+      "id": "900000055102",
+      "label": "U Bayerischer Platz",
+      "metadata": {
+        "x": 328.9474,
+        "y": 263.1579
+      }
+    },
+    {
+      "id": "900000055101",
+      "label": "U Viktoria-Luise-Platz",
+      "metadata": {
+        "x": 328.9474,
+        "y": 289.4737
+      }
+    },
+    {
+      "id": "900000100017",
+      "label": "U Schillingstr.",
+      "metadata": {
+        "x": 526.3158,
+        "y": 368.4211
+      }
+    },
+    {
+      "id": "900000120006",
+      "label": "U Strausberger Platz",
+      "metadata": {
+        "x": 552.6316,
+        "y": 368.4211
+      }
+    },
+    {
+      "id": "900000120025",
+      "label": "U Weberwiese",
+      "metadata": {
+        "x": 578.9474,
+        "y": 368.4211
+      }
+    },
+    {
+      "id": "900000120008",
+      "label": "U Frankfurter Tor",
+      "metadata": {
+        "x": 605.2632,
+        "y": 368.4211
+      }
+    },
+    {
+      "id": "900000120009",
+      "label": "U Samariterstr.",
+      "metadata": {
+        "x": 618.4211,
+        "y": 368.4211
+      }
+    },
+    {
+      "id": "900000160005",
+      "label": "U Magdalenenstr.",
+      "metadata": {
+        "x": 671.0526,
+        "y": 368.4211
+      }
+    },
+    {
+      "id": "900000161512",
+      "label": "U Friedrichsfelde",
+      "metadata": {
+        "x": 723.6842,
+        "y": 315.7895
+      }
+    },
+    {
+      "id": "900000161002",
+      "label": "U Tierpark",
+      "metadata": {
+        "x": 736.8421,
+        "y": 302.6316
+      }
+    },
+    {
+      "id": "900000171005",
+      "label": "U Biesdorf-Süd",
+      "metadata": {
+        "x": 802.6316,
+        "y": 302.6316
+      }
+    },
+    {
+      "id": "900000171006",
+      "label": "U Elsterwerdaer Platz",
+      "metadata": {
+        "x": 828.9474,
+        "y": 328.9474
+      }
+    },
+    {
+      "id": "900000175004",
+      "label": "U Kaulsdorf-Nord",
+      "metadata": {
+        "x": 881.5789,
+        "y": 381.5789
+      }
+    },
+    {
+      "id": "900000175705",
+      "label": "U Kienberg",
+      "metadata": {
+        "x": 894.7368,
+        "y": 394.7368
+      }
+    },
+    {
+      "id": "900000175006",
+      "label": "U Cottbusser Platz",
+      "metadata": {
+        "x": 921.0526,
+        "y": 421.0526
+      }
+    },
+    {
+      "id": "900000175007",
+      "label": "U Hellersdorf",
+      "metadata": {
+        "x": 947.3684,
+        "y": 447.3684
+      }
+    },
+    {
+      "id": "900000175015",
+      "label": "U Louis-Lewin-Str.",
+      "metadata": {
+        "x": 973.6842,
+        "y": 447.3684
+      }
+    },
+    {
+      "id": "900000175010",
+      "label": "U Hönow",
+      "metadata": {
+        "x": 1000.0,
+        "y": 447.3684
+      }
+    },
+    {
+      "id": "900000070301",
+      "label": "U Alt-Mariendorf",
+      "metadata": {
+        "x": 434.2105,
+        "y": 78.9474
+      }
+    },
+    {
+      "id": "900000070101",
+      "label": "U Westphalweg",
+      "metadata": {
+        "x": 434.2105,
+        "y": 105.2632
+      }
+    },
+    {
+      "id": "900000069271",
+      "label": "U Ullsteinstr.",
+      "metadata": {
+        "x": 434.2105,
+        "y": 118.4211
+      }
+    },
+    {
+      "id": "900000068302",
+      "label": "U Kaiserin-Augusta-Str.",
+      "metadata": {
+        "x": 434.2105,
+        "y": 144.7368
+      }
+    },
+    {
+      "id": "900000068202",
+      "label": "U Alt-Tempelhof",
+      "metadata": {
+        "x": 434.2105,
+        "y": 171.0526
+      }
+    },
+    {
+      "id": "900000068101",
+      "label": "U Paradestr.",
+      "metadata": {
+        "x": 434.2105,
+        "y": 223.6842
+      }
+    },
+    {
+      "id": "900000017102",
+      "label": "U Platz der Luftbrücke",
+      "metadata": {
+        "x": 434.2105,
+        "y": 250.0
+      }
+    },
+    {
+      "id": "900000017101",
+      "label": "U Mehringdamm",
+      "metadata": {
+        "x": 434.2105,
+        "y": 289.4737
+      }
+    },
+    {
+      "id": "900000012102",
+      "label": "U Kochstr./Checkpoint Charlie",
+      "metadata": {
+        "x": 447.3684,
+        "y": 315.7895
+      }
+    },
+    {
+      "id": "900000100011",
+      "label": "U Stadtmitte",
+      "metadata": {
+        "x": 447.3684,
+        "y": 342.1053
+      }
+    },
+    {
+      "id": "900000100027",
+      "label": "U Französische Str.",
+      "metadata": {
+        "x": 447.3684,
+        "y": 368.4211
+      }
+    },
+    {
+      "id": "900000100019",
+      "label": "U Oranienburger Tor",
+      "metadata": {
+        "x": 447.3684,
+        "y": 407.8947
+      }
+    },
+    {
+      "id": "900000100009",
+      "label": "U Naturkundemuseum",
+      "metadata": {
+        "x": 421.0526,
+        "y": 434.2105
+      }
+    },
+    {
+      "id": "900000100501",
+      "label": "U Schwartzkopffstr.",
+      "metadata": {
+        "x": 407.8947,
+        "y": 447.3684
+      }
+    },
+    {
+      "id": "900000008102",
+      "label": "U Reinickendorfer Str.",
+      "metadata": {
+        "x": 407.8947,
+        "y": 460.5263
+      }
+    },
+    {
+      "id": "900000009102",
+      "label": "U Leopoldplatz",
+      "metadata": {
+        "x": 381.5789,
+        "y": 486.8421
+      }
+    },
+    {
+      "id": "900000009103",
+      "label": "U Seestr.",
+      "metadata": {
+        "x": 355.2632,
+        "y": 513.1579
+      }
+    },
+    {
+      "id": "900000011101",
+      "label": "U Rehberge",
+      "metadata": {
+        "x": 342.1053,
+        "y": 526.3158
+      }
+    },
+    {
+      "id": "900000011102",
+      "label": "U Afrikanische Str.",
+      "metadata": {
+        "x": 328.9474,
+        "y": 539.4737
+      }
+    },
+    {
+      "id": "900000086102",
+      "label": "U Kurt-Schumacher-Platz",
+      "metadata": {
+        "x": 315.7895,
+        "y": 552.6316
+      }
+    },
+    {
+      "id": "900000087101",
+      "label": "U Scharnweberstr.",
+      "metadata": {
+        "x": 263.1579,
+        "y": 552.6316
+      }
+    },
+    {
+      "id": "900000086101",
+      "label": "U Otisstr.",
+      "metadata": {
+        "x": 236.8421,
+        "y": 578.9474
+      }
+    },
+    {
+      "id": "900000088201",
+      "label": "U Holzhauser Str.",
+      "metadata": {
+        "x": 210.5263,
+        "y": 605.2632
+      }
+    },
+    {
+      "id": "900000088202",
+      "label": "U Borsigwerke",
+      "metadata": {
+        "x": 210.5263,
+        "y": 618.4211
+      }
+    },
+    {
+      "id": "900000083201",
+      "label": "U Rudow",
+      "metadata": {
+        "x": 671.0526,
+        "y": 0.0
+      }
+    },
+    {
+      "id": "900000083101",
+      "label": "U Zwickauer Damm",
+      "metadata": {
+        "x": 644.7368,
+        "y": 0.0
+      }
+    },
+    {
+      "id": "900000083102",
+      "label": "U Wutzkyallee",
+      "metadata": {
+        "x": 631.5789,
+        "y": 0.0
+      }
+    },
+    {
+      "id": "900000082201",
+      "label": "U Lipschitzallee",
+      "metadata": {
+        "x": 605.2632,
+        "y": 26.3158
+      }
+    },
+    {
+      "id": "900000082202",
+      "label": "U Johannisthaler Chaussee",
+      "metadata": {
+        "x": 578.9474,
+        "y": 52.6316
+      }
+    },
+    {
+      "id": "900000080402",
+      "label": "U Britz-Süd",
+      "metadata": {
+        "x": 565.7895,
+        "y": 65.7895
+      }
+    },
+    {
+      "id": "900000080401",
+      "label": "U Parchimer Allee",
+      "metadata": {
+        "x": 565.7895,
+        "y": 118.4211
+      }
+    },
+    {
+      "id": "900000080201",
+      "label": "U Blaschkoallee",
+      "metadata": {
+        "x": 565.7895,
+        "y": 144.7368
+      }
+    },
+    {
+      "id": "900000080202",
+      "label": "U Grenzallee",
+      "metadata": {
+        "x": 565.7895,
+        "y": 171.0526
+      }
+    },
+    {
+      "id": "900000078103",
+      "label": "U Karl-Marx-Str.",
+      "metadata": {
+        "x": 565.7895,
+        "y": 223.6842
+      }
+    },
+    {
+      "id": "900000078102",
+      "label": "U Rathaus Neukölln",
+      "metadata": {
+        "x": 552.6316,
+        "y": 236.8421
+      }
+    },
+    {
+      "id": "900000078101",
+      "label": "U Hermannplatz",
+      "metadata": {
+        "x": 526.3158,
+        "y": 263.1579
+      }
+    },
+    {
+      "id": "900000016202",
+      "label": "U Südstern",
+      "metadata": {
+        "x": 486.8421,
+        "y": 263.1579
+      }
+    },
+    {
+      "id": "900000016101",
+      "label": "U Gneisenaustr.",
+      "metadata": {
+        "x": 460.5263,
+        "y": 263.1579
+      }
+    },
+    {
+      "id": "900000054102",
+      "label": "U Kleistpark",
+      "metadata": {
+        "x": 381.5789,
+        "y": 263.1579
+      }
+    },
+    {
+      "id": "900000054103",
+      "label": "U Eisenacher Str.",
+      "metadata": {
+        "x": 355.2632,
+        "y": 263.1579
+      }
+    },
+    {
+      "id": "900000044201",
+      "label": "U Berliner Str.",
+      "metadata": {
+        "x": 302.6316,
+        "y": 250.0
+      }
+    },
+    {
+      "id": "900000041102",
+      "label": "U Blissestr.",
+      "metadata": {
+        "x": 276.3158,
+        "y": 250.0
+      }
+    },
+    {
+      "id": "900000041101",
+      "label": "U Fehrbelliner Platz",
+      "metadata": {
+        "x": 263.1579,
+        "y": 250.0
+      }
+    },
+    {
+      "id": "900000041201",
+      "label": "U Konstanzer Str.",
+      "metadata": {
+        "x": 250.0,
+        "y": 263.1579
+      }
+    },
+    {
+      "id": "900000023302",
+      "label": "U Adenauerplatz",
+      "metadata": {
+        "x": 250.0,
+        "y": 289.4737
+      }
+    },
+    {
+      "id": "900000022202",
+      "label": "U Richard-Wagner-Platz",
+      "metadata": {
+        "x": 250.0,
+        "y": 368.4211
+      }
+    },
+    {
+      "id": "900000019204",
+      "label": "U Mierendorffplatz",
+      "metadata": {
+        "x": 250.0,
+        "y": 394.7368
+      }
+    },
+    {
+      "id": "900000018101",
+      "label": "U Jakob-Kaiser-Platz",
+      "metadata": {
+        "x": 223.6842,
+        "y": 447.3684
+      }
+    },
+    {
+      "id": "900000018102",
+      "label": "U Halemweg",
+      "metadata": {
+        "x": 197.3684,
+        "y": 447.3684
+      }
+    },
+    {
+      "id": "900000035101",
+      "label": "U Siemensdamm",
+      "metadata": {
+        "x": 171.0526,
+        "y": 447.3684
+      }
+    },
+    {
+      "id": "900000036101",
+      "label": "U Rohrdamm",
+      "metadata": {
+        "x": 144.7368,
+        "y": 447.3684
+      }
+    },
+    {
+      "id": "900000034101",
+      "label": "U Paulsternstr.",
+      "metadata": {
+        "x": 118.4211,
+        "y": 447.3684
+      }
+    },
+    {
+      "id": "900000034102",
+      "label": "U Haselhorst",
+      "metadata": {
+        "x": 78.9474,
+        "y": 447.3684
+      }
+    },
+    {
+      "id": "900000033101",
+      "label": "U Zitadelle",
+      "metadata": {
+        "x": 52.6316,
+        "y": 447.3684
+      }
+    },
+    {
+      "id": "900000029301",
+      "label": "U Altstadt Spandau",
+      "metadata": {
+        "x": 26.3158,
+        "y": 447.3684
+      }
+    },
+    {
+      "id": "900000079201",
+      "label": "U Leinestr.",
+      "metadata": {
+        "x": 526.3158,
+        "y": 197.3684
+      }
+    },
+    {
+      "id": "900000079202",
+      "label": "U Boddinstr.",
+      "metadata": {
+        "x": 526.3158,
+        "y": 223.6842
+      }
+    },
+    {
+      "id": "900000016201",
+      "label": "U Schönleinstr.",
+      "metadata": {
+        "x": 513.1579,
+        "y": 276.3158
+      }
+    },
+    {
+      "id": "900000013101",
+      "label": "U Moritzplatz",
+      "metadata": {
+        "x": 486.8421,
+        "y": 328.9474
+      }
+    },
+    {
+      "id": "900000100008",
+      "label": "U Heinrich-Heine-Str.",
+      "metadata": {
+        "x": 500.0,
+        "y": 342.1053
+      }
+    },
+    {
+      "id": "900000100051",
+      "label": "U Weinmeisterstr.",
+      "metadata": {
+        "x": 473.6842,
+        "y": 394.7368
+      }
+    },
+    {
+      "id": "900000100023",
+      "label": "U Rosenthaler Platz",
+      "metadata": {
+        "x": 447.3684,
+        "y": 394.7368
+      }
+    },
+    {
+      "id": "900000007110",
+      "label": "U Bernauer Str.",
+      "metadata": {
+        "x": 447.3684,
+        "y": 421.0526
+      }
+    },
+    {
+      "id": "900000007103",
+      "label": "U Voltastr.",
+      "metadata": {
+        "x": 447.3684,
+        "y": 473.6842
+      }
+    },
+    {
+      "id": "900000009203",
+      "label": "U Pankstr.",
+      "metadata": {
+        "x": 421.0526,
+        "y": 500.0
+      }
+    },
+    {
+      "id": "900000009202",
+      "label": "U Osloer Str.",
+      "metadata": {
+        "x": 421.0526,
+        "y": 526.3158
+      }
+    },
+    {
+      "id": "900000085202",
+      "label": "U Franz-Neumann-Platz",
+      "metadata": {
+        "x": 394.7368,
+        "y": 552.6316
+      }
+    },
+    {
+      "id": "900000085203",
+      "label": "U Residenzstr.",
+      "metadata": {
+        "x": 381.5789,
+        "y": 565.7895
+      }
+    },
+    {
+      "id": "900000085104",
+      "label": "U Paracelsus-Bad",
+      "metadata": {
+        "x": 355.2632,
+        "y": 592.1053
+      }
+    },
+    {
+      "id": "900000086160",
+      "label": "U Lindauer Allee",
+      "metadata": {
+        "x": 328.9474,
+        "y": 592.1053
+      }
+    },
+    {
+      "id": "900000096410",
+      "label": "U Rathaus Reinickendorf",
+      "metadata": {
+        "x": 302.6316,
+        "y": 618.4211
+      }
+    },
+    {
+      "id": "900000062203",
+      "label": "U Schloßstr.",
+      "metadata": {
+        "x": 289.4737,
+        "y": 157.8947
+      }
+    },
+    {
+      "id": "900000061101",
+      "label": "U Walther-Schreiber-Platz",
+      "metadata": {
+        "x": 302.6316,
+        "y": 171.0526
+      }
+    },
+    {
+      "id": "900000061102",
+      "label": "U Friedrich-Wilhelm-Platz",
+      "metadata": {
+        "x": 302.6316,
+        "y": 197.3684
+      }
+    },
+    {
+      "id": "900000043201",
+      "label": "U Güntzelstr.",
+      "metadata": {
+        "x": 302.6316,
+        "y": 289.4737
+      }
+    },
+    {
+      "id": "900000023203",
+      "label": "U Kurfürstendamm",
+      "metadata": {
+        "x": 302.6316,
+        "y": 315.7895
+      }
+    },
+    {
+      "id": "900000003101",
+      "label": "U Hansaplatz",
+      "metadata": {
+        "x": 328.9474,
+        "y": 381.5789
+      }
+    },
+    {
+      "id": "900000003104",
+      "label": "U Turmstr.",
+      "metadata": {
+        "x": 328.9474,
+        "y": 407.8947
+      }
+    },
+    {
+      "id": "900000002201",
+      "label": "U Birkenstr.",
+      "metadata": {
+        "x": 328.9474,
+        "y": 421.0526
+      }
+    },
+    {
+      "id": "900000009101",
+      "label": "U Amrumer Str.",
+      "metadata": {
+        "x": 355.2632,
+        "y": 460.5263
+      }
+    },
+    {
+      "id": "900000009201",
+      "label": "U Nauener Platz",
+      "metadata": {
+        "x": 394.7368,
+        "y": 500.0
+      }
+    },
+    {
+      "id": "900000050201",
+      "label": "U Krumme Lanke",
+      "metadata": {
+        "x": 105.2632,
+        "y": 118.4211
+      }
+    },
+    {
+      "id": "900000050282",
+      "label": "U Onkel Toms Hütte",
+      "metadata": {
+        "x": 131.5789,
+        "y": 118.4211
+      }
+    },
+    {
+      "id": "900000051301",
+      "label": "U Oskar-Helene-Heim",
+      "metadata": {
+        "x": 157.8947,
+        "y": 118.4211
+      }
+    },
+    {
+      "id": "900000051201",
+      "label": "U Freie Universität (Thielplatz)",
+      "metadata": {
+        "x": 184.2105,
+        "y": 118.4211
+      }
+    },
+    {
+      "id": "900000051303",
+      "label": "U Dahlem-Dorf",
+      "metadata": {
+        "x": 210.5263,
+        "y": 144.7368
+      }
+    },
+    {
+      "id": "900000051302",
+      "label": "U Podbielskiallee",
+      "metadata": {
+        "x": 236.8421,
+        "y": 171.0526
+      }
+    },
+    {
+      "id": "900000051202",
+      "label": "U Breitenbachplatz",
+      "metadata": {
+        "x": 250.0,
+        "y": 184.2105
+      }
+    },
+    {
+      "id": "900000045101",
+      "label": "U Rüdesheimer Platz",
+      "metadata": {
+        "x": 263.1579,
+        "y": 197.3684
+      }
+    },
+    {
+      "id": "900000043101",
+      "label": "U Hohenzollernplatz",
+      "metadata": {
+        "x": 289.4737,
+        "y": 276.3158
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "900000100003",
+      "target": "900000100004",
+      "relation": "suburban",
+      "metadata": {
+        "time": 120,
+        "lines": [
+          "U8"
+        ]
+      }
+    },
+    {
+      "source": "900000042101",
+      "target": "900000023202",
+      "relation": "subway",
+      "metadata": {
+        "time": 60,
+        "lines": [
+          "U1",
+          "U3"
+        ]
+      }
+    },
+    {
+      "source": "900000023202",
+      "target": "900000056101",
+      "relation": "subway",
+      "metadata": {
+        "time": 120,
+        "lines": [
+          "U1",
+          "U3"
+        ]
+      }
+    },
+    {
+      "source": "900000056101",
+      "target": "900000056102",
+      "relation": "subway",
+      "metadata": {
+        "time": 120,
+        "lines": [
+          "U1",
+          "U2",
+          "U3"
+        ]
+      }
+    },
+    {
+      "source": "900000056102",
+      "target": "900000005201",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U1",
+          "U3"
+        ]
+      }
+    },
+    {
+      "source": "900000005201",
+      "target": "900000017103",
+      "relation": "subway",
+      "metadata": {
+        "time": 120,
+        "lines": [
+          "U1",
+          "U3"
+        ]
+      }
+    },
+    {
+      "source": "900000017103",
+      "target": "900000017104",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U1",
+          "U3"
+        ]
+      }
+    },
+    {
+      "source": "900000017104",
+      "target": "900000012103",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U1",
+          "U3"
+        ]
+      }
+    },
+    {
+      "source": "900000012103",
+      "target": "900000013103",
+      "relation": "subway",
+      "metadata": {
+        "time": 120,
+        "lines": [
+          "U1",
+          "U3"
+        ]
+      }
+    },
+    {
+      "source": "900000013103",
+      "target": "900000013102",
+      "relation": "subway",
+      "metadata": {
+        "time": 120,
+        "lines": [
+          "U1",
+          "U3"
+        ]
+      }
+    },
+    {
+      "source": "900000013102",
+      "target": "900000014101",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U1",
+          "U3"
+        ]
+      }
+    },
+    {
+      "source": "900000014101",
+      "target": "900000014102",
+      "relation": "subway",
+      "metadata": {
+        "time": 120,
+        "lines": [
+          "U1",
+          "U3"
+        ]
+      }
+    },
+    {
+      "source": "900000014102",
+      "target": "900000120004",
+      "relation": "subway",
+      "metadata": {
+        "time": 120,
+        "lines": [
+          "U1",
+          "U3"
+        ]
+      }
+    },
+    {
+      "source": "900000025202",
+      "target": "900000025203",
+      "relation": "subway",
+      "metadata": {
+        "time": 120,
+        "lines": [
+          "U2"
+        ]
+      }
+    },
+    {
+      "source": "900000025203",
+      "target": "900000026101",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U2"
+        ]
+      }
+    },
+    {
+      "source": "900000026101",
+      "target": "900000026201",
+      "relation": "subway",
+      "metadata": {
+        "time": 120,
+        "lines": [
+          "U2"
+        ]
+      }
+    },
+    {
+      "source": "900000026201",
+      "target": "900000024106",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U2"
+        ]
+      }
+    },
+    {
+      "source": "900000024106",
+      "target": "900000022101",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U2"
+        ]
+      }
+    },
+    {
+      "source": "900000022101",
+      "target": "900000024201",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U2"
+        ]
+      }
+    },
+    {
+      "source": "900000024201",
+      "target": "900000022201",
+      "relation": "subway",
+      "metadata": {
+        "time": 60,
+        "lines": [
+          "U2"
+        ]
+      }
+    },
+    {
+      "source": "900000022201",
+      "target": "900000023101",
+      "relation": "subway",
+      "metadata": {
+        "time": 120,
+        "lines": [
+          "U2"
+        ]
+      }
+    },
+    {
+      "source": "900000023101",
+      "target": "900000023201",
+      "relation": "subway",
+      "metadata": {
+        "time": 120,
+        "lines": [
+          "U2"
+        ]
+      }
+    },
+    {
+      "source": "900000023201",
+      "target": "900000056101",
+      "relation": "subway",
+      "metadata": {
+        "time": 150,
+        "lines": [
+          "U2"
+        ]
+      }
+    },
+    {
+      "source": "900000056102",
+      "target": "900000056104",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U2"
+        ]
+      }
+    },
+    {
+      "source": "900000056104",
+      "target": "900000017103",
+      "relation": "subway",
+      "metadata": {
+        "time": 120,
+        "lines": [
+          "U2"
+        ]
+      }
+    },
+    {
+      "source": "900000017103",
+      "target": "900000005252",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U2"
+        ]
+      }
+    },
+    {
+      "source": "900000005252",
+      "target": "900000100020",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U2"
+        ]
+      }
+    },
+    {
+      "source": "900000100020",
+      "target": "900000100010",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U2"
+        ]
+      }
+    },
+    {
+      "source": "900000100010",
+      "target": "900000100011",
+      "relation": "subway",
+      "metadata": {
+        "time": 60,
+        "lines": [
+          "U2"
+        ]
+      }
+    },
+    {
+      "source": "900000100011",
+      "target": "900000100012",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U2"
+        ]
+      }
+    },
+    {
+      "source": "900000100012",
+      "target": "900000100013",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U2"
+        ]
+      }
+    },
+    {
+      "source": "900000100013",
+      "target": "900000100014",
+      "relation": "subway",
+      "metadata": {
+        "time": 60,
+        "lines": [
+          "U2"
+        ]
+      }
+    },
+    {
+      "source": "900000100014",
+      "target": "900000100015",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U2"
+        ]
+      }
+    },
+    {
+      "source": "900000100015",
+      "target": "900000100003",
+      "relation": "subway",
+      "metadata": {
+        "time": 120,
+        "lines": [
+          "U2"
+        ]
+      }
+    },
+    {
+      "source": "900000100003",
+      "target": "900000100016",
+      "relation": "subway",
+      "metadata": {
+        "time": 120,
+        "lines": [
+          "U2"
+        ]
+      }
+    },
+    {
+      "source": "900000100016",
+      "target": "900000110005",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U2"
+        ]
+      }
+    },
+    {
+      "source": "900000110005",
+      "target": "900000110006",
+      "relation": "subway",
+      "metadata": {
+        "time": 120,
+        "lines": [
+          "U2"
+        ]
+      }
+    },
+    {
+      "source": "900000110006",
+      "target": "900000110001",
+      "relation": "subway",
+      "metadata": {
+        "time": 120,
+        "lines": [
+          "U2"
+        ]
+      }
+    },
+    {
+      "source": "900000110001",
+      "target": "900000130011",
+      "relation": "subway",
+      "metadata": {
+        "time": 150,
+        "lines": [
+          "U2"
+        ]
+      }
+    },
+    {
+      "source": "900000130011",
+      "target": "900000130002",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U2"
+        ]
+      }
+    },
+    {
+      "source": "900000050201",
+      "target": "900000050282",
+      "relation": "subway",
+      "metadata": {
+        "time": 120,
+        "lines": [
+          "U3"
+        ]
+      }
+    },
+    {
+      "source": "900000050282",
+      "target": "900000051301",
+      "relation": "subway",
+      "metadata": {
+        "time": 120,
+        "lines": [
+          "U3"
+        ]
+      }
+    },
+    {
+      "source": "900000051301",
+      "target": "900000051201",
+      "relation": "subway",
+      "metadata": {
+        "time": 120,
+        "lines": [
+          "U3"
+        ]
+      }
+    },
+    {
+      "source": "900000051201",
+      "target": "900000051303",
+      "relation": "subway",
+      "metadata": {
+        "time": 120,
+        "lines": [
+          "U3"
+        ]
+      }
+    },
+    {
+      "source": "900000051303",
+      "target": "900000051302",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U3"
+        ]
+      }
+    },
+    {
+      "source": "900000051302",
+      "target": "900000051202",
+      "relation": "subway",
+      "metadata": {
+        "time": 120,
+        "lines": [
+          "U3"
+        ]
+      }
+    },
+    {
+      "source": "900000051202",
+      "target": "900000045101",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U3"
+        ]
+      }
+    },
+    {
+      "source": "900000045101",
+      "target": "900000045102",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U3"
+        ]
+      }
+    },
+    {
+      "source": "900000045102",
+      "target": "900000041101",
+      "relation": "subway",
+      "metadata": {
+        "time": 120,
+        "lines": [
+          "U3"
+        ]
+      }
+    },
+    {
+      "source": "900000041101",
+      "target": "900000043101",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U3"
+        ]
+      }
+    },
+    {
+      "source": "900000043101",
+      "target": "900000042101",
+      "relation": "subway",
+      "metadata": {
+        "time": 120,
+        "lines": [
+          "U3"
+        ]
+      }
+    },
+    {
+      "source": "900000054105",
+      "target": "900000054101",
+      "relation": "subway",
+      "metadata": {
+        "time": 60,
+        "lines": [
+          "U4"
+        ]
+      }
+    },
+    {
+      "source": "900000054101",
+      "target": "900000055102",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U4"
+        ]
+      }
+    },
+    {
+      "source": "900000055102",
+      "target": "900000055101",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U4"
+        ]
+      }
+    },
+    {
+      "source": "900000055101",
+      "target": "900000056102",
+      "relation": "subway",
+      "metadata": {
+        "time": 120,
+        "lines": [
+          "U4"
+        ]
+      }
+    },
+    {
+      "source": "900000100003",
+      "target": "900000100017",
+      "relation": "subway",
+      "metadata": {
+        "time": 120,
+        "lines": [
+          "U5"
+        ]
+      }
+    },
+    {
+      "source": "900000100017",
+      "target": "900000120006",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U5"
+        ]
+      }
+    },
+    {
+      "source": "900000120006",
+      "target": "900000120025",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U5"
+        ]
+      }
+    },
+    {
+      "source": "900000120025",
+      "target": "900000120008",
+      "relation": "subway",
+      "metadata": {
+        "time": 60,
+        "lines": [
+          "U5"
+        ]
+      }
+    },
+    {
+      "source": "900000120008",
+      "target": "900000120009",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U5"
+        ]
+      }
+    },
+    {
+      "source": "900000120009",
+      "target": "900000120001",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U5"
+        ]
+      }
+    },
+    {
+      "source": "900000120001",
+      "target": "900000160005",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U5"
+        ]
+      }
+    },
+    {
+      "source": "900000160005",
+      "target": "900000160004",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U5"
+        ]
+      }
+    },
+    {
+      "source": "900000160004",
+      "target": "900000161512",
+      "relation": "subway",
+      "metadata": {
+        "time": 120,
+        "lines": [
+          "U5"
+        ]
+      }
+    },
+    {
+      "source": "900000161512",
+      "target": "900000161002",
+      "relation": "subway",
+      "metadata": {
+        "time": 120,
+        "lines": [
+          "U5"
+        ]
+      }
+    },
+    {
+      "source": "900000161002",
+      "target": "900000171005",
+      "relation": "subway",
+      "metadata": {
+        "time": 150,
+        "lines": [
+          "U5"
+        ]
+      }
+    },
+    {
+      "source": "900000171005",
+      "target": "900000171006",
+      "relation": "subway",
+      "metadata": {
+        "time": 120,
+        "lines": [
+          "U5"
+        ]
+      }
+    },
+    {
+      "source": "900000171006",
+      "target": "900000175001",
+      "relation": "subway",
+      "metadata": {
+        "time": 120,
+        "lines": [
+          "U5"
+        ]
+      }
+    },
+    {
+      "source": "900000175001",
+      "target": "900000175004",
+      "relation": "subway",
+      "metadata": {
+        "time": 150,
+        "lines": [
+          "U5"
+        ]
+      }
+    },
+    {
+      "source": "900000175004",
+      "target": "900000175705",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U5"
+        ]
+      }
+    },
+    {
+      "source": "900000175705",
+      "target": "900000175006",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U5"
+        ]
+      }
+    },
+    {
+      "source": "900000175006",
+      "target": "900000175007",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U5"
+        ]
+      }
+    },
+    {
+      "source": "900000175007",
+      "target": "900000175015",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U5"
+        ]
+      }
+    },
+    {
+      "source": "900000175015",
+      "target": "900000175010",
+      "relation": "subway",
+      "metadata": {
+        "time": 120,
+        "lines": [
+          "U5"
+        ]
+      }
+    },
+    {
+      "source": "900000070301",
+      "target": "900000070101",
+      "relation": "subway",
+      "metadata": {
+        "time": 60,
+        "lines": [
+          "U6"
+        ]
+      }
+    },
+    {
+      "source": "900000070101",
+      "target": "900000069271",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U6"
+        ]
+      }
+    },
+    {
+      "source": "900000069271",
+      "target": "900000068302",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U6"
+        ]
+      }
+    },
+    {
+      "source": "900000068302",
+      "target": "900000068202",
+      "relation": "subway",
+      "metadata": {
+        "time": 60,
+        "lines": [
+          "U6"
+        ]
+      }
+    },
+    {
+      "source": "900000068202",
+      "target": "900000068201",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U6"
+        ]
+      }
+    },
+    {
+      "source": "900000068201",
+      "target": "900000068101",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U6"
+        ]
+      }
+    },
+    {
+      "source": "900000068101",
+      "target": "900000017102",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U6"
+        ]
+      }
+    },
+    {
+      "source": "900000017102",
+      "target": "900000017101",
+      "relation": "subway",
+      "metadata": {
+        "time": 120,
+        "lines": [
+          "U6"
+        ]
+      }
+    },
+    {
+      "source": "900000017101",
+      "target": "900000012103",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U6"
+        ]
+      }
+    },
+    {
+      "source": "900000012103",
+      "target": "900000012102",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U6"
+        ]
+      }
+    },
+    {
+      "source": "900000012102",
+      "target": "900000100011",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U6"
+        ]
+      }
+    },
+    {
+      "source": "900000100011",
+      "target": "900000100027",
+      "relation": "subway",
+      "metadata": {
+        "time": 60,
+        "lines": [
+          "U6"
+        ]
+      }
+    },
+    {
+      "source": "900000100027",
+      "target": "900000100001",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U6"
+        ]
+      }
+    },
+    {
+      "source": "900000100001",
+      "target": "900000100019",
+      "relation": "subway",
+      "metadata": {
+        "time": 60,
+        "lines": [
+          "U6"
+        ]
+      }
+    },
+    {
+      "source": "900000100019",
+      "target": "900000100009",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U6"
+        ]
+      }
+    },
+    {
+      "source": "900000100009",
+      "target": "900000100501",
+      "relation": "subway",
+      "metadata": {
+        "time": 60,
+        "lines": [
+          "U6"
+        ]
+      }
+    },
+    {
+      "source": "900000100501",
+      "target": "900000008102",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U6"
+        ]
+      }
+    },
+    {
+      "source": "900000008102",
+      "target": "900000009104",
+      "relation": "subway",
+      "metadata": {
+        "time": 60,
+        "lines": [
+          "U6"
+        ]
+      }
+    },
+    {
+      "source": "900000009104",
+      "target": "900000009102",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U6"
+        ]
+      }
+    },
+    {
+      "source": "900000009102",
+      "target": "900000009103",
+      "relation": "subway",
+      "metadata": {
+        "time": 60,
+        "lines": [
+          "U6"
+        ]
+      }
+    },
+    {
+      "source": "900000009103",
+      "target": "900000011101",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U6"
+        ]
+      }
+    },
+    {
+      "source": "900000011101",
+      "target": "900000011102",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U6"
+        ]
+      }
+    },
+    {
+      "source": "900000011102",
+      "target": "900000086102",
+      "relation": "subway",
+      "metadata": {
+        "time": 60,
+        "lines": [
+          "U6"
+        ]
+      }
+    },
+    {
+      "source": "900000086102",
+      "target": "900000087101",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U6"
+        ]
+      }
+    },
+    {
+      "source": "900000087101",
+      "target": "900000086101",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U6"
+        ]
+      }
+    },
+    {
+      "source": "900000086101",
+      "target": "900000088201",
+      "relation": "subway",
+      "metadata": {
+        "time": 60,
+        "lines": [
+          "U6"
+        ]
+      }
+    },
+    {
+      "source": "900000088201",
+      "target": "900000088202",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U6"
+        ]
+      }
+    },
+    {
+      "source": "900000088202",
+      "target": "900000089303",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U6"
+        ]
+      }
+    },
+    {
+      "source": "900000083201",
+      "target": "900000083101",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U7"
+        ]
+      }
+    },
+    {
+      "source": "900000083101",
+      "target": "900000083102",
+      "relation": "subway",
+      "metadata": {
+        "time": 60,
+        "lines": [
+          "U7"
+        ]
+      }
+    },
+    {
+      "source": "900000083102",
+      "target": "900000082201",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U7"
+        ]
+      }
+    },
+    {
+      "source": "900000082201",
+      "target": "900000082202",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U7"
+        ]
+      }
+    },
+    {
+      "source": "900000082202",
+      "target": "900000080402",
+      "relation": "subway",
+      "metadata": {
+        "time": 120,
+        "lines": [
+          "U7"
+        ]
+      }
+    },
+    {
+      "source": "900000080402",
+      "target": "900000080401",
+      "relation": "subway",
+      "metadata": {
+        "time": 60,
+        "lines": [
+          "U7"
+        ]
+      }
+    },
+    {
+      "source": "900000080401",
+      "target": "900000080201",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U7"
+        ]
+      }
+    },
+    {
+      "source": "900000080201",
+      "target": "900000080202",
+      "relation": "subway",
+      "metadata": {
+        "time": 120,
+        "lines": [
+          "U7"
+        ]
+      }
+    },
+    {
+      "source": "900000080202",
+      "target": "900000078201",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U7"
+        ]
+      }
+    },
+    {
+      "source": "900000078201",
+      "target": "900000078103",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U7"
+        ]
+      }
+    },
+    {
+      "source": "900000078103",
+      "target": "900000078102",
+      "relation": "subway",
+      "metadata": {
+        "time": 60,
+        "lines": [
+          "U7"
+        ]
+      }
+    },
+    {
+      "source": "900000078102",
+      "target": "900000078101",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U7"
+        ]
+      }
+    },
+    {
+      "source": "900000078101",
+      "target": "900000016202",
+      "relation": "subway",
+      "metadata": {
+        "time": 120,
+        "lines": [
+          "U7"
+        ]
+      }
+    },
+    {
+      "source": "900000016202",
+      "target": "900000016101",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U7"
+        ]
+      }
+    },
+    {
+      "source": "900000016101",
+      "target": "900000017101",
+      "relation": "subway",
+      "metadata": {
+        "time": 120,
+        "lines": [
+          "U7"
+        ]
+      }
+    },
+    {
+      "source": "900000017101",
+      "target": "900000017104",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U7"
+        ]
+      }
+    },
+    {
+      "source": "900000017104",
+      "target": "900000057103",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U7"
+        ]
+      }
+    },
+    {
+      "source": "900000057103",
+      "target": "900000054102",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U7"
+        ]
+      }
+    },
+    {
+      "source": "900000054102",
+      "target": "900000054103",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U7"
+        ]
+      }
+    },
+    {
+      "source": "900000054103",
+      "target": "900000055102",
+      "relation": "subway",
+      "metadata": {
+        "time": 60,
+        "lines": [
+          "U7"
+        ]
+      }
+    },
+    {
+      "source": "900000055102",
+      "target": "900000044201",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U7"
+        ]
+      }
+    },
+    {
+      "source": "900000044201",
+      "target": "900000041102",
+      "relation": "subway",
+      "metadata": {
+        "time": 60,
+        "lines": [
+          "U7"
+        ]
+      }
+    },
+    {
+      "source": "900000041102",
+      "target": "900000041101",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U7"
+        ]
+      }
+    },
+    {
+      "source": "900000041101",
+      "target": "900000041201",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U7"
+        ]
+      }
+    },
+    {
+      "source": "900000041201",
+      "target": "900000023302",
+      "relation": "subway",
+      "metadata": {
+        "time": 60,
+        "lines": [
+          "U7"
+        ]
+      }
+    },
+    {
+      "source": "900000023302",
+      "target": "900000024101",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U7"
+        ]
+      }
+    },
+    {
+      "source": "900000024101",
+      "target": "900000024201",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U7"
+        ]
+      }
+    },
+    {
+      "source": "900000024201",
+      "target": "900000022202",
+      "relation": "subway",
+      "metadata": {
+        "time": 60,
+        "lines": [
+          "U7"
+        ]
+      }
+    },
+    {
+      "source": "900000022202",
+      "target": "900000019204",
+      "relation": "subway",
+      "metadata": {
+        "time": 120,
+        "lines": [
+          "U7"
+        ]
+      }
+    },
+    {
+      "source": "900000019204",
+      "target": "900000020201",
+      "relation": "subway",
+      "metadata": {
+        "time": 60,
+        "lines": [
+          "U7"
+        ]
+      }
+    },
+    {
+      "source": "900000020201",
+      "target": "900000018101",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U7"
+        ]
+      }
+    },
+    {
+      "source": "900000018101",
+      "target": "900000018102",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U7"
+        ]
+      }
+    },
+    {
+      "source": "900000018102",
+      "target": "900000035101",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U7"
+        ]
+      }
+    },
+    {
+      "source": "900000035101",
+      "target": "900000036101",
+      "relation": "subway",
+      "metadata": {
+        "time": 60,
+        "lines": [
+          "U7"
+        ]
+      }
+    },
+    {
+      "source": "900000036101",
+      "target": "900000034101",
+      "relation": "subway",
+      "metadata": {
+        "time": 120,
+        "lines": [
+          "U7"
+        ]
+      }
+    },
+    {
+      "source": "900000034101",
+      "target": "900000034102",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U7"
+        ]
+      }
+    },
+    {
+      "source": "900000034102",
+      "target": "900000033101",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U7"
+        ]
+      }
+    },
+    {
+      "source": "900000033101",
+      "target": "900000029301",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U7"
+        ]
+      }
+    },
+    {
+      "source": "900000029301",
+      "target": "900000029101",
+      "relation": "subway",
+      "metadata": {
+        "time": 60,
+        "lines": [
+          "U7"
+        ]
+      }
+    },
+    {
+      "source": "900000079221",
+      "target": "900000079201",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U8"
+        ]
+      }
+    },
+    {
+      "source": "900000079201",
+      "target": "900000079202",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U8"
+        ]
+      }
+    },
+    {
+      "source": "900000079202",
+      "target": "900000078101",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U8"
+        ]
+      }
+    },
+    {
+      "source": "900000078101",
+      "target": "900000016201",
+      "relation": "subway",
+      "metadata": {
+        "time": 120,
+        "lines": [
+          "U8"
+        ]
+      }
+    },
+    {
+      "source": "900000016201",
+      "target": "900000013102",
+      "relation": "subway",
+      "metadata": {
+        "time": 120,
+        "lines": [
+          "U8"
+        ]
+      }
+    },
+    {
+      "source": "900000013102",
+      "target": "900000013101",
+      "relation": "subway",
+      "metadata": {
+        "time": 120,
+        "lines": [
+          "U8"
+        ]
+      }
+    },
+    {
+      "source": "900000013101",
+      "target": "900000100008",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U8"
+        ]
+      }
+    },
+    {
+      "source": "900000100008",
+      "target": "900000100004",
+      "relation": "subway",
+      "metadata": {
+        "time": 60,
+        "lines": [
+          "U8"
+        ]
+      }
+    },
+    {
+      "source": "900000100003",
+      "target": "900000100051",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U8"
+        ]
+      }
+    },
+    {
+      "source": "900000100051",
+      "target": "900000100023",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U8"
+        ]
+      }
+    },
+    {
+      "source": "900000100023",
+      "target": "900000007110",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U8"
+        ]
+      }
+    },
+    {
+      "source": "900000007110",
+      "target": "900000007103",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U8"
+        ]
+      }
+    },
+    {
+      "source": "900000007103",
+      "target": "900000007102",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U8"
+        ]
+      }
+    },
+    {
+      "source": "900000007102",
+      "target": "900000009203",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U8"
+        ]
+      }
+    },
+    {
+      "source": "900000009203",
+      "target": "900000009202",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U8"
+        ]
+      }
+    },
+    {
+      "source": "900000009202",
+      "target": "900000085202",
+      "relation": "subway",
+      "metadata": {
+        "time": 120,
+        "lines": [
+          "U8"
+        ]
+      }
+    },
+    {
+      "source": "900000085202",
+      "target": "900000085203",
+      "relation": "subway",
+      "metadata": {
+        "time": 60,
+        "lines": [
+          "U8"
+        ]
+      }
+    },
+    {
+      "source": "900000085203",
+      "target": "900000085104",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U8"
+        ]
+      }
+    },
+    {
+      "source": "900000085104",
+      "target": "900000086160",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U8"
+        ]
+      }
+    },
+    {
+      "source": "900000086160",
+      "target": "900000096458",
+      "relation": "subway",
+      "metadata": {
+        "time": 60,
+        "lines": [
+          "U8"
+        ]
+      }
+    },
+    {
+      "source": "900000096458",
+      "target": "900000096410",
+      "relation": "subway",
+      "metadata": {
+        "time": 120,
+        "lines": [
+          "U8"
+        ]
+      }
+    },
+    {
+      "source": "900000096410",
+      "target": "900000096101",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U8"
+        ]
+      }
+    },
+    {
+      "source": "900000062202",
+      "target": "900000062203",
+      "relation": "subway",
+      "metadata": {
+        "time": 60,
+        "lines": [
+          "U9"
+        ]
+      }
+    },
+    {
+      "source": "900000062203",
+      "target": "900000061101",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U9"
+        ]
+      }
+    },
+    {
+      "source": "900000061101",
+      "target": "900000061102",
+      "relation": "subway",
+      "metadata": {
+        "time": 60,
+        "lines": [
+          "U9"
+        ]
+      }
+    },
+    {
+      "source": "900000061102",
+      "target": "900000044202",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U9"
+        ]
+      }
+    },
+    {
+      "source": "900000044202",
+      "target": "900000044201",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U9"
+        ]
+      }
+    },
+    {
+      "source": "900000044201",
+      "target": "900000043201",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U9"
+        ]
+      }
+    },
+    {
+      "source": "900000043201",
+      "target": "900000042101",
+      "relation": "subway",
+      "metadata": {
+        "time": 60,
+        "lines": [
+          "U9"
+        ]
+      }
+    },
+    {
+      "source": "900000042101",
+      "target": "900000023203",
+      "relation": "subway",
+      "metadata": {
+        "time": 60,
+        "lines": [
+          "U9"
+        ]
+      }
+    },
+    {
+      "source": "900000023203",
+      "target": "900000023201",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U9"
+        ]
+      }
+    },
+    {
+      "source": "900000023201",
+      "target": "900000003101",
+      "relation": "subway",
+      "metadata": {
+        "time": 120,
+        "lines": [
+          "U9"
+        ]
+      }
+    },
+    {
+      "source": "900000003101",
+      "target": "900000003104",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U9"
+        ]
+      }
+    },
+    {
+      "source": "900000003104",
+      "target": "900000002201",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U9"
+        ]
+      }
+    },
+    {
+      "source": "900000002201",
+      "target": "900000001201",
+      "relation": "subway",
+      "metadata": {
+        "time": 60,
+        "lines": [
+          "U9"
+        ]
+      }
+    },
+    {
+      "source": "900000001201",
+      "target": "900000009101",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U9"
+        ]
+      }
+    },
+    {
+      "source": "900000009101",
+      "target": "900000009102",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U9"
+        ]
+      }
+    },
+    {
+      "source": "900000009102",
+      "target": "900000009201",
+      "relation": "subway",
+      "metadata": {
+        "time": 90,
+        "lines": [
+          "U9"
+        ]
+      }
+    },
+    {
+      "source": "900000009201",
+      "target": "900000009202",
+      "relation": "subway",
+      "metadata": {
+        "time": 60,
+        "lines": [
+          "U9"
+        ]
+      }
+    }
+  ],
+  "lines": [
+    {
+      "id": "U8",
+      "color": "#0a3c85",
+      "group": {}
+    },
+    {
+      "id": "U1",
+      "color": "#55a822",
+      "group": {}
+    },
+    {
+      "id": "U3",
+      "color": "#019377",
+      "group": {}
+    },
+    {
+      "id": "U2",
+      "color": "#ff3300",
+      "group": {}
+    },
+    {
+      "id": "U4",
+      "color": "#ffd900",
+      "group": {}
+    },
+    {
+      "id": "U5",
+      "color": "#672f17",
+      "group": {}
+    },
+    {
+      "id": "U6",
+      "color": "#6f4e9c",
+      "group": {}
+    },
+    {
+      "id": "U7",
+      "color": "#3690c0",
+      "group": {}
+    },
+    {
+      "id": "U9",
+      "color": "#ff7300",
+      "group": {}
+    }
+  ]
+}

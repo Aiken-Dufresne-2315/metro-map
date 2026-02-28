@@ -1,0 +1,2887 @@
+{
+  "nodes": [
+    {
+      "id": "57592307",
+      "label": "Kaisermühlen VIC",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 628.2674262733813,
+        "y": 325.77915549598873
+      }
+    },
+    {
+      "id": "57592312",
+      "label": "Alte Donau",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 662.0308310991401,
+        "y": 292.7697721179523
+      }
+    },
+    {
+      "id": "57592315",
+      "label": "Kagran",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 695.1239946380515,
+        "y": 264.4101876675628
+      }
+    },
+    {
+      "id": "59838615",
+      "label": "Taubstummengasse",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 442.7362600535337,
+        "y": 562.7932305629957
+      }
+    },
+    {
+      "id": "60825796",
+      "label": "Keplerplatz",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 465.7758042894288,
+        "y": 649.5894772117964
+      }
+    },
+    {
+      "id": "61077005",
+      "label": "Kagraner Platz",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 736.9302949061321,
+        "y": 220.3837131367526
+      }
+    },
+    {
+      "id": "1010572279",
+      "label": "Südtiroler Platz-Hauptbahnhof",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 455.5546246648148,
+        "y": 602.8401474530826
+      }
+    },
+    {
+      "id": "1399692389",
+      "label": "Schwedenplatz",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 473.5254691688404,
+        "y": 453.2087801608488
+      }
+    },
+    {
+      "id": "1862342812",
+      "label": "Reumannplatz",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 472.9808981233054,
+        "y": 676.3153485255048
+      }
+    },
+    {
+      "id": "1993538250",
+      "label": "Stephansplatz",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 448.81032171575055,
+        "y": 474.6565013405002
+      }
+    },
+    {
+      "id": "2525543991",
+      "label": "Karlsplatz",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 437.9189008042892,
+        "y": 514.7871983913859
+      }
+    },
+    {
+      "id": "2781800961",
+      "label": "Aderklaaer Straße",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 770.6936997318909,
+        "y": 140.2060991957037
+      }
+    },
+    {
+      "id": "2781801317",
+      "label": "Rennbahnweg",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 762.6508042894168,
+        "y": 175.60321715814365
+      }
+    },
+    {
+      "id": "3725915785",
+      "label": "Praterstern",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 533.889075066919,
+        "y": 405.32841823055145
+      }
+    },
+    {
+      "id": "4140441195",
+      "label": "Leopoldau",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 772.2017426273358,
+        "y": 54.66655495979916
+      }
+    },
+    {
+      "id": "4140676594",
+      "label": "Großfeldsiedlung",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 755.5294906165675,
+        "y": 93.54054959786498
+      }
+    },
+    {
+      "id": "4169472789",
+      "label": "Donauinsel",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 608.076407506626,
+        "y": 347.77144772117515
+      }
+    },
+    {
+      "id": "4169762802",
+      "label": "Vorgartenstraße",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 566.2701072385454,
+        "y": 381.49296246649646
+      }
+    },
+    {
+      "id": "4169992592",
+      "label": "Nestroyplatz",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 503.77010723861207,
+        "y": 432.0542895442598
+      }
+    },
+    {
+      "id": "4725643935",
+      "label": "Oberlaa",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 561.5365281500235,
+        "y": 873.5757372654111
+      }
+    },
+    {
+      "id": "5016149162",
+      "label": "Neulaa",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 503.93766756020966,
+        "y": 852.6725871313708
+      }
+    },
+    {
+      "id": "5018582556",
+      "label": "Alaudagasse",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 491.0774128684911,
+        "y": 804.917895442386
+      }
+    },
+    {
+      "id": "5057951093",
+      "label": "Troststraße",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 483.0345174261694,
+        "y": 712.089477211806
+      }
+    },
+    {
+      "id": "5057951095",
+      "label": "Altes Landgut",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 495.0150804288531,
+        "y": 752.597184986629
+      }
+    },
+    {
+      "id": "60093481",
+      "label": "Volkstheater",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 390.9601206433118,
+        "y": 492.0827747989146
+      }
+    },
+    {
+      "id": "60290336",
+      "label": "Schottentor",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 412.0727211795395,
+        "y": 433.2272117962809
+      }
+    },
+    {
+      "id": "62671830",
+      "label": "Stadion",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 645.3585790883719,
+        "y": 460.665214477198
+      }
+    },
+    {
+      "id": "2006335300",
+      "label": "Rathaus",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 382.2888739945802,
+        "y": 459.53418230561437
+      }
+    },
+    {
+      "id": "2249118767",
+      "label": "Hardeggasse",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 795.2831769436682,
+        "y": 397.662533512091
+      }
+    },
+    {
+      "id": "2249118893",
+      "label": "Stadlau",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 761.8130026809717,
+        "y": 404.490616621954
+      }
+    },
+    {
+      "id": "2249118907",
+      "label": "Seestadt",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 999.9999999999238,
+        "y": 365.5747319034507
+      }
+    },
+    {
+      "id": "2249118991",
+      "label": "Donauspital",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 830.8897453082195,
+        "y": 406.54323056301007
+      }
+    },
+    {
+      "id": "2249119081",
+      "label": "Aspern Nord",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 983.788538873968,
+        "y": 315.1390750669999
+      }
+    },
+    {
+      "id": "2298795030",
+      "label": "Aspernstraße",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 864.0247989275683,
+        "y": 387.6926943699496
+      }
+    },
+    {
+      "id": "2298795031",
+      "label": "Donaustadtbrücke",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 723.9862600535384,
+        "y": 453.0831099195363
+      }
+    },
+    {
+      "id": "2298795032",
+      "label": "Krieau",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 617.6273458443924,
+        "y": 435.3217158176982
+      }
+    },
+    {
+      "id": "2437875978",
+      "label": "Hausfeldstraße",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 907.0459115280313,
+        "y": 321.88337801606417
+      }
+    },
+    {
+      "id": "2482900070",
+      "label": "Donaumarina",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 688.8823726540847,
+        "y": 485.84115281502403
+      }
+    },
+    {
+      "id": "2525338266",
+      "label": "Schottenring",
+      "metadata": {
+        "x": 449.564343163473,
+        "y": 418.69135388736754
+      }
+    },
+    {
+      "id": "2525408827",
+      "label": "Messe-Prater",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 581.8951072385287,
+        "y": 416.5549597855127
+      }
+    },
+    {
+      "id": "3378037094",
+      "label": "Taborstraße",
+      "metadata": {
+        "x": 487.85187667556636,
+        "y": 406.96213136730876
+      }
+    },
+    {
+      "id": "4123328089",
+      "label": "Museumsquartier",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 405.6216487935377,
+        "y": 508.8806970509191
+      }
+    },
+    {
+      "id": "2323609149",
+      "label": "Erdberg",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 618.7583780160522,
+        "y": 576.6588471849855
+      }
+    },
+    {
+      "id": "2440606392",
+      "label": "Ottakring",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 203.92091152801942,
+        "y": 457.7747989276208
+      }
+    },
+    {
+      "id": "2440652906",
+      "label": "Kendlerstraße",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 194.66320375331537,
+        "y": 496.8582439677979
+      }
+    },
+    {
+      "id": "2440681196",
+      "label": "Schweglerstraße",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 274.17057640736436,
+        "y": 539.7536863271007
+      }
+    },
+    {
+      "id": "2440684754",
+      "label": "Johnstraße",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 239.44369973184808,
+        "y": 539.3766756032395
+      }
+    },
+    {
+      "id": "2440715710",
+      "label": "Westbahnhof",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 311.3270777479503,
+        "y": 550.2262064343396
+      }
+    },
+    {
+      "id": "2769169147",
+      "label": "Herrengasse",
+      "metadata": {
+        "wheelchair": "limited",
+        "x": 421.162868632646,
+        "y": 468.6662198391584
+      }
+    },
+    {
+      "id": "2784233504",
+      "label": "Stubentor",
+      "metadata": {
+        "wheelchair": "limited",
+        "x": 477.8820375334249,
+        "y": 482.86695710457184
+      }
+    },
+    {
+      "id": "2962398854",
+      "label": "Hütteldorfer Straße",
+      "metadata": {
+        "wheelchair": "limited",
+        "x": 204.0046916888944,
+        "y": 526.1813002680972
+      }
+    },
+    {
+      "id": "4348361649",
+      "label": "Enkplatz",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 620.7691018765945,
+        "y": 678.2004021448108
+      }
+    },
+    {
+      "id": "4348361652",
+      "label": "Gasometer",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 632.3307640750558,
+        "y": 614.5274798927802
+      }
+    },
+    {
+      "id": "4348361818",
+      "label": "Simmering",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 644.562667560212,
+        "y": 707.8585790884576
+      }
+    },
+    {
+      "id": "4348361821",
+      "label": "Zippererstraße",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 609.0817694369732,
+        "y": 643.641085790892
+      }
+    },
+    {
+      "id": "4348401657",
+      "label": "Kardinal-Nagl-Platz",
+      "metadata": {
+        "wheelchair": "limited",
+        "x": 561.2851876675509,
+        "y": 539.5442359249132
+      }
+    },
+    {
+      "id": "4348401659",
+      "label": "Landstraße",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 503.97955764064716,
+        "y": 489.86260053618486
+      }
+    },
+    {
+      "id": "4348402507",
+      "label": "Rochusgasse",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 530.4959785522442,
+        "y": 512.1481233244336
+      }
+    },
+    {
+      "id": "4348402509",
+      "label": "Schlachthausgasse",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 588.9745308310929,
+        "y": 558.6880026809599
+      }
+    },
+    {
+      "id": "4348437214",
+      "label": "Neubaugasse",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 370.266420911459,
+        "y": 529.4068364610981
+      }
+    },
+    {
+      "id": "4348437230",
+      "label": "Zieglergasse",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 345.1323726541467,
+        "y": 542.0995308310668
+      }
+    },
+    {
+      "id": "60291628",
+      "label": "Friedensbrücke",
+      "metadata": {
+        "x": 417.225201072284,
+        "y": 356.3170241286705
+      }
+    },
+    {
+      "id": "60291638",
+      "label": "Spittelau",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 394.64644772104896,
+        "y": 312.2067694369852
+      }
+    },
+    {
+      "id": "105411815",
+      "label": "Heiligenstadt",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 424.5559651473207,
+        "y": 229.51575067022037
+      }
+    },
+    {
+      "id": "1243189782",
+      "label": "Braunschweiggasse",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 141.16957104546117,
+        "y": 588.8488605897804
+      }
+    },
+    {
+      "id": "1243189796",
+      "label": "Schönbrunn",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 235.00335120638852,
+        "y": 609.3750000000357
+      }
+    },
+    {
+      "id": "1243190081",
+      "label": "Hietzing",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 176.56668900797735,
+        "y": 599.907841823068
+      }
+    },
+    {
+      "id": "1243190167",
+      "label": "Unter St. Veit",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 103.04959785511778,
+        "y": 578.7952412868403
+      }
+    },
+    {
+      "id": "1243190224",
+      "label": "Meidling Hauptstraße",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 271.5733914208496,
+        "y": 624.2040884718591
+      }
+    },
+    {
+      "id": "1243190451",
+      "label": "Ober St. Veit",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 61.913538873884704,
+        "y": 571.7158176943523
+      }
+    },
+    {
+      "id": "1740822565",
+      "label": "Hütteldorf",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": -7.617018127348274e-11,
+        "y": 543.3562332439628
+      }
+    },
+    {
+      "id": "2214978287",
+      "label": "Margaretengürtel",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 331.8532171580532,
+        "y": 594.4202412868998
+      }
+    },
+    {
+      "id": "2241469646",
+      "label": "Längenfeldgasse",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 299.76541554948915,
+        "y": 616.035522788225
+      }
+    },
+    {
+      "id": "2241738995",
+      "label": "Kettenbrückengasse",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 392.80328418225656,
+        "y": 545.0737265415189
+      }
+    },
+    {
+      "id": "2241739000",
+      "label": "Pilgramgasse",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 377.51340482562074,
+        "y": 572.1766085790885
+      }
+    },
+    {
+      "id": "2525501991",
+      "label": "Roßauer Lände",
+      "metadata": {
+        "x": 431.09081769434994,
+        "y": 389.2845174262694
+      }
+    },
+    {
+      "id": "3966904573",
+      "label": "Stadtpark",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 480.6048927612522,
+        "y": 506.74430294906426
+      }
+    },
+    {
+      "id": "60091400",
+      "label": "Nußdorfer Straße",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 370.05697050927154,
+        "y": 334.869302949019
+      }
+    },
+    {
+      "id": "60091638",
+      "label": "Thaliastraße",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 311.7459785521728,
+        "y": 477.42124664876496
+      }
+    },
+    {
+      "id": "60091642",
+      "label": "Josefstädter Straße",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 316.4376675602573,
+        "y": 455.1776139410298
+      }
+    },
+    {
+      "id": "60091648",
+      "label": "Alser Straße",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 327.1196380696836,
+        "y": 423.0898123324657
+      }
+    },
+    {
+      "id": "60091653",
+      "label": "Michelbeuern-AKH",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 336.7124664878876,
+        "y": 396.53150134050736
+      }
+    },
+    {
+      "id": "60091661",
+      "label": "Währinger Straße-Volksoper",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 358.2020777479003,
+        "y": 369.3867292225003
+      }
+    },
+    {
+      "id": "60091791",
+      "label": "Burggasse-Stadthalle",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 308.6461126004082,
+        "y": 506.61863270775183
+      }
+    },
+    {
+      "id": "60092321",
+      "label": "Gumpendorfer Straße",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 309.86092493294296,
+        "y": 580.7640750670213
+      }
+    },
+    {
+      "id": "61688590",
+      "label": "Alterlaa",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 226.457774798817,
+        "y": 824.3130026809813
+      }
+    },
+    {
+      "id": "61688597",
+      "label": "Erlaaer Straße",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 224.99162198380964,
+        "y": 875.8378016085783
+      }
+    },
+    {
+      "id": "61688600",
+      "label": "Perfektastraße",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 211.75435656830604,
+        "y": 908.3863941018785
+      }
+    },
+    {
+      "id": "61688602",
+      "label": "Siebenhirten",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 197.9725201071151,
+        "y": 945.3334450402008
+      }
+    },
+    {
+      "id": "1378094193",
+      "label": "Am Schöpfwerk",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 255.99028150130377,
+        "y": 762.7764745308054
+      }
+    },
+    {
+      "id": "1378094234",
+      "label": "Tscherttegasse",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 270.4842493296273,
+        "y": 736.7208445040208
+      }
+    },
+    {
+      "id": "2211799727",
+      "label": "Dresdner Straße",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 482.364276139322,
+        "y": 298.8019436997316
+      }
+    },
+    {
+      "id": "2211799763",
+      "label": "Jägerstraße",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 435.405495978497,
+        "y": 311.62030831101276
+      }
+    },
+    {
+      "id": "2211799784",
+      "label": "Floridsdorf",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 564.2174932975656,
+        "y": 184.23257372651398
+      }
+    },
+    {
+      "id": "2211815196",
+      "label": "Handelskai",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 503.0579758711748,
+        "y": 271.90851206434957
+      }
+    },
+    {
+      "id": "2211815211",
+      "label": "Neue Donau",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 540.6752680964207,
+        "y": 244.09349865949505
+      }
+    },
+    {
+      "id": "2211901245",
+      "label": "Niederhofstraße",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 284.30797587125574,
+        "y": 641.1695710456136
+      }
+    },
+    {
+      "id": "2211901255",
+      "label": "Bahnhof Meidling",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 285.43900804276313,
+        "y": 684.9447050938751
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "4725643935",
+      "target": "5016149162",
+      "metadata": {
+        "lines": [
+          "U1"
+        ]
+      },
+      "sourceDirections": [
+        0,
+        1,
+        7
+      ],
+      "targetDirections": [
+        4,
+        5,
+        3
+      ]
+    },
+    {
+      "source": "5016149162",
+      "target": "5018582556",
+      "metadata": {
+        "lines": [
+          "U1"
+        ]
+      },
+      "sourceDirections": [
+        2,
+        1,
+        3
+      ],
+      "targetDirections": [
+        6,
+        5,
+        7
+      ]
+    },
+    {
+      "source": "5018582556",
+      "target": "5057951095",
+      "metadata": {
+        "lines": [
+          "U1"
+        ]
+      },
+      "sourceDirections": [
+        2,
+        3,
+        1
+      ],
+      "targetDirections": [
+        6,
+        7,
+        5
+      ]
+    },
+    {
+      "source": "5057951095",
+      "target": "5057951093",
+      "metadata": {
+        "lines": [
+          "U1"
+        ]
+      },
+      "sourceDirections": [
+        2,
+        1,
+        3
+      ],
+      "targetDirections": [
+        6,
+        5,
+        7
+      ]
+    },
+    {
+      "source": "5057951093",
+      "target": "1862342812",
+      "metadata": {
+        "lines": [
+          "U1"
+        ]
+      },
+      "sourceDirections": [
+        2,
+        1,
+        3
+      ],
+      "targetDirections": [
+        6,
+        5,
+        7
+      ]
+    },
+    {
+      "source": "1862342812",
+      "target": "60825796",
+      "metadata": {
+        "lines": [
+          "U1"
+        ]
+      },
+      "sourceDirections": [
+        2,
+        1,
+        3
+      ],
+      "targetDirections": [
+        6,
+        5,
+        7
+      ]
+    },
+    {
+      "source": "60825796",
+      "target": "1010572279",
+      "metadata": {
+        "lines": [
+          "U1"
+        ]
+      },
+      "sourceDirections": [
+        2,
+        1,
+        3
+      ],
+      "targetDirections": [
+        6,
+        5,
+        7
+      ]
+    },
+    {
+      "source": "1010572279",
+      "target": "59838615",
+      "metadata": {
+        "lines": [
+          "U1"
+        ]
+      },
+      "sourceDirections": [
+        2,
+        1,
+        3
+      ],
+      "targetDirections": [
+        6,
+        5,
+        7
+      ]
+    },
+    {
+      "source": "59838615",
+      "target": "2525543991",
+      "metadata": {
+        "lines": [
+          "U1"
+        ]
+      },
+      "sourceDirections": [
+        2,
+        1,
+        3
+      ],
+      "targetDirections": [
+        6,
+        5,
+        7
+      ]
+    },
+    {
+      "source": "2525543991",
+      "target": "1993538250",
+      "metadata": {
+        "lines": [
+          "U1"
+        ]
+      },
+      "sourceDirections": [
+        2,
+        3,
+        1
+      ],
+      "targetDirections": [
+        6,
+        7,
+        5
+      ]
+    },
+    {
+      "source": "1993538250",
+      "target": "1399692389",
+      "metadata": {
+        "lines": [
+          "U1"
+        ]
+      },
+      "sourceDirections": [
+        3,
+        4,
+        2
+      ],
+      "targetDirections": [
+        7,
+        0,
+        6
+      ]
+    },
+    {
+      "source": "1399692389",
+      "target": "4169992592",
+      "metadata": {
+        "lines": [
+          "U1"
+        ]
+      },
+      "sourceDirections": [
+        3,
+        4,
+        2
+      ],
+      "targetDirections": [
+        7,
+        0,
+        6
+      ]
+    },
+    {
+      "source": "4169992592",
+      "target": "3725915785",
+      "metadata": {
+        "lines": [
+          "U1"
+        ]
+      },
+      "sourceDirections": [
+        3,
+        4,
+        2
+      ],
+      "targetDirections": [
+        7,
+        0,
+        6
+      ]
+    },
+    {
+      "source": "3725915785",
+      "target": "4169762802",
+      "metadata": {
+        "lines": [
+          "U1"
+        ]
+      },
+      "sourceDirections": [
+        3,
+        4,
+        2
+      ],
+      "targetDirections": [
+        7,
+        0,
+        6
+      ]
+    },
+    {
+      "source": "4169762802",
+      "target": "4169472789",
+      "metadata": {
+        "lines": [
+          "U1"
+        ]
+      },
+      "sourceDirections": [
+        3,
+        4,
+        2
+      ],
+      "targetDirections": [
+        7,
+        0,
+        6
+      ]
+    },
+    {
+      "source": "4169472789",
+      "target": "57592307",
+      "metadata": {
+        "lines": [
+          "U1"
+        ]
+      },
+      "sourceDirections": [
+        3,
+        2,
+        4
+      ],
+      "targetDirections": [
+        7,
+        6,
+        0
+      ]
+    },
+    {
+      "source": "57592307",
+      "target": "57592312",
+      "metadata": {
+        "lines": [
+          "U1"
+        ]
+      },
+      "sourceDirections": [
+        3,
+        4,
+        2
+      ],
+      "targetDirections": [
+        7,
+        0,
+        6
+      ]
+    },
+    {
+      "source": "57592312",
+      "target": "57592315",
+      "metadata": {
+        "lines": [
+          "U1"
+        ]
+      },
+      "sourceDirections": [
+        3,
+        4,
+        2
+      ],
+      "targetDirections": [
+        7,
+        0,
+        6
+      ]
+    },
+    {
+      "source": "57592315",
+      "target": "61077005",
+      "metadata": {
+        "lines": [
+          "U1"
+        ]
+      },
+      "sourceDirections": [
+        3,
+        2,
+        4
+      ],
+      "targetDirections": [
+        7,
+        6,
+        0
+      ]
+    },
+    {
+      "source": "61077005",
+      "target": "2781801317",
+      "metadata": {
+        "lines": [
+          "U1"
+        ]
+      },
+      "sourceDirections": [
+        3,
+        2,
+        4
+      ],
+      "targetDirections": [
+        7,
+        6,
+        0
+      ]
+    },
+    {
+      "source": "2781801317",
+      "target": "2781800961",
+      "metadata": {
+        "lines": [
+          "U1"
+        ]
+      },
+      "sourceDirections": [
+        2,
+        3,
+        1
+      ],
+      "targetDirections": [
+        6,
+        7,
+        5
+      ]
+    },
+    {
+      "source": "2781800961",
+      "target": "4140676594",
+      "metadata": {
+        "lines": [
+          "U1"
+        ]
+      },
+      "sourceDirections": [
+        2,
+        1,
+        3
+      ],
+      "targetDirections": [
+        6,
+        5,
+        7
+      ]
+    },
+    {
+      "source": "4140676594",
+      "target": "4140441195",
+      "metadata": {
+        "lines": [
+          "U1"
+        ]
+      },
+      "sourceDirections": [
+        3,
+        2,
+        4
+      ],
+      "targetDirections": [
+        7,
+        6,
+        0
+      ]
+    },
+    {
+      "source": "2249118907",
+      "target": "2249119081",
+      "metadata": {
+        "lines": [
+          "U2"
+        ]
+      },
+      "sourceDirections": [
+        2,
+        1,
+        3
+      ],
+      "targetDirections": [
+        6,
+        5,
+        7
+      ]
+    },
+    {
+      "source": "2249119081",
+      "target": "2437875978",
+      "metadata": {
+        "lines": [
+          "U2"
+        ]
+      },
+      "sourceDirections": [
+        0,
+        7,
+        1
+      ],
+      "targetDirections": [
+        4,
+        3,
+        5
+      ]
+    },
+    {
+      "source": "2437875978",
+      "target": "2298795030",
+      "metadata": {
+        "lines": [
+          "U2"
+        ]
+      },
+      "sourceDirections": [
+        7,
+        6,
+        0
+      ],
+      "targetDirections": [
+        3,
+        2,
+        4
+      ]
+    },
+    {
+      "source": "2298795030",
+      "target": "2249118991",
+      "metadata": {
+        "lines": [
+          "U2"
+        ]
+      },
+      "sourceDirections": [
+        7,
+        0,
+        6
+      ],
+      "targetDirections": [
+        3,
+        4,
+        2
+      ]
+    },
+    {
+      "source": "2249118991",
+      "target": "2249118767",
+      "metadata": {
+        "lines": [
+          "U2"
+        ]
+      },
+      "sourceDirections": [
+        0,
+        1,
+        7
+      ],
+      "targetDirections": [
+        4,
+        5,
+        3
+      ]
+    },
+    {
+      "source": "2249118767",
+      "target": "2249118893",
+      "metadata": {
+        "lines": [
+          "U2"
+        ]
+      },
+      "sourceDirections": [
+        0,
+        7,
+        1
+      ],
+      "targetDirections": [
+        4,
+        3,
+        5
+      ]
+    },
+    {
+      "source": "2249118893",
+      "target": "2298795031",
+      "metadata": {
+        "lines": [
+          "U2"
+        ]
+      },
+      "sourceDirections": [
+        7,
+        6,
+        0
+      ],
+      "targetDirections": [
+        3,
+        2,
+        4
+      ]
+    },
+    {
+      "source": "2298795031",
+      "target": "2482900070",
+      "metadata": {
+        "lines": [
+          "U2"
+        ]
+      },
+      "sourceDirections": [
+        7,
+        0,
+        6
+      ],
+      "targetDirections": [
+        3,
+        4,
+        2
+      ]
+    },
+    {
+      "source": "2482900070",
+      "target": "62671830",
+      "metadata": {
+        "lines": [
+          "U2"
+        ]
+      },
+      "sourceDirections": [
+        1,
+        0,
+        2
+      ],
+      "targetDirections": [
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "source": "62671830",
+      "target": "2298795032",
+      "metadata": {
+        "lines": [
+          "U2"
+        ]
+      },
+      "sourceDirections": [
+        1,
+        0,
+        2
+      ],
+      "targetDirections": [
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "source": "2298795032",
+      "target": "2525408827",
+      "metadata": {
+        "lines": [
+          "U2"
+        ]
+      },
+      "sourceDirections": [
+        1,
+        0,
+        2
+      ],
+      "targetDirections": [
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "source": "2525408827",
+      "target": "3725915785",
+      "metadata": {
+        "lines": [
+          "U2"
+        ]
+      },
+      "sourceDirections": [
+        0,
+        1,
+        7
+      ],
+      "targetDirections": [
+        4,
+        5,
+        3
+      ]
+    },
+    {
+      "source": "3725915785",
+      "target": "3378037094",
+      "metadata": {
+        "lines": [
+          "U2"
+        ]
+      },
+      "sourceDirections": [
+        0,
+        7,
+        1
+      ],
+      "targetDirections": [
+        4,
+        3,
+        5
+      ]
+    },
+    {
+      "source": "3378037094",
+      "target": "2525338266",
+      "metadata": {
+        "lines": [
+          "U2"
+        ]
+      },
+      "sourceDirections": [
+        0,
+        7,
+        1
+      ],
+      "targetDirections": [
+        4,
+        3,
+        5
+      ]
+    },
+    {
+      "source": "2525338266",
+      "target": "60290336",
+      "metadata": {
+        "lines": [
+          "U2"
+        ]
+      },
+      "sourceDirections": [
+        0,
+        7,
+        1
+      ],
+      "targetDirections": [
+        4,
+        3,
+        5
+      ]
+    },
+    {
+      "source": "60290336",
+      "target": "2006335300",
+      "metadata": {
+        "lines": [
+          "U2"
+        ]
+      },
+      "sourceDirections": [
+        7,
+        0,
+        6
+      ],
+      "targetDirections": [
+        3,
+        4,
+        2
+      ]
+    },
+    {
+      "source": "2006335300",
+      "target": "60093481",
+      "metadata": {
+        "lines": [
+          "U2"
+        ]
+      },
+      "sourceDirections": [
+        6,
+        5,
+        7
+      ],
+      "targetDirections": [
+        2,
+        1,
+        3
+      ]
+    },
+    {
+      "source": "60093481",
+      "target": "4123328089",
+      "metadata": {
+        "lines": [
+          "U2"
+        ]
+      },
+      "sourceDirections": [
+        5,
+        6,
+        4
+      ],
+      "targetDirections": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "source": "4123328089",
+      "target": "2525543991",
+      "metadata": {
+        "lines": [
+          "U2"
+        ]
+      },
+      "sourceDirections": [
+        4,
+        5,
+        3
+      ],
+      "targetDirections": [
+        0,
+        1,
+        7
+      ]
+    },
+    {
+      "source": "2440606392",
+      "target": "2440652906",
+      "metadata": {
+        "lines": [
+          "U3"
+        ]
+      },
+      "sourceDirections": [
+        6,
+        7,
+        5
+      ],
+      "targetDirections": [
+        2,
+        3,
+        1
+      ]
+    },
+    {
+      "source": "2440652906",
+      "target": "2962398854",
+      "metadata": {
+        "lines": [
+          "U3"
+        ]
+      },
+      "sourceDirections": [
+        6,
+        5,
+        7
+      ],
+      "targetDirections": [
+        2,
+        1,
+        3
+      ]
+    },
+    {
+      "source": "2962398854",
+      "target": "2440684754",
+      "metadata": {
+        "lines": [
+          "U3"
+        ]
+      },
+      "sourceDirections": [
+        4,
+        5,
+        3
+      ],
+      "targetDirections": [
+        0,
+        1,
+        7
+      ]
+    },
+    {
+      "source": "2440684754",
+      "target": "2440681196",
+      "metadata": {
+        "lines": [
+          "U3"
+        ]
+      },
+      "sourceDirections": [
+        4,
+        5,
+        3
+      ],
+      "targetDirections": [
+        0,
+        1,
+        7
+      ]
+    },
+    {
+      "source": "2440681196",
+      "target": "2440715710",
+      "metadata": {
+        "lines": [
+          "U3"
+        ]
+      },
+      "sourceDirections": [
+        4,
+        5,
+        3
+      ],
+      "targetDirections": [
+        0,
+        1,
+        7
+      ]
+    },
+    {
+      "source": "2440715710",
+      "target": "4348437230",
+      "metadata": {
+        "lines": [
+          "U3"
+        ]
+      },
+      "sourceDirections": [
+        4,
+        3,
+        5
+      ],
+      "targetDirections": [
+        0,
+        7,
+        1
+      ]
+    },
+    {
+      "source": "4348437230",
+      "target": "4348437214",
+      "metadata": {
+        "lines": [
+          "U3"
+        ]
+      },
+      "sourceDirections": [
+        3,
+        4,
+        2
+      ],
+      "targetDirections": [
+        7,
+        0,
+        6
+      ]
+    },
+    {
+      "source": "4348437214",
+      "target": "60093481",
+      "metadata": {
+        "lines": [
+          "U3"
+        ]
+      },
+      "sourceDirections": [
+        3,
+        2,
+        4
+      ],
+      "targetDirections": [
+        7,
+        6,
+        0
+      ]
+    },
+    {
+      "source": "60093481",
+      "target": "2769169147",
+      "metadata": {
+        "lines": [
+          "U3"
+        ]
+      },
+      "sourceDirections": [
+        3,
+        4,
+        2
+      ],
+      "targetDirections": [
+        7,
+        0,
+        6
+      ]
+    },
+    {
+      "source": "2769169147",
+      "target": "1993538250",
+      "metadata": {
+        "lines": [
+          "U3"
+        ]
+      },
+      "sourceDirections": [
+        4,
+        5,
+        3
+      ],
+      "targetDirections": [
+        0,
+        1,
+        7
+      ]
+    },
+    {
+      "source": "1993538250",
+      "target": "2784233504",
+      "metadata": {
+        "lines": [
+          "U3"
+        ]
+      },
+      "sourceDirections": [
+        4,
+        5,
+        3
+      ],
+      "targetDirections": [
+        0,
+        1,
+        7
+      ]
+    },
+    {
+      "source": "2784233504",
+      "target": "4348401659",
+      "metadata": {
+        "lines": [
+          "U3"
+        ]
+      },
+      "sourceDirections": [
+        4,
+        5,
+        3
+      ],
+      "targetDirections": [
+        0,
+        1,
+        7
+      ]
+    },
+    {
+      "source": "4348401659",
+      "target": "4348402507",
+      "metadata": {
+        "lines": [
+          "U3"
+        ]
+      },
+      "sourceDirections": [
+        5,
+        4,
+        6
+      ],
+      "targetDirections": [
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "source": "4348402507",
+      "target": "4348401657",
+      "metadata": {
+        "lines": [
+          "U3"
+        ]
+      },
+      "sourceDirections": [
+        5,
+        4,
+        6
+      ],
+      "targetDirections": [
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "source": "4348401657",
+      "target": "4348402509",
+      "metadata": {
+        "lines": [
+          "U3"
+        ]
+      },
+      "sourceDirections": [
+        5,
+        4,
+        6
+      ],
+      "targetDirections": [
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "source": "4348402509",
+      "target": "2323609149",
+      "metadata": {
+        "lines": [
+          "U3"
+        ]
+      },
+      "sourceDirections": [
+        5,
+        4,
+        6
+      ],
+      "targetDirections": [
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "source": "2323609149",
+      "target": "4348361652",
+      "metadata": {
+        "lines": [
+          "U3"
+        ]
+      },
+      "sourceDirections": [
+        6,
+        5,
+        7
+      ],
+      "targetDirections": [
+        2,
+        1,
+        3
+      ]
+    },
+    {
+      "source": "4348361652",
+      "target": "4348361821",
+      "metadata": {
+        "lines": [
+          "U3"
+        ]
+      },
+      "sourceDirections": [
+        7,
+        6,
+        0
+      ],
+      "targetDirections": [
+        3,
+        2,
+        4
+      ]
+    },
+    {
+      "source": "4348361821",
+      "target": "4348361649",
+      "metadata": {
+        "lines": [
+          "U3"
+        ]
+      },
+      "sourceDirections": [
+        6,
+        5,
+        7
+      ],
+      "targetDirections": [
+        2,
+        1,
+        3
+      ]
+    },
+    {
+      "source": "4348361649",
+      "target": "4348361818",
+      "metadata": {
+        "lines": [
+          "U3"
+        ]
+      },
+      "sourceDirections": [
+        5,
+        6,
+        4
+      ],
+      "targetDirections": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "source": "1740822565",
+      "target": "1243190451",
+      "metadata": {
+        "lines": [
+          "U4"
+        ]
+      },
+      "sourceDirections": [
+        5,
+        4,
+        6
+      ],
+      "targetDirections": [
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "source": "1243190451",
+      "target": "1243190167",
+      "metadata": {
+        "lines": [
+          "U4"
+        ]
+      },
+      "sourceDirections": [
+        4,
+        5,
+        3
+      ],
+      "targetDirections": [
+        0,
+        1,
+        7
+      ]
+    },
+    {
+      "source": "1243190167",
+      "target": "1243189782",
+      "metadata": {
+        "lines": [
+          "U4"
+        ]
+      },
+      "sourceDirections": [
+        4,
+        5,
+        3
+      ],
+      "targetDirections": [
+        0,
+        1,
+        7
+      ]
+    },
+    {
+      "source": "1243189782",
+      "target": "1243190081",
+      "metadata": {
+        "lines": [
+          "U4"
+        ]
+      },
+      "sourceDirections": [
+        4,
+        5,
+        3
+      ],
+      "targetDirections": [
+        0,
+        1,
+        7
+      ]
+    },
+    {
+      "source": "1243190081",
+      "target": "1243189796",
+      "metadata": {
+        "lines": [
+          "U4"
+        ]
+      },
+      "sourceDirections": [
+        4,
+        5,
+        3
+      ],
+      "targetDirections": [
+        0,
+        1,
+        7
+      ]
+    },
+    {
+      "source": "1243189796",
+      "target": "1243190224",
+      "metadata": {
+        "lines": [
+          "U4"
+        ]
+      },
+      "sourceDirections": [
+        4,
+        5,
+        3
+      ],
+      "targetDirections": [
+        0,
+        1,
+        7
+      ]
+    },
+    {
+      "source": "1243190224",
+      "target": "2241469646",
+      "metadata": {
+        "lines": [
+          "U4"
+        ]
+      },
+      "sourceDirections": [
+        4,
+        3,
+        5
+      ],
+      "targetDirections": [
+        0,
+        7,
+        1
+      ]
+    },
+    {
+      "source": "2241469646",
+      "target": "2214978287",
+      "metadata": {
+        "lines": [
+          "U4"
+        ]
+      },
+      "sourceDirections": [
+        3,
+        4,
+        2
+      ],
+      "targetDirections": [
+        7,
+        0,
+        6
+      ]
+    },
+    {
+      "source": "2214978287",
+      "target": "2241739000",
+      "metadata": {
+        "lines": [
+          "U4"
+        ]
+      },
+      "sourceDirections": [
+        3,
+        4,
+        2
+      ],
+      "targetDirections": [
+        7,
+        0,
+        6
+      ]
+    },
+    {
+      "source": "2241739000",
+      "target": "2241738995",
+      "metadata": {
+        "lines": [
+          "U4"
+        ]
+      },
+      "sourceDirections": [
+        3,
+        2,
+        4
+      ],
+      "targetDirections": [
+        7,
+        6,
+        0
+      ]
+    },
+    {
+      "source": "2241738995",
+      "target": "2525543991",
+      "metadata": {
+        "lines": [
+          "U4"
+        ]
+      },
+      "sourceDirections": [
+        3,
+        4,
+        2
+      ],
+      "targetDirections": [
+        7,
+        0,
+        6
+      ]
+    },
+    {
+      "source": "2525543991",
+      "target": "3966904573",
+      "metadata": {
+        "lines": [
+          "U4"
+        ]
+      },
+      "sourceDirections": [
+        4,
+        3,
+        5
+      ],
+      "targetDirections": [
+        0,
+        7,
+        1
+      ]
+    },
+    {
+      "source": "3966904573",
+      "target": "4348401659",
+      "metadata": {
+        "lines": [
+          "U4"
+        ]
+      },
+      "sourceDirections": [
+        3,
+        4,
+        2
+      ],
+      "targetDirections": [
+        7,
+        0,
+        6
+      ]
+    },
+    {
+      "source": "4348401659",
+      "target": "1399692389",
+      "metadata": {
+        "lines": [
+          "U4"
+        ]
+      },
+      "sourceDirections": [
+        1,
+        2,
+        0
+      ],
+      "targetDirections": [
+        5,
+        6,
+        4
+      ]
+    },
+    {
+      "source": "1399692389",
+      "target": "2525338266",
+      "metadata": {
+        "lines": [
+          "U4"
+        ]
+      },
+      "sourceDirections": [
+        1,
+        2,
+        0
+      ],
+      "targetDirections": [
+        5,
+        6,
+        4
+      ]
+    },
+    {
+      "source": "2525338266",
+      "target": "2525501991",
+      "metadata": {
+        "lines": [
+          "U4"
+        ]
+      },
+      "sourceDirections": [
+        1,
+        2,
+        0
+      ],
+      "targetDirections": [
+        5,
+        6,
+        4
+      ]
+    },
+    {
+      "source": "2525501991",
+      "target": "60291628",
+      "metadata": {
+        "lines": [
+          "U4"
+        ]
+      },
+      "sourceDirections": [
+        1,
+        2,
+        0
+      ],
+      "targetDirections": [
+        5,
+        6,
+        4
+      ]
+    },
+    {
+      "source": "60291628",
+      "target": "60291638",
+      "metadata": {
+        "lines": [
+          "U4"
+        ]
+      },
+      "sourceDirections": [
+        1,
+        2,
+        0
+      ],
+      "targetDirections": [
+        5,
+        6,
+        4
+      ]
+    },
+    {
+      "source": "60291638",
+      "target": "105411815",
+      "metadata": {
+        "lines": [
+          "U4"
+        ]
+      },
+      "sourceDirections": [
+        2,
+        3,
+        1
+      ],
+      "targetDirections": [
+        6,
+        7,
+        5
+      ]
+    },
+    {
+      "source": "61688602",
+      "target": "61688600",
+      "metadata": {
+        "lines": [
+          "U6"
+        ]
+      },
+      "sourceDirections": [
+        2,
+        3,
+        1
+      ],
+      "targetDirections": [
+        6,
+        7,
+        5
+      ]
+    },
+    {
+      "source": "61688600",
+      "target": "61688597",
+      "metadata": {
+        "lines": [
+          "U6"
+        ]
+      },
+      "sourceDirections": [
+        2,
+        3,
+        1
+      ],
+      "targetDirections": [
+        6,
+        7,
+        5
+      ]
+    },
+    {
+      "source": "61688597",
+      "target": "61688590",
+      "metadata": {
+        "lines": [
+          "U6"
+        ]
+      },
+      "sourceDirections": [
+        2,
+        3,
+        1
+      ],
+      "targetDirections": [
+        6,
+        7,
+        5
+      ]
+    },
+    {
+      "source": "61688590",
+      "target": "1378094193",
+      "metadata": {
+        "lines": [
+          "U6"
+        ]
+      },
+      "sourceDirections": [
+        3,
+        2,
+        4
+      ],
+      "targetDirections": [
+        7,
+        6,
+        0
+      ]
+    },
+    {
+      "source": "1378094193",
+      "target": "1378094234",
+      "metadata": {
+        "lines": [
+          "U6"
+        ]
+      },
+      "sourceDirections": [
+        3,
+        2,
+        4
+      ],
+      "targetDirections": [
+        7,
+        6,
+        0
+      ]
+    },
+    {
+      "source": "1378094234",
+      "target": "2211901255",
+      "metadata": {
+        "lines": [
+          "U6"
+        ]
+      },
+      "sourceDirections": [
+        2,
+        3,
+        1
+      ],
+      "targetDirections": [
+        6,
+        7,
+        5
+      ]
+    },
+    {
+      "source": "2211901255",
+      "target": "2211901245",
+      "metadata": {
+        "lines": [
+          "U6"
+        ]
+      },
+      "sourceDirections": [
+        2,
+        1,
+        3
+      ],
+      "targetDirections": [
+        6,
+        5,
+        7
+      ]
+    },
+    {
+      "source": "2211901245",
+      "target": "2241469646",
+      "metadata": {
+        "lines": [
+          "U6"
+        ]
+      },
+      "sourceDirections": [
+        3,
+        2,
+        4
+      ],
+      "targetDirections": [
+        7,
+        6,
+        0
+      ]
+    },
+    {
+      "source": "2241469646",
+      "target": "60092321",
+      "metadata": {
+        "lines": [
+          "U6"
+        ]
+      },
+      "sourceDirections": [
+        2,
+        3,
+        1
+      ],
+      "targetDirections": [
+        6,
+        7,
+        5
+      ]
+    },
+    {
+      "source": "60092321",
+      "target": "2440715710",
+      "metadata": {
+        "lines": [
+          "U6"
+        ]
+      },
+      "sourceDirections": [
+        2,
+        3,
+        1
+      ],
+      "targetDirections": [
+        6,
+        7,
+        5
+      ]
+    },
+    {
+      "source": "2440715710",
+      "target": "60091791",
+      "metadata": {
+        "lines": [
+          "U6"
+        ]
+      },
+      "sourceDirections": [
+        2,
+        1,
+        3
+      ],
+      "targetDirections": [
+        6,
+        5,
+        7
+      ]
+    },
+    {
+      "source": "60091791",
+      "target": "60091638",
+      "metadata": {
+        "lines": [
+          "U6"
+        ]
+      },
+      "sourceDirections": [
+        2,
+        3,
+        1
+      ],
+      "targetDirections": [
+        6,
+        7,
+        5
+      ]
+    },
+    {
+      "source": "60091638",
+      "target": "60091642",
+      "metadata": {
+        "lines": [
+          "U6"
+        ]
+      },
+      "sourceDirections": [
+        2,
+        3,
+        1
+      ],
+      "targetDirections": [
+        6,
+        7,
+        5
+      ]
+    },
+    {
+      "source": "60091642",
+      "target": "60091648",
+      "metadata": {
+        "lines": [
+          "U6"
+        ]
+      },
+      "sourceDirections": [
+        2,
+        3,
+        1
+      ],
+      "targetDirections": [
+        6,
+        7,
+        5
+      ]
+    },
+    {
+      "source": "60091648",
+      "target": "60091653",
+      "metadata": {
+        "lines": [
+          "U6"
+        ]
+      },
+      "sourceDirections": [
+        2,
+        3,
+        1
+      ],
+      "targetDirections": [
+        6,
+        7,
+        5
+      ]
+    },
+    {
+      "source": "60091653",
+      "target": "60091661",
+      "metadata": {
+        "lines": [
+          "U6"
+        ]
+      },
+      "sourceDirections": [
+        3,
+        2,
+        4
+      ],
+      "targetDirections": [
+        7,
+        6,
+        0
+      ]
+    },
+    {
+      "source": "60091661",
+      "target": "60091400",
+      "metadata": {
+        "lines": [
+          "U6"
+        ]
+      },
+      "sourceDirections": [
+        2,
+        3,
+        1
+      ],
+      "targetDirections": [
+        6,
+        7,
+        5
+      ]
+    },
+    {
+      "source": "60091400",
+      "target": "60291638",
+      "metadata": {
+        "lines": [
+          "U6"
+        ]
+      },
+      "sourceDirections": [
+        3,
+        4,
+        2
+      ],
+      "targetDirections": [
+        7,
+        0,
+        6
+      ]
+    },
+    {
+      "source": "60291638",
+      "target": "2211799763",
+      "metadata": {
+        "lines": [
+          "U6"
+        ]
+      },
+      "sourceDirections": [
+        4,
+        3,
+        5
+      ],
+      "targetDirections": [
+        0,
+        7,
+        1
+      ]
+    },
+    {
+      "source": "2211799763",
+      "target": "2211799727",
+      "metadata": {
+        "lines": [
+          "U6"
+        ]
+      },
+      "sourceDirections": [
+        4,
+        3,
+        5
+      ],
+      "targetDirections": [
+        0,
+        7,
+        1
+      ]
+    },
+    {
+      "source": "2211799727",
+      "target": "2211815196",
+      "metadata": {
+        "lines": [
+          "U6"
+        ]
+      },
+      "sourceDirections": [
+        3,
+        2,
+        4
+      ],
+      "targetDirections": [
+        7,
+        6,
+        0
+      ]
+    },
+    {
+      "source": "2211815196",
+      "target": "2211815211",
+      "metadata": {
+        "lines": [
+          "U6"
+        ]
+      },
+      "sourceDirections": [
+        3,
+        4,
+        2
+      ],
+      "targetDirections": [
+        7,
+        0,
+        6
+      ]
+    },
+    {
+      "source": "2211815211",
+      "target": "2211799784",
+      "metadata": {
+        "lines": [
+          "U6"
+        ]
+      },
+      "sourceDirections": [
+        2,
+        3,
+        1
+      ],
+      "targetDirections": [
+        6,
+        7,
+        5
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": "U1",
+      "color": "#E20613",
+      "group": "U1"
+    },
+    {
+      "id": "U2",
+      "color": "#A762A4",
+      "group": "U2"
+    },
+    {
+      "id": "U3",
+      "color": "#EF7C00",
+      "group": "U3"
+    },
+    {
+      "id": "U4",
+      "color": "#029540",
+      "group": "U4"
+    },
+    {
+      "id": "U6",
+      "color": "#9C6830",
+      "group": "U6"
+    }
+  ]
+}

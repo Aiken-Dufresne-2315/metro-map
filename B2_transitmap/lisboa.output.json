@@ -1,0 +1,907 @@
+{
+  "nodes": [
+    {
+      "id": "256972634",
+      "label": "Olaias",
+      "metadata": {
+        "x": 764.714125560538,
+        "y": 470.6067825112107
+      }
+    },
+    {
+      "id": "256975148",
+      "label": "Bela Vista",
+      "metadata": {
+        "x": 823.5706278026905,
+        "y": 411.7502802690583
+      }
+    },
+    {
+      "id": "256975157",
+      "label": "Chelas",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 882.357062780269,
+        "y": 352.9638452914798
+      }
+    },
+    {
+      "id": "256975161",
+      "label": "Olivais",
+      "metadata": {
+        "x": 941.2135650224214,
+        "y": 294.10734304932737
+      }
+    },
+    {
+      "id": "256975169",
+      "label": "Cabo Ruivo",
+      "metadata": {
+        "x": 999.9999999999999,
+        "y": 235.32090807174887
+      }
+    },
+    {
+      "id": "256975177",
+      "label": "Oriente",
+      "metadata": {
+        "x": 999.9999999999999,
+        "y": 176.4644058295964
+      }
+    },
+    {
+      "id": "1110776435",
+      "label": "São Sebastião",
+      "metadata": {
+        "x": 588.2146860986546,
+        "y": 588.2497197309417
+      }
+    },
+    {
+      "id": "1829104217",
+      "label": "Aeroporto",
+      "metadata": {
+        "x": 882.357062780269,
+        "y": 117.67797085201795
+      }
+    },
+    {
+      "id": "1831350950",
+      "label": "Encarnação",
+      "metadata": {
+        "x": 941.2135650224214,
+        "y": 117.67797085201795
+      }
+    },
+    {
+      "id": "1831350952",
+      "label": "Moscavide",
+      "metadata": {
+        "x": 999.9999999999999,
+        "y": 117.67797085201795
+      }
+    },
+    {
+      "id": "5190744730",
+      "label": "Saldanha",
+      "metadata": {
+        "x": 647.0711883408071,
+        "y": 588.2497197309417
+      }
+    },
+    {
+      "id": "5190744732",
+      "label": "Alameda",
+      "metadata": {
+        "x": 705.8576233183855,
+        "y": 529.4632847533632
+      }
+    },
+    {
+      "id": "245938001",
+      "label": "Telheiras",
+      "metadata": {
+        "x": 470.5717488789237,
+        "y": 352.9638452914798
+      }
+    },
+    {
+      "id": "256673563",
+      "label": "Cais do Sodré",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 529.4282511210762,
+        "y": 941.1785313901345
+      }
+    },
+    {
+      "id": "256673579",
+      "label": "Rossio",
+      "metadata": {
+        "x": 647.0711883408071,
+        "y": 823.5355941704036
+      }
+    },
+    {
+      "id": "256674870",
+      "label": "Anjos",
+      "metadata": {
+        "x": 705.8576233183855,
+        "y": 647.1062219730942
+      }
+    },
+    {
+      "id": "256675147",
+      "label": "Arroios",
+      "metadata": {
+        "wheelchair": "no",
+        "x": 705.8576233183855,
+        "y": 588.2497197309417
+      }
+    },
+    {
+      "id": "256971868",
+      "label": "Roma",
+      "metadata": {
+        "x": 647.0711883408071,
+        "y": 411.7502802690583
+      }
+    },
+    {
+      "id": "256971869",
+      "label": "Alvalade",
+      "metadata": {
+        "x": 588.2146860986546,
+        "y": 352.9638452914798
+      }
+    },
+    {
+      "id": "265897891",
+      "label": "Martim Moniz",
+      "metadata": {
+        "x": 705.8576233183855,
+        "y": 764.7491591928251
+      }
+    },
+    {
+      "id": "265897892",
+      "label": "Intendente",
+      "metadata": {
+        "x": 705.8576233183855,
+        "y": 705.8926569506726
+      }
+    },
+    {
+      "id": "1465237705",
+      "label": "Areeiro",
+      "metadata": {
+        "x": 705.8576233183855,
+        "y": 470.6067825112107
+      }
+    },
+    {
+      "id": "5185768824",
+      "label": "Baixa-Chiado",
+      "metadata": {
+        "x": 588.2146860986546,
+        "y": 882.3920964125559
+      }
+    },
+    {
+      "id": "5216412760",
+      "label": "Campo Grande",
+      "metadata": {
+        "x": 529.4282511210762,
+        "y": 352.9638452914798
+      }
+    },
+    {
+      "id": "146311452",
+      "label": "Odivelas",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 411.78531390134526,
+        "y": 58.82146860986552
+      }
+    },
+    {
+      "id": "146311461",
+      "label": "Senhor Roubado",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 470.5717488789237,
+        "y": 117.67797085201795
+      }
+    },
+    {
+      "id": "245937922",
+      "label": "Ameixoeira",
+      "metadata": {
+        "x": 529.4282511210762,
+        "y": 176.4644058295964
+      }
+    },
+    {
+      "id": "245937941",
+      "label": "Lumiar",
+      "metadata": {
+        "wheelchair": "limited",
+        "x": 529.4282511210762,
+        "y": 235.32090807174887
+      }
+    },
+    {
+      "id": "245937950",
+      "label": "Quinta das Conchas",
+      "metadata": {
+        "x": 529.4282511210762,
+        "y": 294.10734304932737
+      }
+    },
+    {
+      "id": "246763946",
+      "label": "Cidade Universitária",
+      "metadata": {
+        "x": 529.4282511210762,
+        "y": 411.7502802690583
+      }
+    },
+    {
+      "id": "246763964",
+      "label": "Entrecampos",
+      "metadata": {
+        "x": 588.2146860986546,
+        "y": 470.6067825112107
+      }
+    },
+    {
+      "id": "246763968",
+      "label": "Campo Pequeno",
+      "metadata": {
+        "x": 647.0711883408071,
+        "y": 529.4632847533632
+      }
+    },
+    {
+      "id": "247051835",
+      "label": "Marquês de Pombal",
+      "metadata": {
+        "x": 588.2146860986546,
+        "y": 705.8926569506726
+      }
+    },
+    {
+      "id": "247051839",
+      "label": "Rato",
+      "metadata": {
+        "wheelchair": "no",
+        "x": 529.4282511210762,
+        "y": 764.7491591928251
+      }
+    },
+    {
+      "id": "265896596",
+      "label": "Picoas",
+      "metadata": {
+        "x": 647.0711883408071,
+        "y": 647.1062219730942
+      }
+    },
+    {
+      "id": "256673960",
+      "label": "Terreiro do Paço",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 647.0711883408071,
+        "y": 882.3920964125559
+      }
+    },
+    {
+      "id": "256673972",
+      "label": "Restauradores",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 588.2146860986546,
+        "y": 823.5355941704036
+      }
+    },
+    {
+      "id": "256674213",
+      "label": "Parque",
+      "metadata": {
+        "wheelchair": "no",
+        "x": 588.2146860986546,
+        "y": 647.1062219730942
+      }
+    },
+    {
+      "id": "256976574",
+      "label": "Praça de Espanha",
+      "metadata": {
+        "x": 529.4282511210762,
+        "y": 529.4632847533632
+      }
+    },
+    {
+      "id": "256978160",
+      "label": "Jardim Zoológico",
+      "metadata": {
+        "x": 470.5717488789237,
+        "y": 470.6067825112107
+      }
+    },
+    {
+      "id": "256978165",
+      "label": "Laranjeiras",
+      "metadata": {
+        "x": 411.78531390134526,
+        "y": 411.7502802690583
+      }
+    },
+    {
+      "id": "256978170",
+      "label": "Alto dos Moínhos",
+      "metadata": {
+        "x": 352.92881165919283,
+        "y": 352.9638452914798
+      }
+    },
+    {
+      "id": "256978583",
+      "label": "Colégio Militar/Luz",
+      "metadata": {
+        "x": 294.14237668161434,
+        "y": 294.10734304932737
+      }
+    },
+    {
+      "id": "256979289",
+      "label": "Carnide",
+      "metadata": {
+        "x": 235.28587443946185,
+        "y": 235.32090807174887
+      }
+    },
+    {
+      "id": "256981317",
+      "label": "Pontinha",
+      "metadata": {
+        "x": 176.4994394618834,
+        "y": 235.32090807174887
+      }
+    },
+    {
+      "id": "256981321",
+      "label": "Alfornelos",
+      "metadata": {
+        "x": 117.64293721973098,
+        "y": 235.32090807174887
+      }
+    },
+    {
+      "id": "256981325",
+      "label": "Amadora Este",
+      "metadata": {
+        "x": 58.85650224215249,
+        "y": 235.32090807174887
+      }
+    },
+    {
+      "id": "600134721",
+      "label": "Avenida",
+      "metadata": {
+        "x": 588.2146860986546,
+        "y": 764.7491591928251
+      }
+    },
+    {
+      "id": "1696909109",
+      "label": "Santa Apolónia",
+      "metadata": {
+        "wheelchair": "yes",
+        "x": 705.8576233183855,
+        "y": 882.3920964125559
+      }
+    },
+    {
+      "id": "4119252201",
+      "label": "Reboleira",
+      "metadata": {
+        "x": 5.684341886080802e-14,
+        "y": 294.10734304932737
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "247051839",
+      "target": "247051835",
+      "metadata": {
+        "lines": [
+          "Amarela"
+        ]
+      }
+    },
+    {
+      "source": "247051835",
+      "target": "265896596",
+      "metadata": {
+        "lines": [
+          "Amarela"
+        ]
+      }
+    },
+    {
+      "source": "265896596",
+      "target": "5190744730",
+      "metadata": {
+        "lines": [
+          "Amarela"
+        ]
+      }
+    },
+    {
+      "source": "5190744730",
+      "target": "246763968",
+      "metadata": {
+        "lines": [
+          "Amarela"
+        ]
+      }
+    },
+    {
+      "source": "246763968",
+      "target": "246763964",
+      "metadata": {
+        "lines": [
+          "Amarela"
+        ]
+      }
+    },
+    {
+      "source": "246763964",
+      "target": "246763946",
+      "metadata": {
+        "lines": [
+          "Amarela"
+        ]
+      }
+    },
+    {
+      "source": "246763946",
+      "target": "5216412760",
+      "metadata": {
+        "lines": [
+          "Amarela"
+        ]
+      }
+    },
+    {
+      "source": "5216412760",
+      "target": "245937950",
+      "metadata": {
+        "lines": [
+          "Amarela"
+        ]
+      }
+    },
+    {
+      "source": "245937950",
+      "target": "245937941",
+      "metadata": {
+        "lines": [
+          "Amarela"
+        ]
+      }
+    },
+    {
+      "source": "245937941",
+      "target": "245937922",
+      "metadata": {
+        "lines": [
+          "Amarela"
+        ]
+      }
+    },
+    {
+      "source": "245937922",
+      "target": "146311461",
+      "metadata": {
+        "lines": [
+          "Amarela"
+        ]
+      }
+    },
+    {
+      "source": "146311461",
+      "target": "146311452",
+      "metadata": {
+        "lines": [
+          "Amarela"
+        ]
+      }
+    },
+    {
+      "source": "1696909109",
+      "target": "256673960",
+      "metadata": {
+        "lines": [
+          "Azul"
+        ]
+      }
+    },
+    {
+      "source": "256673960",
+      "target": "5185768824",
+      "metadata": {
+        "lines": [
+          "Azul"
+        ]
+      }
+    },
+    {
+      "source": "5185768824",
+      "target": "256673972",
+      "metadata": {
+        "lines": [
+          "Azul"
+        ]
+      }
+    },
+    {
+      "source": "256673972",
+      "target": "600134721",
+      "metadata": {
+        "lines": [
+          "Azul"
+        ]
+      }
+    },
+    {
+      "source": "600134721",
+      "target": "247051835",
+      "metadata": {
+        "lines": [
+          "Azul"
+        ]
+      }
+    },
+    {
+      "source": "247051835",
+      "target": "256674213",
+      "metadata": {
+        "lines": [
+          "Azul"
+        ]
+      }
+    },
+    {
+      "source": "256674213",
+      "target": "1110776435",
+      "metadata": {
+        "lines": [
+          "Azul"
+        ]
+      }
+    },
+    {
+      "source": "1110776435",
+      "target": "256976574",
+      "metadata": {
+        "lines": [
+          "Azul"
+        ]
+      }
+    },
+    {
+      "source": "256976574",
+      "target": "256978160",
+      "metadata": {
+        "lines": [
+          "Azul"
+        ]
+      }
+    },
+    {
+      "source": "256978160",
+      "target": "256978165",
+      "metadata": {
+        "lines": [
+          "Azul"
+        ]
+      }
+    },
+    {
+      "source": "256978165",
+      "target": "256978170",
+      "metadata": {
+        "lines": [
+          "Azul"
+        ]
+      }
+    },
+    {
+      "source": "256978170",
+      "target": "256978583",
+      "metadata": {
+        "lines": [
+          "Azul"
+        ]
+      }
+    },
+    {
+      "source": "256978583",
+      "target": "256979289",
+      "metadata": {
+        "lines": [
+          "Azul"
+        ]
+      }
+    },
+    {
+      "source": "256979289",
+      "target": "256981317",
+      "metadata": {
+        "lines": [
+          "Azul"
+        ]
+      }
+    },
+    {
+      "source": "256981317",
+      "target": "256981321",
+      "metadata": {
+        "lines": [
+          "Azul"
+        ]
+      }
+    },
+    {
+      "source": "256981321",
+      "target": "256981325",
+      "metadata": {
+        "lines": [
+          "Azul"
+        ]
+      }
+    },
+    {
+      "source": "256981325",
+      "target": "4119252201",
+      "metadata": {
+        "lines": [
+          "Azul"
+        ]
+      }
+    },
+    {
+      "source": "256673563",
+      "target": "5185768824",
+      "metadata": {
+        "lines": [
+          "Verde"
+        ]
+      }
+    },
+    {
+      "source": "5185768824",
+      "target": "256673579",
+      "metadata": {
+        "lines": [
+          "Verde"
+        ]
+      }
+    },
+    {
+      "source": "256673579",
+      "target": "265897891",
+      "metadata": {
+        "lines": [
+          "Verde"
+        ]
+      }
+    },
+    {
+      "source": "265897891",
+      "target": "265897892",
+      "metadata": {
+        "lines": [
+          "Verde"
+        ]
+      }
+    },
+    {
+      "source": "265897892",
+      "target": "256674870",
+      "metadata": {
+        "lines": [
+          "Verde"
+        ]
+      }
+    },
+    {
+      "source": "256674870",
+      "target": "256675147",
+      "metadata": {
+        "lines": [
+          "Verde"
+        ]
+      }
+    },
+    {
+      "source": "256675147",
+      "target": "5190744732",
+      "metadata": {
+        "lines": [
+          "Verde"
+        ]
+      }
+    },
+    {
+      "source": "5190744732",
+      "target": "1465237705",
+      "metadata": {
+        "lines": [
+          "Verde"
+        ]
+      }
+    },
+    {
+      "source": "1465237705",
+      "target": "256971868",
+      "metadata": {
+        "lines": [
+          "Verde"
+        ]
+      }
+    },
+    {
+      "source": "256971868",
+      "target": "256971869",
+      "metadata": {
+        "lines": [
+          "Verde"
+        ]
+      }
+    },
+    {
+      "source": "256971869",
+      "target": "5216412760",
+      "metadata": {
+        "lines": [
+          "Verde"
+        ]
+      }
+    },
+    {
+      "source": "5216412760",
+      "target": "245938001",
+      "metadata": {
+        "lines": [
+          "Verde"
+        ]
+      }
+    },
+    {
+      "source": "1110776435",
+      "target": "5190744730",
+      "metadata": {
+        "lines": [
+          "Vermelha"
+        ]
+      }
+    },
+    {
+      "source": "5190744730",
+      "target": "5190744732",
+      "metadata": {
+        "lines": [
+          "Vermelha"
+        ]
+      }
+    },
+    {
+      "source": "5190744732",
+      "target": "256972634",
+      "metadata": {
+        "lines": [
+          "Vermelha"
+        ]
+      }
+    },
+    {
+      "source": "256972634",
+      "target": "256975148",
+      "metadata": {
+        "lines": [
+          "Vermelha"
+        ]
+      }
+    },
+    {
+      "source": "256975148",
+      "target": "256975157",
+      "metadata": {
+        "lines": [
+          "Vermelha"
+        ]
+      }
+    },
+    {
+      "source": "256975157",
+      "target": "256975161",
+      "metadata": {
+        "lines": [
+          "Vermelha"
+        ]
+      }
+    },
+    {
+      "source": "256975161",
+      "target": "256975169",
+      "metadata": {
+        "lines": [
+          "Vermelha"
+        ]
+      }
+    },
+    {
+      "source": "256975169",
+      "target": "256975177",
+      "metadata": {
+        "lines": [
+          "Vermelha"
+        ]
+      }
+    },
+    {
+      "source": "256975177",
+      "target": "1831350952",
+      "metadata": {
+        "lines": [
+          "Vermelha"
+        ]
+      }
+    },
+    {
+      "source": "1831350952",
+      "target": "1831350950",
+      "metadata": {
+        "lines": [
+          "Vermelha"
+        ]
+      }
+    },
+    {
+      "source": "1831350950",
+      "target": "1829104217",
+      "metadata": {
+        "lines": [
+          "Vermelha"
+        ]
+      }
+    }
+  ],
+  "lines": [
+    {
+      "id": "Vermelha",
+      "color": "#DF096F",
+      "group": "Vermelha"
+    },
+    {
+      "id": "Verde",
+      "color": "#2F9B9C",
+      "group": "Verde"
+    },
+    {
+      "id": "Amarela",
+      "color": "#F4BC18",
+      "group": "Amarela"
+    },
+    {
+      "id": "Azul",
+      "color": "#5E82C4",
+      "group": "Azul"
+    }
+  ]
+}
