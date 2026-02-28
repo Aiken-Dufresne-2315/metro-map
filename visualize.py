@@ -17,11 +17,11 @@ else:
     OUTPUT_SVG = ROOT / "map.svg"
 
 # Visual params
-SMALL_RADIUS = 8            # points for deg 1-2 (solid)
-BIG_RADIUS_BASE = 14        # base size for hollow nodes deg>=3
+SMALL_RADIUS = 6            # points for deg 1-2 (solid)
+BIG_RADIUS_BASE = 10        # base size for hollow nodes deg>=3
 BIG_RADIUS_STEP = 2         # size growth per extra degree
-EDGE_WIDTH = 5
-OFFSET_DISTANCE = 5  # Distance between parallel lines for shared segments
+EDGE_WIDTH = 3.5
+OFFSET_DISTANCE = 0.008  # Distance between parallel lines for shared segments
 
 # Load data
 with INPUT_JSON.open("r", encoding="utf-8") as f:
@@ -127,11 +127,7 @@ for nid, (x, y) in coords.items():
         ax.scatter([x], [y], s=size, facecolors="#f8f8f8", edgecolors="black", linewidths=1.2, zorder=6)
 
 ax.set_aspect("equal")
-ax.set_xlabel("X", fontsize=10)
-ax.set_ylabel("Y", fontsize=10)
-ax.tick_params(axis="both", labelsize=8)
-ax.spines["top"].set_visible(False)
-ax.spines["right"].set_visible(False)
+ax.axis("off")
 plt.tight_layout()
 plt.savefig(OUTPUT_SVG, format="svg", bbox_inches="tight")
 print(f"Saved: {OUTPUT_SVG}")

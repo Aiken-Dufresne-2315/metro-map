@@ -2,7 +2,7 @@
 <Project>
   <ProjectOutputs>
     <ProjectOutput>
-      <FullPath>C:\CodeSpace\Relayout\MetroMap\output\lisboa\ZERO_CHECK</FullPath>
+      <FullPath>C:\CodeSpace\Relayout\MetroMap\output\wien_uniform\ZERO_CHECK</FullPath>
     </ProjectOutput>
     <ProjectOutput>
       <FullPath>C:\CodeSpace\Relayout\MetroMap\build\bin\Release\metro_preprocess.exe</FullPath>
